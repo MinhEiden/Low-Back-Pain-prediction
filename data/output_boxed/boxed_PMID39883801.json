@@ -1,0 +1,1199 @@
+{
+    "document_id": "resolved_PMID39883801",
+    "extracted_entities": [
+        {
+            "original_core": "study",
+            "expanded_chunk": "study",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "Ethics Review",
+            "expanded_chunk": "Ethics Review",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "Second Hospital",
+            "expanded_chunk": "Second Hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "Lanzhou University",
+            "expanded_chunk": "Lanzhou University",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "written",
+            "expanded_chunk": "written",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by the Ethics Review Committee of the Second Hospital of Lanzhou University (approval no. 2024A-588), and written informed consent was obtained from the patient."
+        },
+        {
+            "original_core": "adolescent",
+            "expanded_chunk": "adolescent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "adolescent patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "hour",
+            "expanded_chunk": "hour",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "history of",
+            "expanded_chunk": "hour history of",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "right hip",
+            "expanded_chunk": "right hip",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "weakness",
+            "expanded_chunk": "weakness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "lower limbs",
+            "expanded_chunk": "lower limbs",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "An adolescent patient presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs."
+        },
+        {
+            "original_core": "admission",
+            "expanded_chunk": "admission",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "adolescent",
+            "expanded_chunk": "adolescent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "adolescent patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "fallen",
+            "expanded_chunk": "fallen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "height",
+            "expanded_chunk": "height",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "right hip",
+            "expanded_chunk": "right hip",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "weakness",
+            "expanded_chunk": "weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "lower limbs",
+            "expanded_chunk": "lower limbs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "headache",
+            "expanded_chunk": "headache",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "dizziness",
+            "expanded_chunk": "dizziness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "vomiting",
+            "expanded_chunk": "vomiting",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "hematemesis",
+            "expanded_chunk": "hematemesis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "abdominal pain",
+            "expanded_chunk": "abdominal pain",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "abdominal distention",
+            "expanded_chunk": "abdominal distention",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Six hours before admission, An adolescent patient had fallen from a height, resulting in pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention."
+        },
+        {
+            "original_core": "Imaging",
+            "expanded_chunk": "Imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "fractures",
+            "expanded_chunk": "fractures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "upper",
+            "expanded_chunk": "upper",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "right pubic bone",
+            "expanded_chunk": "right pubic bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "comminuted fractures",
+            "expanded_chunk": "comminuted fractures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "root bones",
+            "expanded_chunk": "bilateral root bones",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "bilateral distal fractures",
+            "expanded_chunk": "bilateral distal fractures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "metatarsal",
+            "expanded_chunk": "second metatarsal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+        },
+        {
+            "original_core": "adolescent",
+            "expanded_chunk": "adolescent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "adolescent patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "no history",
+            "expanded_chunk": "no history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "diabetes",
+            "expanded_chunk": "diabetes",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "cardiovascular disease",
+            "expanded_chunk": "cardiovascular disease",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An adolescent patient had no history of hypertension, diabetes, or cardiovascular disease."
+        },
+        {
+            "original_core": "admission",
+            "expanded_chunk": "admission",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On admission,\n\nvital signs."
+        },
+        {
+            "original_core": "temperature",
+            "expanded_chunk": "temperature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "pulse rate",
+            "expanded_chunk": "pulse rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "beats",
+            "expanded_chunk": "96 beats",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "minute",
+            "expanded_chunk": "minute",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "respiratory rate",
+            "expanded_chunk": "respiratory rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "breaths",
+            "expanded_chunk": "18 breaths",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "minute",
+            "expanded_chunk": "minute",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "blood pressure",
+            "expanded_chunk": "blood pressure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "mmHg",
+            "expanded_chunk": "74 mmHg",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "weight",
+            "expanded_chunk": "weight",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were as follows: temperature, 36.8°C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "physiological",
+            "expanded_chunk": "normal physiological",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "spinal curvature",
+            "expanded_chunk": "normal physiological spinal curvature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "deformities",
+            "expanded_chunk": "obvious deformities",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "tenderness",
+            "expanded_chunk": "tenderness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "S1",
+            "expanded_chunk": "S1",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "percussion pain",
+            "expanded_chunk": "marked percussion pain",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "grade 0",
+            "expanded_chunk": "grade 0",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "lower limbs",
+            "expanded_chunk": "lower limbs",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs."
+        },
+        {
+            "original_core": "Sensation",
+            "expanded_chunk": "Sensation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "lower legs",
+            "expanded_chunk": "lower legs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "soles",
+            "expanded_chunk": "soles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "incontinence",
+            "expanded_chunk": "incontinence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+        },
+        {
+            "original_core": "mean",
+            "expanded_chunk": "mean",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mean visual analogue scale (VAS) score for low back pain was 10."
+        },
+        {
+            "original_core": "visual analogue scale",
+            "expanded_chunk": "mean visual analogue scale",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mean visual analogue scale (VAS) score for low back pain was 10."
+        },
+        {
+            "original_core": "low back pain",
+            "expanded_chunk": "low back pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mean visual analogue scale (VAS) score for low back pain was 10."
+        },
+        {
+            "original_core": "Laboratory tests",
+            "expanded_chunk": "Laboratory tests",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Laboratory tests."
+        },
+        {
+            "original_core": "white blood cell",
+            "expanded_chunk": "white blood cell",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L",
+            "expanded_chunk": "L",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "red blood cell",
+            "expanded_chunk": "red blood cell",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L",
+            "expanded_chunk": "L",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "concentration",
+            "expanded_chunk": "hemoglobin concentration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "g",
+            "expanded_chunk": "128 g",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L",
+            "expanded_chunk": "L",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "platelet count",
+            "expanded_chunk": "platelet count",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L",
+            "expanded_chunk": "L",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "C",
+            "expanded_chunk": "C",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "reactive protein",
+            "expanded_chunk": "reactive protein",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L. Lumbar spine computed tomography",
+            "expanded_chunk": "L. Lumbar spine computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L5",
+            "expanded_chunk": "L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "vertebral burst fracture",
+            "expanded_chunk": "L5 vertebral burst fracture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "spinal stenosis",
+            "expanded_chunk": "spinal stenosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "multiple",
+            "expanded_chunk": "multiple",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "transverse lumbar process fractures",
+            "expanded_chunk": "multiple transverse lumbar process fractures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "lumbar spine magnetic resonance imaging",
+            "expanded_chunk": "lumbar spine magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "identified",
+            "expanded_chunk": "lumbar spine magnetic resonance imaging identified",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "L5 burst fracture",
+            "expanded_chunk": "L5 burst fracture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "posterior compression",
+            "expanded_chunk": "posterior compression",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "spinal stenosis",
+            "expanded_chunk": "spinal stenosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "cauda equina nerve",
+            "expanded_chunk": "cauda equina nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "backward displacement",
+            "expanded_chunk": "backward displacement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "right intervertebral foramen compression stenosis",
+            "expanded_chunk": "right intervertebral foramen compression stenosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "revealed a white blood cell count of 7.76 × 109/L, red blood cell count of 4.12 × 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 × 109/L, and C-reactive protein concentration of 113.45 mg/L. Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures, while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression stenosis (see Figure 1)."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "computed tomography",
+            "expanded_chunk": "Preoperative computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "Axial",
+            "expanded_chunk": "Axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "sagittal computed tomography",
+            "expanded_chunk": "sagittal computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "lumbar vertebral body",
+            "expanded_chunk": "lumbar vertebral body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "bone fragments",
+            "expanded_chunk": "bone fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "L5",
+            "expanded_chunk": "L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "vertebral body",
+            "expanded_chunk": "L5 vertebral body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "center",
+            "expanded_chunk": "center",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "occupancy",
+            "expanded_chunk": "spinal canal occupancy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "rate",
+            "expanded_chunk": "spinal canal occupancy rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "anterior edge height ratio",
+            "expanded_chunk": "anterior edge height ratio",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "injured",
+            "expanded_chunk": "injured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "magnetic resonance sagittal",
+            "expanded_chunk": "magnetic resonance sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "axial images",
+            "expanded_chunk": "axial images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "spinal stenosis",
+            "expanded_chunk": "spinal stenosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "L5",
+            "expanded_chunk": "L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "fracture fragments",
+            "expanded_chunk": "prominent fracture fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative computed tomography and magnetic resonance imaging. (a) Axial and sagittal computed tomography views of the lumbar vertebral body show bone fragments from the L5 vertebral body protruding into the center of the spinal canal, with a spinal canal occupancy rate of 82.35% and an anterior edge height ratio of the injured vertebra of 53% and (b) magnetic resonance sagittal and axial images show spinal stenosis at the L5 level caused by prominent fracture fragments."
+        },
+        {
+            "original_core": "mass ratio",
+            "expanded_chunk": "mass ratio",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mass ratio of the spinal canal was calculated as follows."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mass ratio of the spinal canal was calculated as follows."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "diameters",
+            "expanded_chunk": "sagittal diameters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "upper",
+            "expanded_chunk": "upper",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "adjacent",
+            "expanded_chunk": "adjacent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "spinal canals",
+            "expanded_chunk": "adjacent spinal canals",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the sagittal diameters of the upper and lower adjacent spinal canals were measured and recorded as “a” and “b,” respectively."
+        },
+        {
+            "original_core": "minimum middle sagittal",
+            "expanded_chunk": "minimum middle sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "diameter",
+            "expanded_chunk": "minimum middle sagittal diameter",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "injured",
+            "expanded_chunk": "injured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "vertebral",
+            "expanded_chunk": "vertebral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "vertebral spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "c.”",
+            "expanded_chunk": "c.”",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "occupancy",
+            "expanded_chunk": "spinal canal occupancy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "rate",
+            "expanded_chunk": "spinal canal occupancy rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "2c",
+            "expanded_chunk": "1 − 2c",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Next, the minimum middle sagittal diameter of the injured vertebral spinal canal was measured and recorded as “c.” Finally, the spinal canal occupancy rate was calculated as [1 − 2c/(a + b)] × 100%."
+        },
+        {
+            "original_core": "height ratio",
+            "expanded_chunk": "height ratio",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The height ratio of the anterior edge of the injured vertebral body was calculated as follows."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The height ratio of the anterior edge of the injured vertebral body was calculated as follows."
+        },
+        {
+            "original_core": "injured",
+            "expanded_chunk": "injured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The height ratio of the anterior edge of the injured vertebral body was calculated as follows."
+        },
+        {
+            "original_core": "vertebral body",
+            "expanded_chunk": "vertebral body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The height ratio of the anterior edge of the injured vertebral body was calculated as follows."
+        },
+        {
+            "original_core": "height",
+            "expanded_chunk": "height",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "injured",
+            "expanded_chunk": "injured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "vertebral body",
+            "expanded_chunk": "vertebral body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "edges",
+            "expanded_chunk": "anterior edges",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "upper",
+            "expanded_chunk": "upper",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "adjacent",
+            "expanded_chunk": "lower adjacent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "vertebral bodies",
+            "expanded_chunk": "lower adjacent vertebral bodies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "First, the height of the anterior edge of the injured vertebral body was measured and recorded as “a.” Next, the heights of the anterior edges of the upper and lower adjacent vertebral bodies were measured and recorded as “b” and “c,” respectively."
+        },
+        {
+            "original_core": "Finaly",
+            "expanded_chunk": "Finaly",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Finaly, the height ratio of the anterior edge of the injured vertebra was calculated as [2a/(b + c)] × 100%."
+        },
+        {
+            "original_core": "height ratio",
+            "expanded_chunk": "height ratio",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Finaly, the height ratio of the anterior edge of the injured vertebra was calculated as [2a/(b + c)] × 100%."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Finaly, the height ratio of the anterior edge of the injured vertebra was calculated as [2a/(b + c)] × 100%."
+        },
+        {
+            "original_core": "injured",
+            "expanded_chunk": "injured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Finaly, the height ratio of the anterior edge of the injured vertebra was calculated as [2a/(b + c)] × 100%."
+        },
+        {
+            "original_core": "vertebra",
+            "expanded_chunk": "vertebra",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Finaly, the height ratio of the anterior edge of the injured vertebra was calculated as [2a/(b + c)] × 100%."
+        }
+    ]
+}

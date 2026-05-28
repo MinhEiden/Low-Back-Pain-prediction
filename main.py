@@ -2,9 +2,9 @@
 
 from pathlib import Path
 
-from src.coref_engine import CorefResolver
-from src.file_utils import read_text_file, write_text_file
-from src.sectionizer import build_coref_inputs
+from Coreference.coref_engine import CorefResolver
+from Coreference.file_utils import read_text_file, write_text_file
+from Coreference.sectionizer import build_coref_inputs
 
 
 def run() -> None:
@@ -24,7 +24,7 @@ def run() -> None:
 		return
 	print("[INIT] Coreference resolver is ready.")
 
-	files = sorted(path for path in input_dir.iterdir() if path.is_file()) if input_dir.exists() else []
+	files = sorted(path for path in input_dir.rglob('*.txt') if path.is_file()) if input_dir.exists() else []
 
 	if not files:
 		print(f"[INFO] No input files found in: {input_dir}")

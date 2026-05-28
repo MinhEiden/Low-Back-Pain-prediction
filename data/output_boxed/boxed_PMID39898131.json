@@ -1,0 +1,1471 @@
+{
+    "document_id": "resolved_PMID39898131",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "lateral aspect",
+            "expanded_chunk": "lateral aspect",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "old man's",
+            "expanded_chunk": "old man's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man presented with pain in the lateral aspect of A 79-year-old man's right thigh."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "tall",
+            "expanded_chunk": "171 cm tall",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "body mass index",
+            "expanded_chunk": "body mass index",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "BMI",
+            "expanded_chunk": "BMI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man was 171 cm tall, weighed 63.6 kg, and had a body mass index (BMI) of 21.7."
+        },
+        {
+            "original_core": "Neurological examination",
+            "expanded_chunk": "Neurological examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Neurological examination revealed no significant muscle weakness in either lower limb."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "significant muscle weakness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Neurological examination revealed no significant muscle weakness in either lower limb."
+        },
+        {
+            "original_core": "lower limb",
+            "expanded_chunk": "lower limb",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Neurological examination revealed no significant muscle weakness in either lower limb."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "disc",
+            "expanded_chunk": "disc",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "4",
+            "expanded_chunk": "4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "levels",
+            "expanded_chunk": "5 levels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "nerve root block injections",
+            "expanded_chunk": "nerve root block injections",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "4",
+            "expanded_chunk": "4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "levels",
+            "expanded_chunk": "5 levels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "symptom relief",
+            "expanded_chunk": "marked symptom relief",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "B",
+            "expanded_chunk": "B",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "Axial",
+            "expanded_chunk": "Axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed disc bulging at the L3/4 and L4/5 levels , and nerve root block injections at the L3/4 and L4/5 levels provided marked symptom relief. (A) Sagittal. (B, C) Axial."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "performed",
+            "expanded_chunk": "MRI performed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "preoperatively",
+            "expanded_chunk": "preoperatively",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "lumbar disc herniation",
+            "expanded_chunk": "lumbar disc herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "white arrow",
+            "expanded_chunk": "white arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed preoperatively showing lumbar disc herniation (white arrow)."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on these findings, a microscopic discectomy was performed under general anesthesia in the prone position."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on these findings, a microscopic discectomy was performed under general anesthesia in the prone position."
+        },
+        {
+            "original_core": "discectomy",
+            "expanded_chunk": "microscopic discectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on these findings, a microscopic discectomy was performed under general anesthesia in the prone position."
+        },
+        {
+            "original_core": "general anesthesia",
+            "expanded_chunk": "general anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on these findings, a microscopic discectomy was performed under general anesthesia in the prone position."
+        },
+        {
+            "original_core": "prone position",
+            "expanded_chunk": "prone position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on these findings, a microscopic discectomy was performed under general anesthesia in the prone position."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "old man's body",
+            "expanded_chunk": "old man's body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "prone position",
+            "expanded_chunk": "prone position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "four",
+            "expanded_chunk": "four",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "point support",
+            "expanded_chunk": "point support",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "bed",
+            "expanded_chunk": "point support bed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "thorax",
+            "expanded_chunk": "thorax",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "iliac regions",
+            "expanded_chunk": "iliac regions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 79-year-old man's body was stabilized in the prone position using a four-point support bed, which secured both sides of the thorax and the iliac regions."
+        },
+        {
+            "original_core": "midline incision",
+            "expanded_chunk": "midline incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A midline incision was made on the back, and the right-sided paraspinal muscles were dissected."
+        },
+        {
+            "original_core": "back",
+            "expanded_chunk": "back",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A midline incision was made on the back, and the right-sided paraspinal muscles were dissected."
+        },
+        {
+            "original_core": "right",
+            "expanded_chunk": "right",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A midline incision was made on the back, and the right-sided paraspinal muscles were dissected."
+        },
+        {
+            "original_core": "sided",
+            "expanded_chunk": "sided",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A midline incision was made on the back, and the right-sided paraspinal muscles were dissected."
+        },
+        {
+            "original_core": "paraspinal muscles",
+            "expanded_chunk": "paraspinal muscles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A midline incision was made on the back, and the right-sided paraspinal muscles were dissected."
+        },
+        {
+            "original_core": "Partial laminectomies",
+            "expanded_chunk": "Partial laminectomies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Partial laminectomies at the L3/4 and L4/5 on the right side were performed."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Partial laminectomies at the L3/4 and L4/5 on the right side were performed."
+        },
+        {
+            "original_core": "4",
+            "expanded_chunk": "4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Partial laminectomies at the L3/4 and L4/5 on the right side were performed."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Partial laminectomies at the L3/4 and L4/5 on the right side were performed."
+        },
+        {
+            "original_core": "right side",
+            "expanded_chunk": "right side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Partial laminectomies at the L3/4 and L4/5 on the right side were performed."
+        },
+        {
+            "original_core": "herniated disc",
+            "expanded_chunk": "herniated disc",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Then, the herniated disc within the spinal canal was removed as much as possible."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Then, the herniated disc within the spinal canal was removed as much as possible."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a microscopic discectomy was completed without any evident nerve injury."
+        },
+        {
+            "original_core": "discectomy",
+            "expanded_chunk": "microscopic discectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a microscopic discectomy was completed without any evident nerve injury."
+        },
+        {
+            "original_core": "nerve injury",
+            "expanded_chunk": "evident nerve injury",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a microscopic discectomy was completed without any evident nerve injury."
+        },
+        {
+            "original_core": "Intraoperative",
+            "expanded_chunk": "Intraoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "MEPs",
+            "expanded_chunk": "MEPs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "decrease",
+            "expanded_chunk": "decrease",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "amplitude",
+            "expanded_chunk": "amplitude",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "free",
+            "expanded_chunk": "abnormal free",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "running",
+            "expanded_chunk": "running",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative motor evoked potentials (MEPs) showed no decrease in amplitude, and no abnormal free-running was recorded."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "postoperative MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "10 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "adequate",
+            "expanded_chunk": "adequate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "decompression",
+            "expanded_chunk": "adequate decompression",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "4",
+            "expanded_chunk": "4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "levels",
+            "expanded_chunk": "5 levels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "B",
+            "expanded_chunk": "B",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "Axial",
+            "expanded_chunk": "Axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A postoperative MRI examination performed 10 days after surgery confirmed adequate decompression at the L3/4 and L4/5 levels . (A) Sagittal. (B,C) Axial."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "postoperatively",
+            "expanded_chunk": "postoperatively",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "10 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "decompression",
+            "expanded_chunk": "good decompression",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI performed postoperatively after 10 days showing good decompression in the spinal canal."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "discectomy",
+            "expanded_chunk": "microscopic discectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "lateral thigh pain",
+            "expanded_chunk": "lateral thigh pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "improved",
+            "expanded_chunk": "lateral thigh pain improved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "anterior thigh pain",
+            "expanded_chunk": "anterior thigh pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "muscle weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "difficulty walking",
+            "expanded_chunk": "difficulty walking",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately after a microscopic discectomy, while the lateral thigh pain improved, A 79-year-old man subsequently developed anterior thigh pain and muscle weakness, which led to difficulty walking."
+        },
+        {
+            "original_core": "Manual",
+            "expanded_chunk": "Manual",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Manual muscle testing revealed a strength of 4/5 in hip flexion and knee extension muscles."
+        },
+        {
+            "original_core": "muscle testing",
+            "expanded_chunk": "Manual muscle testing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Manual muscle testing revealed a strength of 4/5 in hip flexion and knee extension muscles."
+        },
+        {
+            "original_core": "strength",
+            "expanded_chunk": "strength",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Manual muscle testing revealed a strength of 4/5 in hip flexion and knee extension muscles."
+        },
+        {
+            "original_core": "hip flexion",
+            "expanded_chunk": "hip flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Manual muscle testing revealed a strength of 4/5 in hip flexion and knee extension muscles."
+        },
+        {
+            "original_core": "knee extension muscles",
+            "expanded_chunk": "knee extension muscles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Manual muscle testing revealed a strength of 4/5 in hip flexion and knee extension muscles."
+        },
+        {
+            "original_core": "knee flexors",
+            "expanded_chunk": "knee flexors",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In contrast, the knee flexors, ankle flexion and extension, and extensor hallucis longus were graded as 5/5."
+        },
+        {
+            "original_core": "ankle flexion",
+            "expanded_chunk": "ankle flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In contrast, the knee flexors, ankle flexion and extension, and extensor hallucis longus were graded as 5/5."
+        },
+        {
+            "original_core": "extension",
+            "expanded_chunk": "extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In contrast, the knee flexors, ankle flexion and extension, and extensor hallucis longus were graded as 5/5."
+        },
+        {
+            "original_core": "extensor hallucis longus",
+            "expanded_chunk": "extensor hallucis longus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In contrast, the knee flexors, ankle flexion and extension, and extensor hallucis longus were graded as 5/5."
+        },
+        {
+            "original_core": "5",
+            "expanded_chunk": "5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In contrast, the knee flexors, ankle flexion and extension, and extensor hallucis longus were graded as 5/5."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pain in the front of the thigh extended from the groin to a wide area above the knee."
+        },
+        {
+            "original_core": "extended",
+            "expanded_chunk": "thigh extended",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pain in the front of the thigh extended from the groin to a wide area above the knee."
+        },
+        {
+            "original_core": "groin",
+            "expanded_chunk": "groin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pain in the front of the thigh extended from the groin to a wide area above the knee."
+        },
+        {
+            "original_core": "wide area",
+            "expanded_chunk": "wide area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pain in the front of the thigh extended from the groin to a wide area above the knee."
+        },
+        {
+            "original_core": "knee",
+            "expanded_chunk": "knee",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pain in the front of the thigh extended from the groin to a wide area above the knee."
+        },
+        {
+            "original_core": "Pain",
+            "expanded_chunk": "Pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "groin",
+            "expanded_chunk": "groin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "hip extension",
+            "expanded_chunk": "hip extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "positive",
+            "expanded_chunk": "positive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "Tinel",
+            "expanded_chunk": "positive Tinel",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "sign",
+            "expanded_chunk": "sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "rectus femoris",
+            "expanded_chunk": "rectus femoris",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "near",
+            "expanded_chunk": "rectus femoris near",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "inguinal ligament",
+            "expanded_chunk": "inguinal ligament",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pain in the groin was elicited during hip extension, and a positive Tinel-like sign was observed over the rectus femoris near the inguinal ligament."
+        },
+        {
+            "original_core": "ultrasound",
+            "expanded_chunk": "ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We applied ultrasound along the longitudinal axis of the rectus femoris muscle to observe the targeted structures ."
+        },
+        {
+            "original_core": "longitudinal axis",
+            "expanded_chunk": "longitudinal axis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We applied ultrasound along the longitudinal axis of the rectus femoris muscle to observe the targeted structures ."
+        },
+        {
+            "original_core": "rectus femoris muscle",
+            "expanded_chunk": "rectus femoris muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We applied ultrasound along the longitudinal axis of the rectus femoris muscle to observe the targeted structures ."
+        },
+        {
+            "original_core": "targeted structures",
+            "expanded_chunk": "targeted structures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We applied ultrasound along the longitudinal axis of the rectus femoris muscle to observe the targeted structures ."
+        },
+        {
+            "original_core": "anatomical relationship",
+            "expanded_chunk": "anatomical relationship",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The anatomical relationship between the muscles and the nerves in the anterior aspect of the right thigh is illustrated."
+        },
+        {
+            "original_core": "muscles",
+            "expanded_chunk": "muscles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The anatomical relationship between the muscles and the nerves in the anterior aspect of the right thigh is illustrated."
+        },
+        {
+            "original_core": "nerves",
+            "expanded_chunk": "nerves",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The anatomical relationship between the muscles and the nerves in the anterior aspect of the right thigh is illustrated."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The anatomical relationship between the muscles and the nerves in the anterior aspect of the right thigh is illustrated."
+        },
+        {
+            "original_core": "right thigh",
+            "expanded_chunk": "right thigh",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The anatomical relationship between the muscles and the nerves in the anterior aspect of the right thigh is illustrated."
+        },
+        {
+            "original_core": "rectangle",
+            "expanded_chunk": "rectangle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dashed rectangle indicates the position where the ultrasound probe was applied."
+        },
+        {
+            "original_core": "position",
+            "expanded_chunk": "position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dashed rectangle indicates the position where the ultrasound probe was applied."
+        },
+        {
+            "original_core": "ultrasound probe",
+            "expanded_chunk": "ultrasound probe",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dashed rectangle indicates the position where the ultrasound probe was applied."
+        },
+        {
+            "original_core": "Image credit",
+            "expanded_chunk": "Image credit",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Image credit: Original creation."
+        },
+        {
+            "original_core": "Original",
+            "expanded_chunk": "Original",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Image credit: Original creation."
+        },
+        {
+            "original_core": "creation",
+            "expanded_chunk": "Original creation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Image credit: Original creation."
+        },
+        {
+            "original_core": "nerve",
+            "expanded_chunk": "nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The nerve located lateral to the femoral artery and vein was visualized as a uniform, hypoechoic structure."
+        },
+        {
+            "original_core": "femoral artery",
+            "expanded_chunk": "femoral artery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The nerve located lateral to the femoral artery and vein was visualized as a uniform, hypoechoic structure."
+        },
+        {
+            "original_core": "vein",
+            "expanded_chunk": "vein",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The nerve located lateral to the femoral artery and vein was visualized as a uniform, hypoechoic structure."
+        },
+        {
+            "original_core": "hypoechoic structure",
+            "expanded_chunk": "hypoechoic structure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The nerve located lateral to the femoral artery and vein was visualized as a uniform, hypoechoic structure."
+        },
+        {
+            "original_core": "evaluate",
+            "expanded_chunk": "evaluate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "degree",
+            "expanded_chunk": "degree",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "gliding",
+            "expanded_chunk": "femoral nerve gliding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "compression",
+            "expanded_chunk": "compression",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "flexion",
+            "expanded_chunk": "flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "extension",
+            "expanded_chunk": "extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "movements",
+            "expanded_chunk": "extension movements",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "To evaluate the degree of femoral nerve gliding and compression, flexion and extension movements were performed."
+        },
+        {
+            "original_core": "hip joint",
+            "expanded_chunk": "hip joint",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "passive",
+            "expanded_chunk": "passive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "flexion",
+            "expanded_chunk": "passive flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "extension",
+            "expanded_chunk": "extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "knee",
+            "expanded_chunk": "knee",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "ultrasound",
+            "expanded_chunk": "ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "branches",
+            "expanded_chunk": "branches",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "coursing",
+            "expanded_chunk": "femoral nerve coursing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "rectus femoris muscle",
+            "expanded_chunk": "rectus femoris muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Specifically, with the hip joint extended, passive flexion and extension of the knee were conducted while simultaneously using ultrasound to observe the branches of the femoral nerve coursing beneath the rectus femoris muscle."
+        },
+        {
+            "original_core": "Ultrasound imaging",
+            "expanded_chunk": "Ultrasound imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "hematoma",
+            "expanded_chunk": "hematoma",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "rectus femoris",
+            "expanded_chunk": "rectus femoris",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "nerve traction",
+            "expanded_chunk": "nerve traction",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "compression",
+            "expanded_chunk": "direct compression",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "old man's",
+            "expanded_chunk": "old man's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound imaging showed no hematoma in the rectus femoris, suggesting that nerve traction or direct compression was the likely cause of A 79-year-old man's symptoms ."
+        },
+        {
+            "original_core": "Rehabilitation",
+            "expanded_chunk": "Rehabilitation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Rehabilitation focusing on promoting contraction of the rectus femoris was initiated."
+        },
+        {
+            "original_core": "contraction",
+            "expanded_chunk": "contraction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Rehabilitation focusing on promoting contraction of the rectus femoris was initiated."
+        },
+        {
+            "original_core": "rectus femoris",
+            "expanded_chunk": "rectus femoris",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Rehabilitation focusing on promoting contraction of the rectus femoris was initiated."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "two weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "therapy",
+            "expanded_chunk": "therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "walking ability",
+            "expanded_chunk": "walking ability",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two weeks of therapy, A 79-year-old man significantly improved pain, muscle strength, and walking ability."
+        },
+        {
+            "original_core": "Tinel",
+            "expanded_chunk": "Tinel",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Tinel-like sign in the groin had disappeared."
+        },
+        {
+            "original_core": "groin",
+            "expanded_chunk": "groin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Tinel-like sign in the groin had disappeared."
+        },
+        {
+            "original_core": "disappeared",
+            "expanded_chunk": "disappeared",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Tinel-like sign in the groin had disappeared."
+        },
+        {
+            "original_core": "Ultrasound examination",
+            "expanded_chunk": "Ultrasound examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "gliding",
+            "expanded_chunk": "gliding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "rectus femoris muscle",
+            "expanded_chunk": "rectus femoris muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "improvement",
+            "expanded_chunk": "improvement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "compression",
+            "expanded_chunk": "compression",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "hip extension position",
+            "expanded_chunk": "hip extension position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ultrasound examination showed improved gliding of the femoral nerve and rectus femoris muscle, and improvement in compression of the femoral nerve in the hip extension position was confirmed ."
+        },
+        {
+            "original_core": "severe pain",
+            "expanded_chunk": "severe pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During severe pain (A), the gap (indicated by a white arrowhead) through which the femoral nerve passed was observed."
+        },
+        {
+            "original_core": "A",
+            "expanded_chunk": "A",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During severe pain (A), the gap (indicated by a white arrowhead) through which the femoral nerve passed was observed."
+        },
+        {
+            "original_core": "gap",
+            "expanded_chunk": "gap",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During severe pain (A), the gap (indicated by a white arrowhead) through which the femoral nerve passed was observed."
+        },
+        {
+            "original_core": "white arrowhead",
+            "expanded_chunk": "white arrowhead",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During severe pain (A), the gap (indicated by a white arrowhead) through which the femoral nerve passed was observed."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During severe pain (A), the gap (indicated by a white arrowhead) through which the femoral nerve passed was observed."
+        },
+        {
+            "original_core": "symptom improvement",
+            "expanded_chunk": "symptom improvement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "B",
+            "expanded_chunk": "B",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "gap",
+            "expanded_chunk": "gap",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "white arrowhead",
+            "expanded_chunk": "white arrowhead",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "femoral nerve",
+            "expanded_chunk": "femoral nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "enlarged",
+            "expanded_chunk": "enlarged",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "nerve",
+            "expanded_chunk": "nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "gliding",
+            "expanded_chunk": "nerve gliding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        },
+        {
+            "original_core": "enhanced",
+            "expanded_chunk": "enhanced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon symptom improvement (B), the gap (indicated by a white arrowhead) through which the femoral nerve passed was enlarged, and nerve gliding was notably enhanced."
+        }
+    ]
+}

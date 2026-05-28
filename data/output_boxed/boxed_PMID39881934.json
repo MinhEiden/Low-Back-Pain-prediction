@@ -1,0 +1,2707 @@
+{
+    "document_id": "resolved_PMID39881934",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "admitted",
+            "expanded_chunk": "admitted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "radical mastectomy",
+            "expanded_chunk": "radical mastectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "axillary lymph node dissection",
+            "expanded_chunk": "axillary lymph node dissection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was admitted for radical mastectomy and axillary lymph node dissection."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "bronchiectasis",
+            "expanded_chunk": "bronchiectasis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "chronic obstructive respiratory disease",
+            "expanded_chunk": "chronic obstructive respiratory disease",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "cardiac function",
+            "expanded_chunk": "cardiac function",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "concentric hypertrophy",
+            "expanded_chunk": "concentric hypertrophy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was a known case of bronchiectasis with chronic obstructive respiratory disease and cardiac function with concentric hypertrophy."
+        },
+        {
+            "original_core": "radical mastectomy",
+            "expanded_chunk": "radical mastectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "axillary lymph node dissection",
+            "expanded_chunk": "axillary lymph node dissection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "planned",
+            "expanded_chunk": "planned",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "regional anesthesia",
+            "expanded_chunk": "regional anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "thoracic segmental spinal anesthesia",
+            "expanded_chunk": "thoracic segmental spinal anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "risk",
+            "expanded_chunk": "risk",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "benefit",
+            "expanded_chunk": "benefit",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "ratio",
+            "expanded_chunk": "benefit ratio",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "general anesthesia",
+            "expanded_chunk": "general anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, radical mastectomy and axillary lymph node dissection was planned under regional anesthesia (thoracic segmental spinal anesthesia), considering the risk-benefit ratio of general anesthesia."
+        },
+        {
+            "original_core": "pre",
+            "expanded_chunk": "pre",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "anesthetic checkup",
+            "expanded_chunk": "anesthetic checkup",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "investigations",
+            "expanded_chunk": "routine investigations",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "clinical blood count",
+            "expanded_chunk": "clinical blood count",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "kidney function test",
+            "expanded_chunk": "kidney function test",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "electrocardiogram",
+            "expanded_chunk": "electrocardiogram",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "ECG",
+            "expanded_chunk": "ECG",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "dimensional",
+            "expanded_chunk": "dimensional",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "2D",
+            "expanded_chunk": "2D",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "echo",
+            "expanded_chunk": "echo",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "computer tomography",
+            "expanded_chunk": "computer tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "chest",
+            "expanded_chunk": "chest",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "severity",
+            "expanded_chunk": "severity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "bronchiectasis",
+            "expanded_chunk": "bronchiectasis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "respiratory physician",
+            "expanded_chunk": "respiratory physician",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "opinion",
+            "expanded_chunk": "respiratory physician opinion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A pre-anesthetic checkup was done, and routine investigations like clinical blood count electrolytes, kidney function test, electrocardiogram (ECG), and two-dimensional (2D) echo were advised, including a computer tomography (CT) scan of the chest to see the severity of bronchiectasis and a respiratory physician opinion was taken ."
+        },
+        {
+            "original_core": "Red arrows",
+            "expanded_chunk": "Red arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Red arrows showing chronic obstructive pulmonary disease lung; Yellow arrows showing kyphoscoliotic spine."
+        },
+        {
+            "original_core": "chronic obstructive pulmonary disease",
+            "expanded_chunk": "chronic obstructive pulmonary disease",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Red arrows showing chronic obstructive pulmonary disease lung; Yellow arrows showing kyphoscoliotic spine."
+        },
+        {
+            "original_core": "lung",
+            "expanded_chunk": "chronic obstructive pulmonary disease lung",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Red arrows showing chronic obstructive pulmonary disease lung; Yellow arrows showing kyphoscoliotic spine."
+        },
+        {
+            "original_core": "Yellow arrows",
+            "expanded_chunk": "Yellow arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Red arrows showing chronic obstructive pulmonary disease lung; Yellow arrows showing kyphoscoliotic spine."
+        },
+        {
+            "original_core": "kyphoscoliotic spine",
+            "expanded_chunk": "kyphoscoliotic spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Red arrows showing chronic obstructive pulmonary disease lung; Yellow arrows showing kyphoscoliotic spine."
+        },
+        {
+            "original_core": "Written",
+            "expanded_chunk": "Written",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "risk",
+            "expanded_chunk": "risk",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "type of anesthesia",
+            "expanded_chunk": "type of anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "American Society of Anaesthesiology physical status III",
+            "expanded_chunk": "American Society of Anaesthesiology physical status III",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "oral",
+            "expanded_chunk": "oral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "radical mastectomy",
+            "expanded_chunk": "radical mastectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "axillary lymph node dissection",
+            "expanded_chunk": "axillary lymph node dissection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "nebulization",
+            "expanded_chunk": "nebulization",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "respiratory physician",
+            "expanded_chunk": "respiratory physician",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Written informed consent was taken explaining the risk and type of anesthesia under the American Society of Anaesthesiology physical status III. A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was informed to stay nil per oral for six hours before radical mastectomy and axillary lymph node dissection and to continue nebulization as advised by the respiratory physician."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "operation",
+            "expanded_chunk": "operation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "theatre",
+            "expanded_chunk": "operation theatre",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was shifted to the operation theatre."
+        },
+        {
+            "original_core": "intravenous line",
+            "expanded_chunk": "wide bore intravenous line",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A wide bore intravenous line of 18 gauge was secured on the right upper extremity that is opposite to the operative site."
+        },
+        {
+            "original_core": "right upper extremity",
+            "expanded_chunk": "right upper extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A wide bore intravenous line of 18 gauge was secured on the right upper extremity that is opposite to the operative site."
+        },
+        {
+            "original_core": "operative site",
+            "expanded_chunk": "operative site",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A wide bore intravenous line of 18 gauge was secured on the right upper extremity that is opposite to the operative site."
+        },
+        {
+            "original_core": "ASA I",
+            "expanded_chunk": "five ASA I",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "monitors",
+            "expanded_chunk": "five ASA I monitors",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "vitals",
+            "expanded_chunk": "vitals",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "checked",
+            "expanded_chunk": "checked",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "heart rate",
+            "expanded_chunk": "heart rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "min",
+            "expanded_chunk": "min",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "blood pressure",
+            "expanded_chunk": "blood pressure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "mmHg",
+            "expanded_chunk": "88 mmHg",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "saturation",
+            "expanded_chunk": "saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "room air",
+            "expanded_chunk": "room air",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "oxygen",
+            "expanded_chunk": "oxygen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "liters",
+            "expanded_chunk": "two liters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "Injection",
+            "expanded_chunk": "Injection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "injection",
+            "expanded_chunk": "injection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "intravenously",
+            "expanded_chunk": "intravenously",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All five ASA I monitors were attached, and vitals were checked - heart rate of 86/min, blood pressure of 144/88 mmHg, a saturation of 92% in the room air, with oxygen at two liters maintaining 96%. Injection hydrocortisone 100 mg and injection ondansetron 4 mg were given intravenously."
+        },
+        {
+            "original_core": "Thoracic segmental",
+            "expanded_chunk": "Thoracic segmental",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "spinal anesthesia",
+            "expanded_chunk": "Thoracic segmental spinal anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "right lateral position",
+            "expanded_chunk": "right lateral position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "aseptic precautions",
+            "expanded_chunk": "aseptic precautions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "T4",
+            "expanded_chunk": "T4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "interspace",
+            "expanded_chunk": "5 interspace",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "infiltration",
+            "expanded_chunk": "infiltration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "plain",
+            "expanded_chunk": "plain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "lignocaine",
+            "expanded_chunk": "plain lignocaine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "anesthetic",
+            "expanded_chunk": "local anesthetic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracic segmental spinal anesthesia was performed in the right lateral position under all aseptic precautions at T4-5 interspace after infiltration with 1 ml of plain lignocaine 2% as a local anesthetic."
+        },
+        {
+            "original_core": "subarachnoid block",
+            "expanded_chunk": "subarachnoid block",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "combination",
+            "expanded_chunk": "combination",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "isobaric bupivacaine",
+            "expanded_chunk": "0.5% isobaric bupivacaine",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "fentanyl",
+            "expanded_chunk": "fentanyl",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "free flow",
+            "expanded_chunk": "free flow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "cerebrospinal fluid",
+            "expanded_chunk": "clear cerebrospinal fluid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using a 25G quincke spinal needle, a subarachnoid block was given with a combination of 1 ml of 0.5% isobaric bupivacaine and 25 mcg of fentanyl after confirming the free flow of clear cerebrospinal fluid."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "supine position",
+            "expanded_chunk": "supine position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "oxygen mask",
+            "expanded_chunk": "oxygen mask",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was turned to the supine position immediately, and the oxygen mask was attached."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "monitored",
+            "expanded_chunk": "monitored",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "sensory",
+            "expanded_chunk": "sensory",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "motor blockade",
+            "expanded_chunk": "motor blockade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "8 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "subarachnoid block",
+            "expanded_chunk": "subarachnoid block",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was vigilantly monitored vitally till the required sensory and motor blockade was achieved at T1-8 level within 8 minutes of performing a subarachnoid block."
+        },
+        {
+            "original_core": "Injection glycopyrrolate",
+            "expanded_chunk": "Injection glycopyrrolate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "injection atropine",
+            "expanded_chunk": "injection atropine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "injection mephentermine",
+            "expanded_chunk": "injection mephentermine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "loaded",
+            "expanded_chunk": "loaded",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "handy",
+            "expanded_chunk": "handy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "bradycardia",
+            "expanded_chunk": "bradycardia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "hypotension",
+            "expanded_chunk": "hypotension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection glycopyrrolate, injection atropine, and injection mephentermine were kept loaded and handy in case needed for bradycardia or hypotension."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T1-T8 was completed within 8 minutes of a subarachnoid block, and the case was started."
+        },
+        {
+            "original_core": "T8",
+            "expanded_chunk": "T8",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T1-T8 was completed within 8 minutes of a subarachnoid block, and the case was started."
+        },
+        {
+            "original_core": "subarachnoid block",
+            "expanded_chunk": "subarachnoid block",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T1-T8 was completed within 8 minutes of a subarachnoid block, and the case was started."
+        },
+        {
+            "original_core": "case",
+            "expanded_chunk": "case",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T1-T8 was completed within 8 minutes of a subarachnoid block, and the case was started."
+        },
+        {
+            "original_core": "started",
+            "expanded_chunk": "started",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T1-T8 was completed within 8 minutes of a subarachnoid block, and the case was started."
+        },
+        {
+            "original_core": "vitals",
+            "expanded_chunk": "vitals",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "50 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "complained",
+            "expanded_chunk": "grade intraductal breast carcinoma complained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "hoarseness of voice",
+            "expanded_chunk": "hoarseness of voice",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "counseled",
+            "expanded_chunk": "counseled",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "monitored",
+            "expanded_chunk": "monitored",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The vitals were very stable when suddenly, after 50 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice and was counseled and cautiously monitored."
+        },
+        {
+            "original_core": "breathing difficulties",
+            "expanded_chunk": "breathing difficulties",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "5 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "patient saturation",
+            "expanded_chunk": "patient saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "heart rate",
+            "expanded_chunk": "heart rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "min",
+            "expanded_chunk": "min",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There we noticed some breathing difficulties for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma, and within 5 minutes, patient saturation dropped from 96% to 92% to 85% to 70%, and heart rate dropped to 49/min."
+        },
+        {
+            "original_core": "oxygen mask",
+            "expanded_chunk": "oxygen mask",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately the oxygen mask was held, and an injection of atropine 0.6 mg was given."
+        },
+        {
+            "original_core": "injection",
+            "expanded_chunk": "injection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately the oxygen mask was held, and an injection of atropine 0.6 mg was given."
+        },
+        {
+            "original_core": "atropine",
+            "expanded_chunk": "atropine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Immediately the oxygen mask was held, and an injection of atropine 0.6 mg was given."
+        },
+        {
+            "original_core": "intubate",
+            "expanded_chunk": "intubate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "delay",
+            "expanded_chunk": "delay",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We planned to intubate A 68-year-old female diagnosed with high-grade intraductal breast carcinoma without any delay."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "intraductal breast carcinoma's",
+            "expanded_chunk": "grade intraductal breast carcinoma's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "saturation",
+            "expanded_chunk": "saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "saturation increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "cuffed",
+            "expanded_chunk": "cuffed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "endotracheal tube",
+            "expanded_chunk": "endotracheal tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "ETT",
+            "expanded_chunk": "ETT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's saturation increased, and A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated with cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After bilateral air entry was checked, cuffed endotracheal tube (ETT) number seven was fixed to 20."
+        },
+        {
+            "original_core": "air entry",
+            "expanded_chunk": "bilateral air entry",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After bilateral air entry was checked, cuffed endotracheal tube (ETT) number seven was fixed to 20."
+        },
+        {
+            "original_core": "cuffed",
+            "expanded_chunk": "cuffed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After bilateral air entry was checked, cuffed endotracheal tube (ETT) number seven was fixed to 20."
+        },
+        {
+            "original_core": "endotracheal tube",
+            "expanded_chunk": "endotracheal tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After bilateral air entry was checked, cuffed endotracheal tube (ETT) number seven was fixed to 20."
+        },
+        {
+            "original_core": "ETT",
+            "expanded_chunk": "ETT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After bilateral air entry was checked, cuffed endotracheal tube (ETT) number seven was fixed to 20."
+        },
+        {
+            "original_core": "surgeon",
+            "expanded_chunk": "surgeon",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After that, the surgeon continued surgery for the next two hours."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After that, the surgeon continued surgery for the next two hours."
+        },
+        {
+            "original_core": "hours",
+            "expanded_chunk": "next two hours",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After that, the surgeon continued surgery for the next two hours."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "anesthesia",
+            "expanded_chunk": "anesthesia",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "cuffed",
+            "expanded_chunk": "cuffed",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "endotracheal tube",
+            "expanded_chunk": "endotracheal tube",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "ETT",
+            "expanded_chunk": "ETT",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "But to our surprise, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma didn't require anesthesia to maintain cuffed endotracheal tube (ETT) number seven."
+        },
+        {
+            "original_core": "oxygen",
+            "expanded_chunk": "oxygen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Just oxygen was kept with air at two liters."
+        },
+        {
+            "original_core": "air",
+            "expanded_chunk": "air",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Just oxygen was kept with air at two liters."
+        },
+        {
+            "original_core": "liters",
+            "expanded_chunk": "two liters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Just oxygen was kept with air at two liters."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "awake",
+            "expanded_chunk": "awake",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "cooperative",
+            "expanded_chunk": "cooperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "commands",
+            "expanded_chunk": "commands",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was awake, cooperative, and following commands."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "started",
+            "expanded_chunk": "grade intraductal breast carcinoma started",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "moving",
+            "expanded_chunk": "moving",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "intraductal breast carcinoma's hands",
+            "expanded_chunk": "grade intraductal breast carcinoma's hands",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "legs",
+            "expanded_chunk": "legs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "sevoflurane",
+            "expanded_chunk": "sevoflurane",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "last 10 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the end of surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma started moving A 68-year-old female diagnosed with high-grade intraductal breast carcinoma's hands and legs, for which we had to start sevoflurane for the last 10 minutes."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "extubated",
+            "expanded_chunk": "extubated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "driving",
+            "expanded_chunk": "driving",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "hands",
+            "expanded_chunk": "hands",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "legs",
+            "expanded_chunk": "legs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "commands",
+            "expanded_chunk": "commands",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After surgery, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, driving his hands and legs and following commands."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "hours",
+            "expanded_chunk": "two hours",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "two hours post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "op",
+            "expanded_chunk": "op",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "recovery",
+            "expanded_chunk": "op recovery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "followed up",
+            "expanded_chunk": "followed up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "three days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "neurological deficit",
+            "expanded_chunk": "other neurological deficit",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was observed for two hours post-op recovery and followed up for three days for any other neurological deficit."
+        },
+        {
+            "original_core": "thoracic segmental",
+            "expanded_chunk": "thoracic segmental",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "spinal anesthesia plan",
+            "expanded_chunk": "thoracic segmental spinal anesthesia plan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "T4",
+            "expanded_chunk": "T4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracic segmental spinal anesthesia plan was executed well in A 68-year-old female diagnosed with high-grade intraductal breast carcinoma at the T4-5 level."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The level of T1-T8 was achieved within 8 minutes."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The level of T1-T8 was achieved within 8 minutes."
+        },
+        {
+            "original_core": "T8",
+            "expanded_chunk": "T8",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The level of T1-T8 was achieved within 8 minutes."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "8 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The level of T1-T8 was achieved within 8 minutes."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "complained",
+            "expanded_chunk": "grade intraductal breast carcinoma complained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "hoarseness of voice",
+            "expanded_chunk": "hoarseness of voice",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "50 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma complained of hoarseness of voice after 50 minutes."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "restless",
+            "expanded_chunk": "restless",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "complained",
+            "expanded_chunk": "complained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "breathing difficulty",
+            "expanded_chunk": "breathing difficulty",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "minutes",
+            "expanded_chunk": "60 minutes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "oxygen flow",
+            "expanded_chunk": "oxygen flow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "liters",
+            "expanded_chunk": "six liters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma got restless and complained of breathing difficulty at 60 minutes; thus, oxygen flow was increased to six liters."
+        },
+        {
+            "original_core": "SpO2",
+            "expanded_chunk": "SpO2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, SpO2 suddenly started dropping to 70%, and the heart rate dropped to 45/min."
+        },
+        {
+            "original_core": "dropping",
+            "expanded_chunk": "dropping",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, SpO2 suddenly started dropping to 70%, and the heart rate dropped to 45/min."
+        },
+        {
+            "original_core": "heart rate",
+            "expanded_chunk": "heart rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, SpO2 suddenly started dropping to 70%, and the heart rate dropped to 45/min."
+        },
+        {
+            "original_core": "min",
+            "expanded_chunk": "min",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, SpO2 suddenly started dropping to 70%, and the heart rate dropped to 45/min."
+        },
+        {
+            "original_core": "mask",
+            "expanded_chunk": "mask",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mask with circuit was held with 100% oxygen with which saturation started to increase."
+        },
+        {
+            "original_core": "circuit",
+            "expanded_chunk": "circuit",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mask with circuit was held with 100% oxygen with which saturation started to increase."
+        },
+        {
+            "original_core": "oxygen",
+            "expanded_chunk": "100% oxygen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mask with circuit was held with 100% oxygen with which saturation started to increase."
+        },
+        {
+            "original_core": "saturation",
+            "expanded_chunk": "saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mask with circuit was held with 100% oxygen with which saturation started to increase."
+        },
+        {
+            "original_core": "increase",
+            "expanded_chunk": "increase",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The mask with circuit was held with 100% oxygen with which saturation started to increase."
+        },
+        {
+            "original_core": "Injection atropine",
+            "expanded_chunk": "Injection atropine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection atropine 0.6 mcg was given to treat bradycardia."
+        },
+        {
+            "original_core": "treat",
+            "expanded_chunk": "treat",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection atropine 0.6 mcg was given to treat bradycardia."
+        },
+        {
+            "original_core": "bradycardia",
+            "expanded_chunk": "bradycardia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Injection atropine 0.6 mcg was given to treat bradycardia."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At 60 minutes, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was intubated, and after getting vitally stable, surgery was continued."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "oxygen",
+            "expanded_chunk": "oxygen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "air",
+            "expanded_chunk": "air",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "anesthetic agents",
+            "expanded_chunk": "other anesthetic agents",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "cuffed",
+            "expanded_chunk": "cuffed",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "endotracheal tube",
+            "expanded_chunk": "endotracheal tube",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "ETT",
+            "expanded_chunk": "ETT",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was maintained on oxygen and air; no other anesthetic agents were required to maintain cuffed endotracheal tube (ETT) number seven for A 68-year-old female diagnosed with high-grade intraductal breast carcinoma."
+        },
+        {
+            "original_core": "Surgery",
+            "expanded_chunk": "Surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Surgery was continued for two hours."
+        },
+        {
+            "original_core": "hours",
+            "expanded_chunk": "two hours",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Surgery was continued for two hours."
+        },
+        {
+            "original_core": "hours",
+            "expanded_chunk": "three hours",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "old female diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "grade",
+            "expanded_chunk": "grade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "intraductal breast carcinoma",
+            "expanded_chunk": "grade intraductal breast carcinoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "extubated",
+            "expanded_chunk": "extubated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "conscious",
+            "expanded_chunk": "conscious",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "commands",
+            "expanded_chunk": "commands",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "heart rate",
+            "expanded_chunk": "heart rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "min",
+            "expanded_chunk": "min",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "blood pressure",
+            "expanded_chunk": "blood pressure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "BP",
+            "expanded_chunk": "BP",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "mmHg",
+            "expanded_chunk": "76 mmHg",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        },
+        {
+            "original_core": "saturation",
+            "expanded_chunk": "saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After three hours, A 68-year-old female diagnosed with high-grade intraductal breast carcinoma was extubated, conscious, following commands, and vitally stable with a heart rate of 82/min, blood pressure (BP) of 132/76 mmHg, and maintaining saturation of 100%."
+        }
+    ]
+}

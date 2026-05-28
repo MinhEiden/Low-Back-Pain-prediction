@@ -1,0 +1,2502 @@
+{
+    "document_id": "resolved_PMID39892290",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "outpatient clinic",
+            "expanded_chunk": "outpatient clinic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "skin fold",
+            "expanded_chunk": "skin fold",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "birth",
+            "expanded_chunk": "birth",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "abnormalities",
+            "expanded_chunk": "abnormalities",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "spinal cord",
+            "expanded_chunk": "spinal cord",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "injuries",
+            "expanded_chunk": "injuries",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "impairments",
+            "expanded_chunk": "impairments",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "good condition",
+            "expanded_chunk": "good condition",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "satisfactory",
+            "expanded_chunk": "satisfactory",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "feeding",
+            "expanded_chunk": "satisfactory feeding",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "playing behavior",
+            "expanded_chunk": "playing behavior",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "intradural extramedullary lesion",
+            "expanded_chunk": "intradural extramedullary lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "presence",
+            "expanded_chunk": "presence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "epidermoid cysts",
+            "expanded_chunk": "several epidermoid cysts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "lumbosacral MRI",
+            "expanded_chunk": "lumbosacral MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "surgical procedure",
+            "expanded_chunk": "surgical procedure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "laminectomy",
+            "expanded_chunk": "laminectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "durotomy",
+            "expanded_chunk": "durotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "tumor",
+            "expanded_chunk": "tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI. A 2-year-old female underwent a surgical procedure called laminectomy and durotomy to remove a tumor."
+        },
+        {
+            "original_core": "histological examination",
+            "expanded_chunk": "histological examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The histological examination confirmed the diagnosis of an epidermoid cyst."
+        },
+        {
+            "original_core": "diagnosis",
+            "expanded_chunk": "diagnosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The histological examination confirmed the diagnosis of an epidermoid cyst."
+        },
+        {
+            "original_core": "epidermoid cyst",
+            "expanded_chunk": "epidermoid cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The histological examination confirmed the diagnosis of an epidermoid cyst."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "outpatient clinic",
+            "expanded_chunk": "outpatient clinic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "skin fold",
+            "expanded_chunk": "skin fold",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "birth",
+            "expanded_chunk": "birth",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "abnormalities",
+            "expanded_chunk": "abnormalities",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "spinal cord",
+            "expanded_chunk": "spinal cord",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "injuries",
+            "expanded_chunk": "injuries",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "impairments",
+            "expanded_chunk": "impairments",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "good condition",
+            "expanded_chunk": "good condition",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "satisfactory",
+            "expanded_chunk": "satisfactory",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "feeding",
+            "expanded_chunk": "satisfactory feeding",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "playing behavior",
+            "expanded_chunk": "playing behavior",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female had no impairments and was in good condition, displaying satisfactory feeding and playing behavior."
+        },
+        {
+            "original_core": "epidermoid cyst",
+            "expanded_chunk": "epidermoid cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "spina bifida",
+            "expanded_chunk": "spina bifida",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "initially",
+            "expanded_chunk": "spina bifida initially",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "location",
+            "expanded_chunk": "location",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "lesion",
+            "expanded_chunk": "lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "lumbar spine",
+            "expanded_chunk": "lumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "minimal",
+            "expanded_chunk": "minimal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "minimal symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "resembled",
+            "expanded_chunk": "resembled",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "spina bifida",
+            "expanded_chunk": "spina bifida",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We suspected an epidermoid cyst was spina bifida initially because the location of the lesion was in the lumbar spine, and A 2-year-old female presented with minimal symptoms that resembled spina bifida and decided to do an MRI."
+        },
+        {
+            "original_core": "intradural extramedullary lesion",
+            "expanded_chunk": "intradural extramedullary lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "presence",
+            "expanded_chunk": "presence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "epidermoid cysts",
+            "expanded_chunk": "several epidermoid cysts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "lumbosacral MRI",
+            "expanded_chunk": "lumbosacral MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI ."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "contrast",
+            "expanded_chunk": "contrast",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "dark",
+            "expanded_chunk": "dark",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T1 hypointense",
+            "expanded_chunk": "T1 hypointense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "L4 region",
+            "expanded_chunk": "L4 region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "spinal cord",
+            "expanded_chunk": "spinal cord",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "1Preoperative magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "thoracolumbar spine",
+            "expanded_chunk": "thoracolumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the cauda equina.Fig. 1Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "imaging",
+            "expanded_chunk": "imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "views",
+            "expanded_chunk": "following views",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "hypo",
+            "expanded_chunk": "hypo",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "intense",
+            "expanded_chunk": "intense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "hyper",
+            "expanded_chunk": "hyper",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "intense",
+            "expanded_chunk": "intense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "1 Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "1 Preoperative magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "thoracolumbar spine",
+            "expanded_chunk": "thoracolumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The imaging included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images.Fig. 1 Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine revealed an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows)."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "Preoperative magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "thoracolumbar spine",
+            "expanded_chunk": "thoracolumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "views",
+            "expanded_chunk": "following views",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "hypo",
+            "expanded_chunk": "hypo",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "intense",
+            "expanded_chunk": "intense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T1",
+            "expanded_chunk": "T1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "hyper",
+            "expanded_chunk": "hyper",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "intense",
+            "expanded_chunk": "intense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative magnetic resonance imaging (MRI) of the thoracolumbar spine included the following views: (a) T1-weighted sagittal, (b) T2-weighted sagittal, (c) T2-weighted axial at L3, and (d) T2-weighted axial at L4. an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) appeared hypo-intense on the T1-weighted images and hyper-intense on the T2-weighted images."
+        },
+        {
+            "original_core": "intraoperative imaging",
+            "expanded_chunk": "intraoperative imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "mobile C",
+            "expanded_chunk": "mobile C",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "site",
+            "expanded_chunk": "appropriate site",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "skin incision",
+            "expanded_chunk": "skin incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We employed intraoperative imaging using a mobile C-Arm to precisely locate an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) and determine the appropriate site for the skin incision."
+        },
+        {
+            "original_core": "laminectomy",
+            "expanded_chunk": "laminectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We conducted a laminectomy followed by a durotomy at the L3-L4 region level."
+        },
+        {
+            "original_core": "durotomy",
+            "expanded_chunk": "durotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We conducted a laminectomy followed by a durotomy at the L3-L4 region level."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We conducted a laminectomy followed by a durotomy at the L3-L4 region level."
+        },
+        {
+            "original_core": "L4 region",
+            "expanded_chunk": "L4 region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We conducted a laminectomy followed by a durotomy at the L3-L4 region level."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L4 region level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We conducted a laminectomy followed by a durotomy at the L3-L4 region level."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "posterior lumbar laminectomy procedure",
+            "expanded_chunk": "posterior lumbar laminectomy procedure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "tumor",
+            "expanded_chunk": "tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "removal",
+            "expanded_chunk": "tumor removal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "consent",
+            "expanded_chunk": "consent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "parents",
+            "expanded_chunk": "parents",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female underwent a posterior lumbar laminectomy procedure to The tumor removal an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows), with consent from parents."
+        },
+        {
+            "original_core": "lesion's capsule",
+            "expanded_chunk": "lesion's capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "boundary",
+            "expanded_chunk": "distinct boundary",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "adhesion",
+            "expanded_chunk": "firm adhesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "nerve roots",
+            "expanded_chunk": "nerve roots",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "blood vessels",
+            "expanded_chunk": "blood vessels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "cauda equina region",
+            "expanded_chunk": "cauda equina region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule was well-defined with a distinct boundary and exhibited firm adhesion to the surrounding nerve roots and blood vessels in the cauda equina region."
+        },
+        {
+            "original_core": "lesion's capsule",
+            "expanded_chunk": "lesion's capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule had a shiny, smooth, and friable consistency."
+        },
+        {
+            "original_core": "shiny",
+            "expanded_chunk": "shiny",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule had a shiny, smooth, and friable consistency."
+        },
+        {
+            "original_core": "smooth",
+            "expanded_chunk": "smooth",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule had a shiny, smooth, and friable consistency."
+        },
+        {
+            "original_core": "consistency",
+            "expanded_chunk": "friable consistency",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lesion's capsule had a shiny, smooth, and friable consistency."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "guidance",
+            "expanded_chunk": "microscopic guidance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "cyst",
+            "expanded_chunk": "cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "lesion's capsule",
+            "expanded_chunk": "lesion's capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "evaluated",
+            "expanded_chunk": "evaluated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "removed",
+            "expanded_chunk": "removed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "adjacent",
+            "expanded_chunk": "adjacent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "nerve roots",
+            "expanded_chunk": "adjacent nerve roots",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Under microscopic guidance, the cyst and The lesion's capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots."
+        },
+        {
+            "original_core": "lesion's",
+            "expanded_chunk": "lesion's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Macroscopically, The lesion's appeared as a single-chambered, soft cyst containing friable material ."
+        },
+        {
+            "original_core": "single",
+            "expanded_chunk": "single",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Macroscopically, The lesion's appeared as a single-chambered, soft cyst containing friable material ."
+        },
+        {
+            "original_core": "chambered",
+            "expanded_chunk": "chambered",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Macroscopically, The lesion's appeared as a single-chambered, soft cyst containing friable material ."
+        },
+        {
+            "original_core": "soft cyst",
+            "expanded_chunk": "soft cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Macroscopically, The lesion's appeared as a single-chambered, soft cyst containing friable material ."
+        },
+        {
+            "original_core": "Histological analysis",
+            "expanded_chunk": "Histological analysis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "squamous epithelium",
+            "expanded_chunk": "squamous epithelium",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "lumen",
+            "expanded_chunk": "lumen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "keratin masses",
+            "expanded_chunk": "keratin masses",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "amorphous material",
+            "expanded_chunk": "amorphous material",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "fibrous stroma",
+            "expanded_chunk": "fibrous stroma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma ."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The findings were consistent with an epidermoid cyst [8].Fig. 2Intraoperative images."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The findings were consistent with an epidermoid cyst [8].Fig. 2Intraoperative images."
+        },
+        {
+            "original_core": "epidermoid cyst",
+            "expanded_chunk": "epidermoid cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The findings were consistent with an epidermoid cyst [8].Fig. 2Intraoperative images."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "2Intraoperative images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The findings were consistent with an epidermoid cyst [8].Fig. 2Intraoperative images."
+        },
+        {
+            "original_core": "tumor removal",
+            "expanded_chunk": "tumor removal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "guidance",
+            "expanded_chunk": "microscopic guidance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "laminectomy",
+            "expanded_chunk": "laminectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "dural incision",
+            "expanded_chunk": "dural incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "exposed",
+            "expanded_chunk": "exposed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "spilled",
+            "expanded_chunk": "spilled",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "tumor material",
+            "expanded_chunk": "spilled tumor material",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "tumor mass",
+            "expanded_chunk": "tumor mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "lesion's capsule",
+            "expanded_chunk": "lesion's capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "microscopic examination",
+            "expanded_chunk": "3The microscopic examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "magnification",
+            "expanded_chunk": "magnification",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "scale bar",
+            "expanded_chunk": "scale bar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "40×",
+            "expanded_chunk": "40×",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "cystic structure",
+            "expanded_chunk": "cystic structure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "squamous epithelium",
+            "expanded_chunk": "squamous epithelium",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "lumen",
+            "expanded_chunk": "lumen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "keratinous material",
+            "expanded_chunk": "keratinous material",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "amorphous masses",
+            "expanded_chunk": "amorphous masses",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "amidst",
+            "expanded_chunk": "amorphous masses amidst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "fibrous stroma",
+            "expanded_chunk": "fibrous stroma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "mature",
+            "expanded_chunk": "mature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "adipocytes",
+            "expanded_chunk": "mature adipocytes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "epidermoid cyst",
+            "expanded_chunk": "epidermoid cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "Intraoperative",
+            "expanded_chunk": "3 Intraoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "3 Intraoperative images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule.Fig. 2Fig. 3The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst.Fig. 3 Intraoperative images."
+        },
+        {
+            "original_core": "tumor removal",
+            "expanded_chunk": "tumor removal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "microscopic",
+            "expanded_chunk": "microscopic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "guidance",
+            "expanded_chunk": "microscopic guidance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "laminectomy",
+            "expanded_chunk": "laminectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "dural incision",
+            "expanded_chunk": "dural incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "exposed",
+            "expanded_chunk": "exposed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "spilled",
+            "expanded_chunk": "spilled",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "tumor material",
+            "expanded_chunk": "spilled tumor material",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "tumor mass",
+            "expanded_chunk": "tumor mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "lesion's capsule",
+            "expanded_chunk": "lesion's capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tumor removal was carried out under microscopic guidance. (a) Following a laminectomy from L3 to L4 and a dural incision, an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) was fully exposed. (b) Both the spilled tumor material and the tumor mass were extracted, along with The lesion's capsule."
+        },
+        {
+            "original_core": "microscopic examination",
+            "expanded_chunk": "microscopic examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "magnification",
+            "expanded_chunk": "magnification",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "scale bar",
+            "expanded_chunk": "scale bar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "40×",
+            "expanded_chunk": "40×",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "intradural extramedullary spinal cord tumor",
+            "expanded_chunk": "intradural extramedullary spinal cord tumor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "T12–L1 level",
+            "expanded_chunk": "T12–L1 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "white arrows",
+            "expanded_chunk": "white arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "cystic structure",
+            "expanded_chunk": "cystic structure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "squamous epithelium",
+            "expanded_chunk": "squamous epithelium",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "lumen",
+            "expanded_chunk": "lumen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "keratinous material",
+            "expanded_chunk": "keratinous material",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "amorphous masses",
+            "expanded_chunk": "amorphous masses",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "amidst",
+            "expanded_chunk": "amorphous masses amidst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "fibrous stroma",
+            "expanded_chunk": "fibrous stroma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "mature",
+            "expanded_chunk": "mature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "adipocytes",
+            "expanded_chunk": "mature adipocytes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "epidermoid cyst",
+            "expanded_chunk": "epidermoid cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The microscopic examination (magnification and scale bar: 4× and 40×) of an intradural extramedullary spinal cord tumor located at the T12–L1 level (indicated by white arrows) reveals a cystic structure lined with squamous epithelium, with the lumen containing keratinous material and amorphous masses amidst fibrous stroma and mature adipocytes, consistent with an epidermoid cyst."
+        },
+        {
+            "original_core": "surgical procedure",
+            "expanded_chunk": "surgical procedure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "antibiotic treatment",
+            "expanded_chunk": "antibiotic treatment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "rehabilitation",
+            "expanded_chunk": "rehabilitation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Following the surgical procedure, A 2-year-old female received antibiotic treatment and underwent rehabilitation."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "discharged",
+            "expanded_chunk": "discharged",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "hospital",
+            "expanded_chunk": "hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "5 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 2-year-old female was discharged from the hospital after 5 days."
+        },
+        {
+            "original_core": "week",
+            "expanded_chunk": "week",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "week post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "operation",
+            "expanded_chunk": "operation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "neurogenic",
+            "expanded_chunk": "neurogenic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During 1-week post-operation of the follow-up, A 2-year-old female experienced neurogenic bladder dysfunction."
+        },
+        {
+            "original_core": "rehabilitation",
+            "expanded_chunk": "rehabilitation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "month follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+        },
+        {
+            "original_core": "complaints",
+            "expanded_chunk": "further complaints",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+        },
+        {
+            "original_core": "neurogenic",
+            "expanded_chunk": "neurogenic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "neurogenic bladder dysfunction might be due to minor trauma such as nerve root irritation, thus disrupting normal nerve signals."
+        },
+        {
+            "original_core": "minor trauma",
+            "expanded_chunk": "minor trauma",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "neurogenic bladder dysfunction might be due to minor trauma such as nerve root irritation, thus disrupting normal nerve signals."
+        },
+        {
+            "original_core": "nerve root irritation",
+            "expanded_chunk": "nerve root irritation",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "neurogenic bladder dysfunction might be due to minor trauma such as nerve root irritation, thus disrupting normal nerve signals."
+        },
+        {
+            "original_core": "normal nerve",
+            "expanded_chunk": "normal nerve",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "neurogenic bladder dysfunction might be due to minor trauma such as nerve root irritation, thus disrupting normal nerve signals."
+        },
+        {
+            "original_core": "signals",
+            "expanded_chunk": "normal nerve signals",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "neurogenic bladder dysfunction might be due to minor trauma such as nerve root irritation, thus disrupting normal nerve signals."
+        },
+        {
+            "original_core": "anatomical location",
+            "expanded_chunk": "anatomical location",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "lesion's",
+            "expanded_chunk": "lesion's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "nerves",
+            "expanded_chunk": "nerves",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "bladder",
+            "expanded_chunk": "bladder",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "S2",
+            "expanded_chunk": "S2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "S4",
+            "expanded_chunk": "S4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "control",
+            "expanded_chunk": "control",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "pudendal nerve",
+            "expanded_chunk": "pudendal nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "urethral sphincter",
+            "expanded_chunk": "external urethral sphincter",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This is proven because of the anatomical location of The lesion's at the L3-L4 level, which is where the nerves that innervate the bladder (S2-S4) control bladder contractions, and the pudendal nerve controls the external urethral sphincter."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "urologist",
+            "expanded_chunk": "urologist",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "bladder",
+            "expanded_chunk": "bladder",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "training",
+            "expanded_chunk": "bladder training",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "catheter removal method",
+            "expanded_chunk": "catheter removal method",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "2 weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "trained",
+            "expanded_chunk": "trained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "4–4 method",
+            "expanded_chunk": "4–4 method",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "2 weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "closed",
+            "expanded_chunk": "4 h closed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "drained",
+            "expanded_chunk": "4 h drained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "night",
+            "expanded_chunk": "night",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "drained",
+            "expanded_chunk": "night drained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4–4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+        },
+        {
+            "original_core": "response",
+            "expanded_chunk": "response",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "It turned out that the response was good, the trial of removing the catheter after 2 weeks."
+        },
+        {
+            "original_core": "trial",
+            "expanded_chunk": "trial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "It turned out that the response was good, the trial of removing the catheter after 2 weeks."
+        },
+        {
+            "original_core": "catheter",
+            "expanded_chunk": "catheter",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "It turned out that the response was good, the trial of removing the catheter after 2 weeks."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "2 weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "It turned out that the response was good, the trial of removing the catheter after 2 weeks."
+        },
+        {
+            "original_core": "MRI imaging",
+            "expanded_chunk": "MRI imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "MRI imaging post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "operation",
+            "expanded_chunk": "operation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "uncooperative",
+            "expanded_chunk": "uncooperative",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "female's",
+            "expanded_chunk": "old female's",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "parents",
+            "expanded_chunk": "parents",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        },
+        {
+            "original_core": "financial constraints",
+            "expanded_chunk": "financial constraints",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "FAMILY"
+            ],
+            "destination_box": "Family_History_Box",
+            "source_sentence": "MRI imaging post-operation was not performed as A 2-year-old female was uncooperative, and A 2-year-old female's parents faced financial constraints."
+        }
+    ]
+}

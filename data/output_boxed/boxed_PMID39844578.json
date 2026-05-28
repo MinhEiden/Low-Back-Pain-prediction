@@ -1,0 +1,2773 @@
+{
+    "document_id": "resolved_PMID39844578",
+    "extracted_entities": [
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "thoracolumbar pain",
+            "expanded_chunk": "thoracolumbar pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "mobility",
+            "expanded_chunk": "limited mobility",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "diagnosed",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "AS",
+            "expanded_chunk": "AS",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "dual complications",
+            "expanded_chunk": "dual complications",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "AL",
+            "expanded_chunk": "AL",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "ICSH",
+            "expanded_chunk": "ICSH",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported a 30‐year history of thoracolumbar pain and limited mobility and was diagnosed with AS with dual complications of AL and ICSH."
+        },
+        {
+            "original_core": "correction surgery",
+            "expanded_chunk": "correction surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "physical examination",
+            "expanded_chunk": "physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "x‐ray",
+            "expanded_chunk": "x‐ray",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "Blood HLA‐B27 examination",
+            "expanded_chunk": "Blood HLA‐B27 examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "radiological",
+            "expanded_chunk": "radiological",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "parameters",
+            "expanded_chunk": "radiological parameters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "degree",
+            "expanded_chunk": "degree",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "kyphosis",
+            "expanded_chunk": "kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "T1‐pelvic angle",
+            "expanded_chunk": "T1‐pelvic angle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before correction surgery, physical examination, x‐ray, CT, MRI and Blood HLA‐B27 examination were performed and a series of radiological parameters, including the degree of kyphosis and the T1‐pelvic angle (TPA), were measured."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "Several days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "Distal PSO",
+            "expanded_chunk": "Distal PSO",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "examinations",
+            "expanded_chunk": "examinations",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "check",
+            "expanded_chunk": "check",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "male's",
+            "expanded_chunk": "A 49‐year‐old male's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "physical condition",
+            "expanded_chunk": "physical condition",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Several days after surgery (Distal PSO was used), we performed examinations to check A 49‐year‐old male's physical condition which showed A 49‐year‐old male recovered remarkably."
+        },
+        {
+            "original_core": "CTA",
+            "expanded_chunk": "CTA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "male's",
+            "expanded_chunk": "49‐year‐old male's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "moved",
+            "expanded_chunk": "aorta moved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "osteotomy",
+            "expanded_chunk": "osteotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "side undamaged",
+            "expanded_chunk": "osteotomy side undamaged",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA was done, indicating that A 49‐year‐old male's aorta moved anteriorly with the osteotomy side undamaged."
+        },
+        {
+            "original_core": "morphological",
+            "expanded_chunk": "morphological",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "parameters",
+            "expanded_chunk": "morphological parameters",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "LL",
+            "expanded_chunk": "LL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "bone‐to‐bone",
+            "expanded_chunk": "significant bone‐to‐bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "fusion",
+            "expanded_chunk": "significant bone‐to‐bone fusion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "recovery",
+            "expanded_chunk": "successful recovery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of morphological parameters were measured again, including TPA, LL, and TK. CT and MRI were performed again, reflecting significant bone‐to‐bone fusion and successful recovery."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male relieved the symptoms and regained A 49‐year‐old male's daily activities."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male relieved the symptoms and regained A 49‐year‐old male's daily activities."
+        },
+        {
+            "original_core": "regained",
+            "expanded_chunk": "regained",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male relieved the symptoms and regained A 49‐year‐old male's daily activities."
+        },
+        {
+            "original_core": "male's",
+            "expanded_chunk": "49‐year‐old male's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male relieved the symptoms and regained A 49‐year‐old male's daily activities."
+        },
+        {
+            "original_core": "daily activities",
+            "expanded_chunk": "daily activities",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male relieved the symptoms and regained A 49‐year‐old male's daily activities."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male presented a 30‐year history of thoracolumbar pain and limited mobility."
+        },
+        {
+            "original_core": "thoracolumbar pain",
+            "expanded_chunk": "thoracolumbar pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male presented a 30‐year history of thoracolumbar pain and limited mobility."
+        },
+        {
+            "original_core": "mobility",
+            "expanded_chunk": "limited mobility",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male presented a 30‐year history of thoracolumbar pain and limited mobility."
+        },
+        {
+            "original_core": "thoracolumbar pain",
+            "expanded_chunk": "thoracolumbar pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "mobility",
+            "expanded_chunk": "limited mobility",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "gradually worsened",
+            "expanded_chunk": "limited mobility gradually worsened",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "right lower extremity decreasing",
+            "expanded_chunk": "right lower extremity decreasing",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "progressive",
+            "expanded_chunk": "progressive",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "plantar numbness",
+            "expanded_chunk": "progressive plantar numbness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "dorsiflexion",
+            "expanded_chunk": "limited dorsiflexion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "right foot",
+            "expanded_chunk": "right foot",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 30‐year history of thoracolumbar pain and limited mobility gradually worsened including the muscle strength of right lower extremity decreasing obviously, progressive plantar numbness, and limited dorsiflexion in the right foot."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "no history",
+            "expanded_chunk": "no history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "spinal trauma",
+            "expanded_chunk": "spinal trauma",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "infection",
+            "expanded_chunk": "infection",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "tumor",
+            "expanded_chunk": "tumor",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "family history",
+            "expanded_chunk": "family history",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "AS",
+            "expanded_chunk": "AS",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "FAMILY",
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "FAMILY",
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "body leaned",
+            "expanded_chunk": "body leaned",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "FAMILY",
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "standing",
+            "expanded_chunk": "standing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE",
+                "FAMILY",
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49‐year‐old male reported no history of spinal trauma, infection, tumor, surgery, or family history of AS. Physical examination showed that the body leaned forward when standing."
+        },
+        {
+            "original_core": "lost",
+            "expanded_chunk": "lost",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Normal spinal alighment was completely lost, with typical C‐shaped kyphosis laterally ."
+        },
+        {
+            "original_core": "C‐shaped kyphosis",
+            "expanded_chunk": "typical C‐shaped kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Normal spinal alighment was completely lost, with typical C‐shaped kyphosis laterally ."
+        },
+        {
+            "original_core": "laterally",
+            "expanded_chunk": "typical C‐shaped kyphosis laterally",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Normal spinal alighment was completely lost, with typical C‐shaped kyphosis laterally ."
+        },
+        {
+            "original_core": "flexion",
+            "expanded_chunk": "flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The flexion and extension movements of hip joints were limited."
+        },
+        {
+            "original_core": "extension",
+            "expanded_chunk": "extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The flexion and extension movements of hip joints were limited."
+        },
+        {
+            "original_core": "movements",
+            "expanded_chunk": "extension movements",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The flexion and extension movements of hip joints were limited."
+        },
+        {
+            "original_core": "hip joints",
+            "expanded_chunk": "hip joints",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The flexion and extension movements of hip joints were limited."
+        },
+        {
+            "original_core": "tibialis anterior",
+            "expanded_chunk": "tibialis anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "extensor digitorum longus",
+            "expanded_chunk": "extensor digitorum longus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "right extremity",
+            "expanded_chunk": "right extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "lost",
+            "expanded_chunk": "lost",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "tibialis anterior",
+            "expanded_chunk": "tibialis anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "extensor digitorum longus",
+            "expanded_chunk": "extensor digitorum longus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "right extremity's",
+            "expanded_chunk": "right extremity's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "mobility",
+            "expanded_chunk": "mobility",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The tibialis anterior and extensor digitorum longus of the right extremity completely lost The tibialis anterior and extensor digitorum longus of the right extremity's mobility."
+        },
+        {
+            "original_core": "Quadriceps reflexes",
+            "expanded_chunk": "Quadriceps reflexes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "Achilles tendon",
+            "expanded_chunk": "Achilles tendon",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "right extremity",
+            "expanded_chunk": "right extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "absent",
+            "expanded_chunk": "absent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "pathologic reflexes",
+            "expanded_chunk": "pathologic reflexes",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "detected",
+            "expanded_chunk": "detected",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Quadriceps reflexes and Achilles tendon reflexes of the right extremity were absent while no pathologic reflexes were detected."
+        },
+        {
+            "original_core": "sense of pain",
+            "expanded_chunk": "sense of pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The sense of pain and warmth in the right foot decreased."
+        },
+        {
+            "original_core": "right foot",
+            "expanded_chunk": "right foot",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The sense of pain and warmth in the right foot decreased."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "right foot decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The sense of pain and warmth in the right foot decreased."
+        },
+        {
+            "original_core": "General appearance",
+            "expanded_chunk": "General appearance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "General appearance of A 49‐year‐old male."
+        },
+        {
+            "original_core": "A 49‐year‐old",
+            "expanded_chunk": "A 49‐year‐old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "General appearance of A 49‐year‐old male."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "A 49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "General appearance of A 49‐year‐old male."
+        },
+        {
+            "original_core": "X‐ray",
+            "expanded_chunk": "X‐ray",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "X‐ray showed typical bamboo‐like changes without obvious coronal scoliosis."
+        },
+        {
+            "original_core": "changes",
+            "expanded_chunk": "typical bamboo‐like changes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "X‐ray showed typical bamboo‐like changes without obvious coronal scoliosis."
+        },
+        {
+            "original_core": "coronal scoliosis",
+            "expanded_chunk": "obvious coronal scoliosis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "X‐ray showed typical bamboo‐like changes without obvious coronal scoliosis."
+        },
+        {
+            "original_core": "thoracolumbar region",
+            "expanded_chunk": "thoracolumbar region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracolumbar region showed kyphosis between L1 and L2 with 35°."
+        },
+        {
+            "original_core": "kyphosis",
+            "expanded_chunk": "kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracolumbar region showed kyphosis between L1 and L2 with 35°."
+        },
+        {
+            "original_core": "L1",
+            "expanded_chunk": "L1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The thoracolumbar region showed kyphosis between L1 and L2 with 35°."
+        },
+        {
+            "original_core": "lumbar curve",
+            "expanded_chunk": "lumbar curve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lumbar curve was pathological kyphosis."
+        },
+        {
+            "original_core": "pathological kyphosis",
+            "expanded_chunk": "pathological kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lumbar curve was pathological kyphosis."
+        },
+        {
+            "original_core": "T1‐pelvic angle",
+            "expanded_chunk": "T1‐pelvic angle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "sacroiliac",
+            "expanded_chunk": "sacroiliac",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "hip joint space",
+            "expanded_chunk": "hip joint space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "narrowed",
+            "expanded_chunk": "narrowed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "lost",
+            "expanded_chunk": "lost",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "ossification",
+            "expanded_chunk": "ossification",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "anterior paravertebral ligaments",
+            "expanded_chunk": "anterior paravertebral ligaments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "facet joints",
+            "expanded_chunk": "facet joints",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "hyperostosis",
+            "expanded_chunk": "facet joints hyperostosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "high‐density",
+            "expanded_chunk": "high‐density",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "shadow",
+            "expanded_chunk": "high‐density shadow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "vertebral body edge",
+            "expanded_chunk": "vertebral body edge",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The T1‐pelvic angle (TPA) was 86° and the sacroiliac and hip joint space were either narrowed or lost . CT suggested ossification of the anterior paravertebral ligaments, facet joints hyperostosis and high‐density shadow at the vertebral body edge ."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "dilatation",
+            "expanded_chunk": "dilatation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "L1‐2",
+            "expanded_chunk": "L1‐2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "L1‐2 spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "C‐shape",
+            "expanded_chunk": "typical “C‐shape",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "signal area",
+            "expanded_chunk": "high signal area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "fat‐suppressed image",
+            "expanded_chunk": "fat‐suppressed image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "spinal cord end protruding ventrally",
+            "expanded_chunk": "spinal cord end protruding ventrally",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "paravertebral muscle biopsy",
+            "expanded_chunk": "paravertebral muscle biopsy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "inflammatory cell",
+            "expanded_chunk": "inflammatory cell",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "inferring",
+            "expanded_chunk": "inflammatory cell infiltration inferring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "chronic inflammation",
+            "expanded_chunk": "chronic inflammation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "anterior",
+            "expanded_chunk": "anterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "thinning",
+            "expanded_chunk": "thinning",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "rupture",
+            "expanded_chunk": "rupture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "defect",
+            "expanded_chunk": "defect",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Most notably, MRI revealed dilatation of the L1‐2 spinal canal and a typical “C‐shape” high signal area was on T2 and fat‐suppressed image , with spinal cord end protruding ventrally and paravertebral muscle biopsy indicated inflammatory cell infiltration inferring chronic inflammation had eroded the anterior part, causing thinning, rupture and defect."
+        },
+        {
+            "original_core": "Blood HLA‐B27",
+            "expanded_chunk": "Blood HLA‐B27",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Blood HLA‐B27 examination was positive."
+        },
+        {
+            "original_core": "positive",
+            "expanded_chunk": "positive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Blood HLA‐B27 examination was positive."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "AS",
+            "expanded_chunk": "AS",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "diagnosis",
+            "expanded_chunk": "AS diagnosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "spinal cord herniation",
+            "expanded_chunk": "spinal cord herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "intervertebral disk",
+            "expanded_chunk": "intervertebral disk",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "lesion",
+            "expanded_chunk": "intervertebral disk lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "AS",
+            "expanded_chunk": "AS",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "AS patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were well consistent with AS diagnosis, suggesting rare occurrences like spinal cord herniation and intervertebral disk lesion in AS patient."
+        },
+        {
+            "original_core": "Coronal",
+            "expanded_chunk": "Coronal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs before surgery."
+        },
+        {
+            "original_core": "x‐ray radiographs",
+            "expanded_chunk": "sagittal x‐ray radiographs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs before surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs before surgery."
+        },
+        {
+            "original_core": "local kyphosis",
+            "expanded_chunk": "local kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "L1‐2",
+            "expanded_chunk": "L1‐2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "TK reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "Lumbar",
+            "expanded_chunk": "Lumbar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "kyphosis",
+            "expanded_chunk": "kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The local kyphosis was located between L1‐2 with 35°. TK reduced to 20°. Lumbar appeared to be kyphosis with −38°."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA was 86°."
+        },
+        {
+            "original_core": "coronary deformity",
+            "expanded_chunk": "significant coronary deformity",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was no significant coronary deformity."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT sagittal reconstruction image before surgery."
+        },
+        {
+            "original_core": "sagittal reconstruction",
+            "expanded_chunk": "CT sagittal reconstruction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT sagittal reconstruction image before surgery."
+        },
+        {
+            "original_core": "image",
+            "expanded_chunk": "CT sagittal reconstruction image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT sagittal reconstruction image before surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT sagittal reconstruction image before surgery."
+        },
+        {
+            "original_core": "Ankylosing spondylitis",
+            "expanded_chunk": "Ankylosing spondylitis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ankylosing spondylitis caused Andersson lesion."
+        },
+        {
+            "original_core": "Andersson",
+            "expanded_chunk": "Andersson",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ankylosing spondylitis caused Andersson lesion."
+        },
+        {
+            "original_core": "lesion",
+            "expanded_chunk": "Andersson lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Ankylosing spondylitis caused Andersson lesion."
+        },
+        {
+            "original_core": "inflammation",
+            "expanded_chunk": "inflammation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "vertebral body",
+            "expanded_chunk": "vertebral body",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "intravertebral cavity",
+            "expanded_chunk": "intravertebral cavity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "L1‐2",
+            "expanded_chunk": "L1‐2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "yellow arrow",
+            "expanded_chunk": "yellow arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "red circle",
+            "expanded_chunk": "red circle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "figure",
+            "expanded_chunk": "figure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The inflammation eroded the vertebral body and intravertebral cavity was formed in L1‐2, as shown by a yellow arrow and a red circle in the figure."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "Preoperative sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "MRI‐T2 reconstruction",
+            "expanded_chunk": "Preoperative sagittal MRI‐T2 reconstruction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "preoperative",
+            "expanded_chunk": "preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "preoperative axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "MRI‐T2",
+            "expanded_chunk": "preoperative axial MRI‐T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "preoperative axial MRI‐T2 images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L2 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative sagittal MRI‐T2 reconstruction and preoperative axial MRI‐T2 images from L1 to L2 level."
+        },
+        {
+            "original_core": "dural defect",
+            "expanded_chunk": "dural defect",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dural defect was formed in the ventral side."
+        },
+        {
+            "original_core": "ventral side",
+            "expanded_chunk": "ventral side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dural defect was formed in the ventral side."
+        },
+        {
+            "original_core": "spinal cord",
+            "expanded_chunk": "spinal cord",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "shifted",
+            "expanded_chunk": "spinal cord shifted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "dural defect",
+            "expanded_chunk": "dural defect",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "spinal herniation",
+            "expanded_chunk": "spinal herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "green arrow",
+            "expanded_chunk": "green arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "figure",
+            "expanded_chunk": "figure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The spinal cord shifted forward through The dural defect and caused spinal herniation, as shown by green arrow in the figure."
+        },
+        {
+            "original_core": "Cerebrospinal fluid",
+            "expanded_chunk": "Cerebrospinal fluid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Cerebrospinal fluid penetrated into the intravertebral cavity and formed a C‐shaped high signal image, as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "intravertebral cavity",
+            "expanded_chunk": "intravertebral cavity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Cerebrospinal fluid penetrated into the intravertebral cavity and formed a C‐shaped high signal image, as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "C‐shaped",
+            "expanded_chunk": "C‐shaped",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Cerebrospinal fluid penetrated into the intravertebral cavity and formed a C‐shaped high signal image, as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "yellow arrow",
+            "expanded_chunk": "yellow arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Cerebrospinal fluid penetrated into the intravertebral cavity and formed a C‐shaped high signal image, as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "figure",
+            "expanded_chunk": "figure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Cerebrospinal fluid penetrated into the intravertebral cavity and formed a C‐shaped high signal image, as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "Open surgery",
+            "expanded_chunk": "Open surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Open surgery was performed to correct AS deformity and neurological issues, with informed consent."
+        },
+        {
+            "original_core": "AS",
+            "expanded_chunk": "AS",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Open surgery was performed to correct AS deformity and neurological issues, with informed consent."
+        },
+        {
+            "original_core": "deformity",
+            "expanded_chunk": "AS deformity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Open surgery was performed to correct AS deformity and neurological issues, with informed consent."
+        },
+        {
+            "original_core": "neurological issues",
+            "expanded_chunk": "neurological issues",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Open surgery was performed to correct AS deformity and neurological issues, with informed consent."
+        },
+        {
+            "original_core": "consent",
+            "expanded_chunk": "informed consent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Open surgery was performed to correct AS deformity and neurological issues, with informed consent."
+        },
+        {
+            "original_core": "x‐ray guidance",
+            "expanded_chunk": "x‐ray guidance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "pedicle",
+            "expanded_chunk": "pedicle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "screws",
+            "expanded_chunk": "pedicle screws",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "bilaterally",
+            "expanded_chunk": "bilaterally",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "pedicle",
+            "expanded_chunk": "pedicle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "erosion",
+            "expanded_chunk": "pedicle erosion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Using x‐ray guidance, pedicle screws were bilaterally placed from T9 to S1 except L1 and L2 due to pedicle erosion."
+        },
+        {
+            "original_core": "Vertebral laminas",
+            "expanded_chunk": "Vertebral laminas",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Vertebral laminas from L2 to L4 and the L3 facet joints were resected."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Vertebral laminas from L2 to L4 and the L3 facet joints were resected."
+        },
+        {
+            "original_core": "joints",
+            "expanded_chunk": "L3 facet joints",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Vertebral laminas from L2 to L4 and the L3 facet joints were resected."
+        },
+        {
+            "original_core": "resected",
+            "expanded_chunk": "resected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Vertebral laminas from L2 to L4 and the L3 facet joints were resected."
+        },
+        {
+            "original_core": "Pedicle subtraction osteotomy",
+            "expanded_chunk": "Pedicle subtraction osteotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "PSO",
+            "expanded_chunk": "PSO",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "L3",
+            "expanded_chunk": "L3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "alignment",
+            "expanded_chunk": "sagittal alignment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "spine",
+            "expanded_chunk": "spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "pre‐bending rods",
+            "expanded_chunk": "pre‐bending rods",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Pedicle subtraction osteotomy (PSO) was performed at L3, and the sagittal alignment of spine was reformed and was then fixed with pre‐bending rods."
+        },
+        {
+            "original_core": "Gel foam",
+            "expanded_chunk": "Gel foam",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "prevent",
+            "expanded_chunk": "prevent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "nerves",
+            "expanded_chunk": "nerves",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "shifting",
+            "expanded_chunk": "nerves shifting",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "domino connectors",
+            "expanded_chunk": "domino connectors",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "satellite rods",
+            "expanded_chunk": "satellite rods",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Gel foam was used to prevent nerves shifting and domino connectors were installed with satellite rods."
+        },
+        {
+            "original_core": "surgical incisions",
+            "expanded_chunk": "surgical incisions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The surgical incisions were closed with absorbable sutures."
+        },
+        {
+            "original_core": "closed",
+            "expanded_chunk": "closed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The surgical incisions were closed with absorbable sutures."
+        },
+        {
+            "original_core": "absorbable sutures",
+            "expanded_chunk": "absorbable sutures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The surgical incisions were closed with absorbable sutures."
+        },
+        {
+            "original_core": "operation",
+            "expanded_chunk": "operation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "total blood loss",
+            "expanded_chunk": "total blood loss",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "total blood loss",
+            "expanded_chunk": "total blood loss",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "auto‐recycled",
+            "expanded_chunk": "auto‐recycled",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "transfused",
+            "expanded_chunk": "transfused",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "red blood cells",
+            "expanded_chunk": "red blood cells",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "plasma",
+            "expanded_chunk": "800 mL plasma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Eventually, the operation counted a total blood loss of 1500 mL. 700 mL of a total blood loss of 1500 mL. was auto‐recycled and transfused together with 1200 mL of red blood cells and 800 mL plasma."
+        },
+        {
+            "original_core": "operation",
+            "expanded_chunk": "operation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "went",
+            "expanded_chunk": "operation went",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "ICU",
+            "expanded_chunk": "ICU",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "post‐op",
+            "expanded_chunk": "ICU post‐op",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "general ward",
+            "expanded_chunk": "general ward",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the operation went well and A 49‐year‐old male spent 24 h in the ICU post‐op before transferring to the general ward."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "Seven days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Seven days after surgery, A 49‐year‐old male was transferred to the rehabilitation department."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Seven days after surgery, A 49‐year‐old male was transferred to the rehabilitation department."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Seven days after surgery, A 49‐year‐old male was transferred to the rehabilitation department."
+        },
+        {
+            "original_core": "transferred",
+            "expanded_chunk": "transferred",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Seven days after surgery, A 49‐year‐old male was transferred to the rehabilitation department."
+        },
+        {
+            "original_core": "rehabilitation department",
+            "expanded_chunk": "rehabilitation department",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Seven days after surgery, A 49‐year‐old male was transferred to the rehabilitation department."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "half weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "rehabilitation",
+            "expanded_chunk": "rehabilitation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "stand",
+            "expanded_chunk": "stand",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "slowly",
+            "expanded_chunk": "slowly",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After two and a half weeks of rehabilitation, A 49‐year‐old male was able to stand upright by A 49‐year‐old male and walked slowly."
+        },
+        {
+            "original_core": "muscle",
+            "expanded_chunk": "muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The muscle strengths of the right lower extremity gradually recovered to Grade III."
+        },
+        {
+            "original_core": "strengths",
+            "expanded_chunk": "muscle strengths",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The muscle strengths of the right lower extremity gradually recovered to Grade III."
+        },
+        {
+            "original_core": "right lower extremity",
+            "expanded_chunk": "right lower extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The muscle strengths of the right lower extremity gradually recovered to Grade III."
+        },
+        {
+            "original_core": "Grade III",
+            "expanded_chunk": "Grade III",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The muscle strengths of the right lower extremity gradually recovered to Grade III."
+        },
+        {
+            "original_core": "leaving hospital",
+            "expanded_chunk": "leaving hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "recovery",
+            "expanded_chunk": "stable recovery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "neuropathy",
+            "expanded_chunk": "neuropathy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the time of leaving hospital, A 49‐year‐old male had a stable recovery and the symptoms of neuropathy relieved."
+        },
+        {
+            "original_core": "hypoesthesia",
+            "expanded_chunk": "hypoesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The hypoesthesia and motor dysfunction of the right lower extremity also improved remarkably."
+        },
+        {
+            "original_core": "motor dysfunction",
+            "expanded_chunk": "motor dysfunction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The hypoesthesia and motor dysfunction of the right lower extremity also improved remarkably."
+        },
+        {
+            "original_core": "right lower extremity",
+            "expanded_chunk": "right lower extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The hypoesthesia and motor dysfunction of the right lower extremity also improved remarkably."
+        },
+        {
+            "original_core": "CTA",
+            "expanded_chunk": "CTA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA showed that the aorta was in front of the L1‐2 vertebra, with a safe distance."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA showed that the aorta was in front of the L1‐2 vertebra, with a safe distance."
+        },
+        {
+            "original_core": "L1‐2 vertebra",
+            "expanded_chunk": "L1‐2 vertebra",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA showed that the aorta was in front of the L1‐2 vertebra, with a safe distance."
+        },
+        {
+            "original_core": "safe distance",
+            "expanded_chunk": "safe distance",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CTA showed that the aorta was in front of the L1‐2 vertebra, with a safe distance."
+        },
+        {
+            "original_core": "osteotomy",
+            "expanded_chunk": "osteotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "side",
+            "expanded_chunk": "osteotomy side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "CTA",
+            "expanded_chunk": "CTA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "radiographs",
+            "expanded_chunk": "CTA radiographs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "aorta's",
+            "expanded_chunk": "aorta's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "movement",
+            "expanded_chunk": "movement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The osteotomy side of the aorta was undamaged . CTA radiographs of the aorta's movement before and after surgery."
+        },
+        {
+            "original_core": "male's",
+            "expanded_chunk": "49‐year‐old male's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "moved",
+            "expanded_chunk": "aorta moved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "osteotomy",
+            "expanded_chunk": "osteotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "side",
+            "expanded_chunk": "osteotomy side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "undamaged",
+            "expanded_chunk": "undamaged",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male's aorta moved anteriorly with The osteotomy side of the aorta and remained undamaged."
+        },
+        {
+            "original_core": "three‐month",
+            "expanded_chunk": "three‐month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "one‐year",
+            "expanded_chunk": "one‐year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "TPA reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "lumbar lordosis",
+            "expanded_chunk": "lumbar lordosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "LL",
+            "expanded_chunk": "LL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "restored",
+            "expanded_chunk": "restored",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "thoracic kyphosis",
+            "expanded_chunk": "thoracic kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "spinal nerve",
+            "expanded_chunk": "normal spinal nerve",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "nerve compression",
+            "expanded_chunk": "obvious nerve compression",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At three‐month and one‐year follow‐up, the TPA reduced to 43° from 86°, the lumbar lordosis (LL) restored to 24° and then 27° while the thoracic kyphosis (TK) increased to 39°. . At two and a half years follow‐up , CT and MRI showed normal spinal nerve structure without obvious nerve compression."
+        },
+        {
+            "original_core": "bone‐to‐bone",
+            "expanded_chunk": "Significant bone‐to‐bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion were found in former pseudarthrosis."
+        },
+        {
+            "original_core": "fusion",
+            "expanded_chunk": "Significant bone‐to‐bone fusion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion were found in former pseudarthrosis."
+        },
+        {
+            "original_core": "former pseudarthrosis",
+            "expanded_chunk": "former pseudarthrosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion were found in former pseudarthrosis."
+        },
+        {
+            "original_core": "Coronal",
+            "expanded_chunk": "Coronal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs 3 months, one year and two and a half years after surgery."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "sagittal x‐ray radiographs 3 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs 3 months, one year and two and a half years after surgery."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "one year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs 3 months, one year and two and a half years after surgery."
+        },
+        {
+            "original_core": "years",
+            "expanded_chunk": "half years",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs 3 months, one year and two and a half years after surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Coronal and sagittal x‐ray radiographs 3 months, one year and two and a half years after surgery."
+        },
+        {
+            "original_core": "three‐month",
+            "expanded_chunk": "three‐month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "alignment",
+            "expanded_chunk": "sagittal alignment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "spine",
+            "expanded_chunk": "whole spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "restored",
+            "expanded_chunk": "restored",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "pathological",
+            "expanded_chunk": "pathological",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "local kyphosis",
+            "expanded_chunk": "pathological local kyphosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the three‐month follow‐up, the sagittal alignment of the whole spine was approximately restored and the pathological local kyphosis disappeared."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "TK increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "Lumbar lordosis",
+            "expanded_chunk": "Lumbar lordosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "restored",
+            "expanded_chunk": "restored",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "TPA reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "SVA",
+            "expanded_chunk": "SVA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK increased to 38°. Lumbar lordosis was restored to reach 24°. TPA reduced to 49° and the SVA was 145 mm."
+        },
+        {
+            "original_core": "one‐year",
+            "expanded_chunk": "one‐year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the one‐year follow‐up, the sagittal alignment of the whole spine was further improved to be normal."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the one‐year follow‐up, the sagittal alignment of the whole spine was further improved to be normal."
+        },
+        {
+            "original_core": "alignment",
+            "expanded_chunk": "sagittal alignment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the one‐year follow‐up, the sagittal alignment of the whole spine was further improved to be normal."
+        },
+        {
+            "original_core": "spine",
+            "expanded_chunk": "whole spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the one‐year follow‐up, the sagittal alignment of the whole spine was further improved to be normal."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 39°. LL increased to 27°."
+        },
+        {
+            "original_core": "LL",
+            "expanded_chunk": "LL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 39°. LL increased to 27°."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "LL increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 39°. LL increased to 27°."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 43° and the SVA slightly decreased to 132 mm."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 43° and the SVA slightly decreased to 132 mm."
+        },
+        {
+            "original_core": "SVA",
+            "expanded_chunk": "SVA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 43° and the SVA slightly decreased to 132 mm."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 43° and the SVA slightly decreased to 132 mm."
+        },
+        {
+            "original_core": "half‐year",
+            "expanded_chunk": "half‐year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "alignment",
+            "expanded_chunk": "sagittal alignment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "spine",
+            "expanded_chunk": "whole spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "alignment",
+            "expanded_chunk": "sagittal alignment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "spine's",
+            "expanded_chunk": "whole spine's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "gradual recovery",
+            "expanded_chunk": "gradual recovery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "A 49‐year‐old",
+            "expanded_chunk": "A 49‐year‐old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "A 49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the two and a half‐year follow‐up, the sagittal alignment of the whole spine was all at the sagittal alignment of the whole spine's best, reflecting the gradual recovery of A 49‐year‐old male."
+        },
+        {
+            "original_core": "TK",
+            "expanded_chunk": "TK",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 40°. LL increased to 29°."
+        },
+        {
+            "original_core": "LL",
+            "expanded_chunk": "LL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 40°. LL increased to 29°."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "LL increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "TK was 40°. LL increased to 29°."
+        },
+        {
+            "original_core": "TPA",
+            "expanded_chunk": "TPA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 42° and the SVA decreased to 129 mm."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 42° and the SVA decreased to 129 mm."
+        },
+        {
+            "original_core": "SVA",
+            "expanded_chunk": "SVA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 42° and the SVA decreased to 129 mm."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The TPA further reduced to 42° and the SVA decreased to 129 mm."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "sagittal reconstruction",
+            "expanded_chunk": "MRI sagittal reconstruction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "image",
+            "expanded_chunk": "MRI sagittal reconstruction image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "years",
+            "expanded_chunk": "half years",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT and MRI sagittal reconstruction image two and a half years after surgery."
+        },
+        {
+            "original_core": "structure",
+            "expanded_chunk": "structure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "position",
+            "expanded_chunk": "position",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "spinal nerves",
+            "expanded_chunk": "spinal nerves",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "favorable",
+            "expanded_chunk": "favorable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "nerve compression",
+            "expanded_chunk": "obvious nerve compression",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The structure and position of the spinal nerves were favorable and there was no obvious nerve compression in the spinal canal."
+        },
+        {
+            "original_core": "bone‐to‐bone",
+            "expanded_chunk": "Significant bone‐to‐bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion was found in former pseudarthrosis as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "fusion",
+            "expanded_chunk": "Significant bone‐to‐bone fusion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion was found in former pseudarthrosis as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "former pseudarthrosis",
+            "expanded_chunk": "former pseudarthrosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion was found in former pseudarthrosis as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "yellow arrow",
+            "expanded_chunk": "yellow arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion was found in former pseudarthrosis as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "figure",
+            "expanded_chunk": "figure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Significant bone‐to‐bone fusion was found in former pseudarthrosis as shown by a yellow arrow in the figure."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All the symptoms above improved after two and a half years follow‐up."
+        },
+        {
+            "original_core": "improved",
+            "expanded_chunk": "improved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "All the symptoms above improved after two and a half years follow‐up."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "mild right foot numbness",
+            "expanded_chunk": "mild right foot numbness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "weakness",
+            "expanded_chunk": "weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "complications",
+            "expanded_chunk": "other complications",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "occurring",
+            "expanded_chunk": "other complications occurring",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male reported the remaining symptoms of mild right foot numbness and weakness with no other complications occurring."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In general, A 49‐year‐old male highly satisfied with outcomes."
+        },
+        {
+            "original_core": "satisfied",
+            "expanded_chunk": "satisfied",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In general, A 49‐year‐old male highly satisfied with outcomes."
+        },
+        {
+            "original_core": "outcomes",
+            "expanded_chunk": "outcomes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In general, A 49‐year‐old male highly satisfied with outcomes."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "49‐year‐old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male consented to publication of A 49‐year‐old male's image."
+        },
+        {
+            "original_core": "consented",
+            "expanded_chunk": "49‐year‐old male consented",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male consented to publication of A 49‐year‐old male's image."
+        },
+        {
+            "original_core": "publication",
+            "expanded_chunk": "publication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male consented to publication of A 49‐year‐old male's image."
+        },
+        {
+            "original_core": "male's",
+            "expanded_chunk": "A 49‐year‐old male's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male consented to publication of A 49‐year‐old male's image."
+        },
+        {
+            "original_core": "image",
+            "expanded_chunk": "image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49‐year‐old male consented to publication of A 49‐year‐old male's image."
+        },
+        {
+            "original_core": "study",
+            "expanded_chunk": "study",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by Ethics Committee of Peking University Third Hospital (no."
+        },
+        {
+            "original_core": "Ethics Committee of Peking University Third Hospital",
+            "expanded_chunk": "Ethics Committee of Peking University Third Hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This study was approved by Ethics Committee of Peking University Third Hospital (no."
+        },
+        {
+            "original_core": "M2019488",
+            "expanded_chunk": "M2019488",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "M2019488)."
+        }
+    ]
+}

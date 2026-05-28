@@ -1,0 +1,2025 @@
+{
+    "document_id": "resolved_PMID39946936",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "chronic lower back pain",
+            "expanded_chunk": "chronic lower back pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "worsened",
+            "expanded_chunk": "worsened",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "lower back swelling",
+            "expanded_chunk": "lower back swelling",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "unquantified weight loss",
+            "expanded_chunk": "unquantified weight loss",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "limp",
+            "expanded_chunk": "slight limp",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "intermittent",
+            "expanded_chunk": "intermittent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "mild",
+            "expanded_chunk": "mild",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "abdominal pain",
+            "expanded_chunk": "mild lower quadrant abdominal pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported intermittent, mild lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a chronically ill with stable vital sign."
+        },
+        {
+            "original_core": "chronically ill",
+            "expanded_chunk": "chronically ill",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a chronically ill with stable vital sign."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a chronically ill with stable vital sign."
+        },
+        {
+            "original_core": "vital sign",
+            "expanded_chunk": "stable vital sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a chronically ill with stable vital sign."
+        },
+        {
+            "original_core": "soft tissue swelling",
+            "expanded_chunk": "7 × 5 cm soft tissue swelling",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling, localized to the lumbar area."
+        },
+        {
+            "original_core": "localized",
+            "expanded_chunk": "localized",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling, localized to the lumbar area."
+        },
+        {
+            "original_core": "lumbar area",
+            "expanded_chunk": "lumbar area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling, localized to the lumbar area."
+        },
+        {
+            "original_core": "presentation",
+            "expanded_chunk": "late presentation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "lack",
+            "expanded_chunk": "lack",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "imaging",
+            "expanded_chunk": "advanced imaging",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "capabilities",
+            "expanded_chunk": "advanced imaging capabilities",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "CT scans",
+            "expanded_chunk": "CT scans",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "facility",
+            "expanded_chunk": "facility",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "diagnostic process",
+            "expanded_chunk": "diagnostic process",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to late presentation and the lack of advanced imaging capabilities such as CT scans at our facility, the diagnostic process was challenging."
+        },
+        {
+            "original_core": "Spinal swelling",
+            "expanded_chunk": "Spinal swelling",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "incision",
+            "expanded_chunk": "incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "drainage",
+            "expanded_chunk": "drainage",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "discharge",
+            "expanded_chunk": "discharge",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "GeneXpert",
+            "expanded_chunk": "GeneXpert",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "Mycobacterium tuberculosis",
+            "expanded_chunk": "Mycobacterium tuberculosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "detected",
+            "expanded_chunk": "detected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "GeneXpert",
+            "expanded_chunk": "GeneXpert",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "diagnosis",
+            "expanded_chunk": "diagnosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "spinal tuberculosis",
+            "expanded_chunk": "spinal tuberculosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "abdominal ultrasound",
+            "expanded_chunk": "abdominal ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "psoas abscess",
+            "expanded_chunk": "psoas abscess",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal swelling was noted, and after incision and drainage, the discharge was analyzed using GeneXpert and Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "anti",
+            "expanded_chunk": "anti",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "TB",
+            "expanded_chunk": "TB",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "therapy",
+            "expanded_chunk": "TB therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "improving",
+            "expanded_chunk": "improving",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "old male patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "long",
+            "expanded_chunk": "long",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "standing",
+            "expanded_chunk": "standing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "lower back pain",
+            "expanded_chunk": "lower back pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia was started on anti-TB therapy and is improving, A 32-year-old male patient from the Somalia region of Ethiopia presented with a long-standing history of lower back pain."
+        },
+        {
+            "original_core": "lower back pain",
+            "expanded_chunk": "lower back pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "intensity",
+            "expanded_chunk": "intensity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "past month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "presentation",
+            "expanded_chunk": "presentation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "associated with",
+            "expanded_chunk": "associated with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "mild swelling",
+            "expanded_chunk": "mild swelling",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "significant",
+            "expanded_chunk": "significant",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "weight loss",
+            "expanded_chunk": "unquantified weight loss",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "limp",
+            "expanded_chunk": "slight limp",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower back pain had increased in intensity over the past month prior to presentation and was associated with mild swelling in the lower back, significant but unquantified weight loss, and a slight limp."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "mild",
+            "expanded_chunk": "mild",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "intermittent",
+            "expanded_chunk": "intermittent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "abdominal pain",
+            "expanded_chunk": "lower quadrant abdominal pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also reported mild, intermittent lower quadrant abdominal pain."
+        },
+        {
+            "original_core": "lower back swelling",
+            "expanded_chunk": "lower back swelling",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lower back swelling had progressively increased, becoming visibly noticeable."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lower back swelling had progressively increased, becoming visibly noticeable."
+        },
+        {
+            "original_core": "visibly noticeable",
+            "expanded_chunk": "visibly noticeable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lower back swelling had progressively increased, becoming visibly noticeable."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "denied",
+            "expanded_chunk": "denied",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "cough",
+            "expanded_chunk": "cough",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "fever",
+            "expanded_chunk": "fever",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "generalized weakness",
+            "expanded_chunk": "generalized weakness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia denied any cough, fever, or generalized weakness."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "chronic medical conditions",
+            "expanded_chunk": "known chronic medical conditions",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "no history",
+            "expanded_chunk": "no history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 32-year-old male from the Somalia region of Ethiopia also denied any known chronic medical conditions and reported no history of back trauma."
+        },
+        {
+            "original_core": "physical examination",
+            "expanded_chunk": "physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "Somalia region",
+            "expanded_chunk": "Somalia region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "Ethiopia",
+            "expanded_chunk": "Ethiopia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "chronically ill",
+            "expanded_chunk": "chronically ill",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On physical examination, A 32-year-old male from the Somalia region of Ethiopia appeared chronically ill and emaciated."
+        },
+        {
+            "original_core": "Vital signs",
+            "expanded_chunk": "Vital signs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Vital signs."
+        },
+        {
+            "original_core": "stable",
+            "expanded_chunk": "stable",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "were stable."
+        },
+        {
+            "original_core": "Lymphadenopathy",
+            "expanded_chunk": "Lymphadenopathy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lymphadenopathy was absent."
+        },
+        {
+            "original_core": "absent",
+            "expanded_chunk": "absent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lymphadenopathy was absent."
+        },
+        {
+            "original_core": "Chest",
+            "expanded_chunk": "Chest",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Chest auscultation revealed clear and resonant breath sounds."
+        },
+        {
+            "original_core": "auscultation",
+            "expanded_chunk": "Chest auscultation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Chest auscultation revealed clear and resonant breath sounds."
+        },
+        {
+            "original_core": "resonant",
+            "expanded_chunk": "resonant",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Chest auscultation revealed clear and resonant breath sounds."
+        },
+        {
+            "original_core": "breath sounds",
+            "expanded_chunk": "resonant breath sounds",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Chest auscultation revealed clear and resonant breath sounds."
+        },
+        {
+            "original_core": "soft tissue swelling",
+            "expanded_chunk": "7 × 5 cm soft tissue swelling",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side."
+        },
+        {
+            "original_core": "lower back region",
+            "expanded_chunk": "lower back region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side."
+        },
+        {
+            "original_core": "localized",
+            "expanded_chunk": "localized",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side."
+        },
+        {
+            "original_core": "lumbar area",
+            "expanded_chunk": "lumbar area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side."
+        },
+        {
+            "original_core": "right side",
+            "expanded_chunk": "right side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 7 × 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side."
+        },
+        {
+            "original_core": "Tenderness",
+            "expanded_chunk": "Tenderness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Tenderness was elicited upon palpation of the lower back region."
+        },
+        {
+            "original_core": "palpation",
+            "expanded_chunk": "palpation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Tenderness was elicited upon palpation of the lower back region."
+        },
+        {
+            "original_core": "lower back region",
+            "expanded_chunk": "lower back region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Tenderness was elicited upon palpation of the lower back region."
+        },
+        {
+            "original_core": "motor examination",
+            "expanded_chunk": "lower motor examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lower motor examination was normal, and other physical findings were unremarkable."
+        },
+        {
+            "original_core": "physical findings",
+            "expanded_chunk": "other physical findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The lower motor examination was normal, and other physical findings were unremarkable."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "laboratory investigations",
+            "expanded_chunk": "laboratory investigations",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "Complete Blood Count",
+            "expanded_chunk": "Complete Blood Count",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "CBC",
+            "expanded_chunk": "CBC",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "anemia",
+            "expanded_chunk": "mild anemia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "hemoglobin level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "g",
+            "expanded_chunk": "11 g",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "dl",
+            "expanded_chunk": "dl",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "MCV",
+            "expanded_chunk": "MCV",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL."
+        },
+        {
+            "original_core": "white blood cell",
+            "expanded_chunk": "white blood cell",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The white blood cell (WBC) and platelet counts were within normal limits."
+        },
+        {
+            "original_core": "WBC",
+            "expanded_chunk": "WBC",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The white blood cell (WBC) and platelet counts were within normal limits."
+        },
+        {
+            "original_core": "platelet counts",
+            "expanded_chunk": "platelet counts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The white blood cell (WBC) and platelet counts were within normal limits."
+        },
+        {
+            "original_core": "Erythrocyte",
+            "expanded_chunk": "Erythrocyte",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Erythrocyte Sedimentation Rate (ESR) was elevated at 40 mm/h."
+        },
+        {
+            "original_core": "ESR",
+            "expanded_chunk": "ESR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Erythrocyte Sedimentation Rate (ESR) was elevated at 40 mm/h."
+        },
+        {
+            "original_core": "elevated",
+            "expanded_chunk": "elevated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Erythrocyte Sedimentation Rate (ESR) was elevated at 40 mm/h."
+        },
+        {
+            "original_core": "Baseline",
+            "expanded_chunk": "h. Baseline",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Baseline liver and renal function tests were within normal ranges."
+        },
+        {
+            "original_core": "liver",
+            "expanded_chunk": "h. Baseline liver",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Baseline liver and renal function tests were within normal ranges."
+        },
+        {
+            "original_core": "renal function tests",
+            "expanded_chunk": "renal function tests",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Baseline liver and renal function tests were within normal ranges."
+        },
+        {
+            "original_core": "normal ranges",
+            "expanded_chunk": "normal ranges",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Baseline liver and renal function tests were within normal ranges."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "negative",
+            "expanded_chunk": "negative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "HIV",
+            "expanded_chunk": "HIV",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "chest X",
+            "expanded_chunk": "chest X",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "ray",
+            "expanded_chunk": "ray",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "normal",
+            "expanded_chunk": "normal",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "thoracolumbar X",
+            "expanded_chunk": "thoracolumbar X",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "ray",
+            "expanded_chunk": "ray",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "sclerosis",
+            "expanded_chunk": "sclerosis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "anterior wedging",
+            "expanded_chunk": "anterior wedging",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "hight loss",
+            "expanded_chunk": "hight loss",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "vertebral bodies",
+            "expanded_chunk": "L1 vertebral bodies",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "3 cm measuring",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "soft tissue",
+            "expanded_chunk": "soft tissue",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "perivertebral mass",
+            "expanded_chunk": "perivertebral mass",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "TB",
+            "expanded_chunk": "TB",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "spondylodiscitis",
+            "expanded_chunk": "TB spondylodiscitis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "prevertebral collection",
+            "expanded_chunk": "prevertebral collection",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient tested negative for HIV. A chest X-ray was reported as normal . A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection."
+        },
+        {
+            "original_core": "lateral margin",
+            "expanded_chunk": "lateral margin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "psoas shadow",
+            "expanded_chunk": "bilateral psoas shadow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "psoas sign",
+            "expanded_chunk": "psoas sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "abdomino",
+            "expanded_chunk": "abdomino",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "pelvic",
+            "expanded_chunk": "pelvic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "ultrasound",
+            "expanded_chunk": "pelvic ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "18cmx6cmx5cm measuring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "echo complex",
+            "expanded_chunk": "echo complex",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "left psoas muscle",
+            "expanded_chunk": "left psoas muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "5cmx3cm x 6 cm measuring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "echo complex",
+            "expanded_chunk": "echo complex",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "Right psoas collection",
+            "expanded_chunk": "echo complex Right psoas collection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "fistulous tract",
+            "expanded_chunk": "fistulous tract",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "collection",
+            "expanded_chunk": "collection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "opens",
+            "expanded_chunk": "opens",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "skin",
+            "expanded_chunk": "skin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "right lumbar area",
+            "expanded_chunk": "right lumbar area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "There was also a 5cmx3cm x 6 cm measuring echo complex Right psoas collection with a fistulous tract extending from the collection and opens to the skin at right lumbar area."
+        },
+        {
+            "original_core": "surgical incision",
+            "expanded_chunk": "open surgical incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing."
+        },
+        {
+            "original_core": "drainage procedure",
+            "expanded_chunk": "drainage procedure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing."
+        },
+        {
+            "original_core": "back collection",
+            "expanded_chunk": "lower back collection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing."
+        },
+        {
+            "original_core": "serosanguinous fluid",
+            "expanded_chunk": "serosanguinous fluid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing."
+        },
+        {
+            "original_core": "GeneXpert testing",
+            "expanded_chunk": "GeneXpert testing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing."
+        },
+        {
+            "original_core": "Mycobacterium tuberculosis",
+            "expanded_chunk": "Mycobacterium tuberculosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "MTB",
+            "expanded_chunk": "MTB",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "detected",
+            "expanded_chunk": "detected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "rifampicin resistance",
+            "expanded_chunk": "rifampicin resistance",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "identified",
+            "expanded_chunk": "rifampicin resistance identified",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "negative",
+            "expanded_chunk": "negative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "gram stain",
+            "expanded_chunk": "gram stain",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "AFB.Fig",
+            "expanded_chunk": "AFB.Fig",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "x ray",
+            "expanded_chunk": "2Thoracolumbar x ray",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "Sclerosis",
+            "expanded_chunk": "Sclerosis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "anterior wedging",
+            "expanded_chunk": "anterior wedging",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "hight loss",
+            "expanded_chunk": "hight loss",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "vertebral bodies",
+            "expanded_chunk": "L1 vertebral bodies",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "3 cm measuring",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "soft tissue",
+            "expanded_chunk": "soft tissue",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "perivertebral mass",
+            "expanded_chunk": "perivertebral mass",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "lateral margin",
+            "expanded_chunk": "lateral margin",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "psoas shadow",
+            "expanded_chunk": "bilateral psoas shadow",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "psoas sign",
+            "expanded_chunk": "psoas sign",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "3Abdomino",
+            "expanded_chunk": "3Abdomino",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "pelvic ultrasound",
+            "expanded_chunk": "pelvic ultrasound",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "18 cm × 6 cm × 5 cm measuring",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "echo complex",
+            "expanded_chunk": "echo complex",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "left psoas muscle",
+            "expanded_chunk": "left psoas muscle",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "Normal Chest x ray",
+            "expanded_chunk": "3 Normal Chest x ray",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB.Fig. 1Normal Chest x ray.Fig. 1Fig. 2Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass).Fig. 2Fig. 3Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle.Fig. 3 Normal Chest x ray."
+        },
+        {
+            "original_core": "Thoracolumbar x ray",
+            "expanded_chunk": "Thoracolumbar x ray",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "Sclerosis",
+            "expanded_chunk": "Sclerosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "anterior wedging",
+            "expanded_chunk": "anterior wedging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "hight loss",
+            "expanded_chunk": "hight loss",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "vertebral bodies",
+            "expanded_chunk": "L1 vertebral bodies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "3 cm measuring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "soft tissue",
+            "expanded_chunk": "soft tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "perivertebral mass",
+            "expanded_chunk": "perivertebral mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "lateral margin",
+            "expanded_chunk": "lateral margin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "psoas shadow",
+            "expanded_chunk": "bilateral psoas shadow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "psoas sign",
+            "expanded_chunk": "psoas sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thoracolumbar x ray showed Sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass There is also blurring of lateral margin of the bilateral psoas shadow (psoas sign suggesting retroperitoneal mass)."
+        },
+        {
+            "original_core": "Abdomino",
+            "expanded_chunk": "Abdomino",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "pelvic",
+            "expanded_chunk": "pelvic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "ultrasound",
+            "expanded_chunk": "pelvic ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "18 cm × 6 cm × 5 cm measuring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "echo complex",
+            "expanded_chunk": "echo complex",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "left psoas muscle",
+            "expanded_chunk": "left psoas muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Abdomino-pelvic ultrasound showed 18 cm × 6 cm × 5 cm measuring echo complex left retroperitoneal collection on the left psoas muscle."
+        },
+        {
+            "original_core": "clinical findings",
+            "expanded_chunk": "clinical findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "investigations",
+            "expanded_chunk": "investigations",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "diagnosis",
+            "expanded_chunk": "diagnosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "extrapulmonary tuberculosis",
+            "expanded_chunk": "extrapulmonary tuberculosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "Pott's disease",
+            "expanded_chunk": "Pott's disease",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "psoas abscesses",
+            "expanded_chunk": "bilateral psoas abscesses",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "antituberculosis therapy",
+            "expanded_chunk": "antituberculosis therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "regimen",
+            "expanded_chunk": "regimen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "2 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "rifampicin",
+            "expanded_chunk": "rifampicin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "isoniazid",
+            "expanded_chunk": "isoniazid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "pyrazinamide",
+            "expanded_chunk": "pyrazinamide",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "ethambutol",
+            "expanded_chunk": "ethambutol",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "2RHZE",
+            "expanded_chunk": "2RHZE",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "10 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "rifampicin",
+            "expanded_chunk": "rifampicin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "isoniazid",
+            "expanded_chunk": "isoniazid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "national",
+            "expanded_chunk": "national",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "guidelines",
+            "expanded_chunk": "guidelines",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "fourth month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "antituberculosis",
+            "expanded_chunk": "antituberculosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "treatment",
+            "expanded_chunk": "antituberculosis treatment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "responding",
+            "expanded_chunk": "responding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "documented",
+            "expanded_chunk": "documented",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "decrease",
+            "expanded_chunk": "documented decrease",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "size",
+            "expanded_chunk": "size",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "left psoas abscess",
+            "expanded_chunk": "left psoas abscess",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient is currently in The patient's fourth month of antituberculosis treatment and is responding well, with a documented decrease in the size of the left psoas abscess."
+        },
+        {
+            "original_core": "right psoas abscess",
+            "expanded_chunk": "right psoas abscess",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The right psoas abscess has resolved following drainage."
+        },
+        {
+            "original_core": "drainage",
+            "expanded_chunk": "drainage",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The right psoas abscess has resolved following drainage."
+        }
+    ]
+}

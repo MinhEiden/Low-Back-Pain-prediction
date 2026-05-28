@@ -1,0 +1,802 @@
+{
+    "document_id": "resolved_PMID39996152",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "month history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "low back pain",
+            "expanded_chunk": "low back pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "right leg radicular pain",
+            "expanded_chunk": "right leg radicular pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "posterior lateral calf",
+            "expanded_chunk": "posterior lateral calf",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "pain score",
+            "expanded_chunk": "pain score",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "visual analog scale",
+            "expanded_chunk": "visual analog scale",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "VAS",
+            "expanded_chunk": "VAS",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "no pain",
+            "expanded_chunk": "no pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "painful",
+            "expanded_chunk": "painful",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "Oswestry disability index",
+            "expanded_chunk": "Oswestry disability index",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "ODI",
+            "expanded_chunk": "ODI",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "skin",
+            "expanded_chunk": "skin",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "posterolateral",
+            "expanded_chunk": "posterolateral",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "calf",
+            "expanded_chunk": "posterolateral calf",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "weakness",
+            "expanded_chunk": "weakness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "right ankle dorsiflexion",
+            "expanded_chunk": "right ankle dorsiflexion",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "great toe extension",
+            "expanded_chunk": "great toe extension",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and The patient's Oswestry disability index (ODI) was 57.6%. Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "Lasegue sign",
+            "expanded_chunk": "Lasegue sign",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Lasegue sign was negative on both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "negative",
+            "expanded_chunk": "negative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Lasegue sign was negative on both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "right ankle dorsiflexion",
+            "expanded_chunk": "right ankle dorsiflexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Lasegue sign was negative on both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "great toe extension",
+            "expanded_chunk": "great toe extension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The Lasegue sign was negative on both right ankle dorsiflexion and great toe extension (Grade 4)."
+        },
+        {
+            "original_core": "Bilateral knee",
+            "expanded_chunk": "Bilateral knee",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Bilateral knee and Achilles tendon reflexes were decreased."
+        },
+        {
+            "original_core": "Achilles tendon",
+            "expanded_chunk": "Achilles tendon",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Bilateral knee and Achilles tendon reflexes were decreased."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Bilateral knee and Achilles tendon reflexes were decreased."
+        },
+        {
+            "original_core": "hospitalization",
+            "expanded_chunk": "hospitalization",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "conservative treatments",
+            "expanded_chunk": "various conservative treatments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "non",
+            "expanded_chunk": "non",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "steroidal",
+            "expanded_chunk": "steroidal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "anti",
+            "expanded_chunk": "steroidal anti",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "inflammatory",
+            "expanded_chunk": "inflammatory",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "drugs",
+            "expanded_chunk": "inflammatory drugs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "acupuncture",
+            "expanded_chunk": "acupuncture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Before hospitalization, The patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, The patient's symptoms did not improve."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, The patient's symptoms did not improve."
+        },
+        {
+            "original_core": "Laboratory tests",
+            "expanded_chunk": "Laboratory tests",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Laboratory tests."
+        },
+        {
+            "original_core": "white cell count",
+            "expanded_chunk": "white cell count",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "WCC",
+            "expanded_chunk": "WCC",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "erythrocyte",
+            "expanded_chunk": "erythrocyte",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "ESR",
+            "expanded_chunk": "ESR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "C",
+            "expanded_chunk": "C",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "reactive protein",
+            "expanded_chunk": "reactive protein",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "CRP",
+            "expanded_chunk": "CRP",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits."
+        },
+        {
+            "original_core": "dynamic",
+            "expanded_chunk": "dynamic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dynamic lumbosacral radiographs showed obvious instability in the L4–L5 segment ."
+        },
+        {
+            "original_core": "lumbosacral radiographs",
+            "expanded_chunk": "dynamic lumbosacral radiographs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dynamic lumbosacral radiographs showed obvious instability in the L4–L5 segment ."
+        },
+        {
+            "original_core": "instability",
+            "expanded_chunk": "obvious instability",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dynamic lumbosacral radiographs showed obvious instability in the L4–L5 segment ."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The dynamic lumbosacral radiographs showed obvious instability in the L4–L5 segment ."
+        },
+        {
+            "original_core": "CT scan",
+            "expanded_chunk": "CT scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "mass",
+            "expanded_chunk": "mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "ventral side",
+            "expanded_chunk": "ventral side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "ligamentum flavum",
+            "expanded_chunk": "ligamentum flavum",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L4–L5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4–L5 level ."
+        },
+        {
+            "original_core": "enlarged L4–L5 facet joint space",
+            "expanded_chunk": "enlarged L4–L5 facet joint space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, the enlarged L4–L5 facet joint space and the vacuum sign could be seen on the CT scan."
+        },
+        {
+            "original_core": "vacuum sign",
+            "expanded_chunk": "vacuum sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, the enlarged L4–L5 facet joint space and the vacuum sign could be seen on the CT scan."
+        },
+        {
+            "original_core": "CT scan",
+            "expanded_chunk": "CT scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, the enlarged L4–L5 facet joint space and the vacuum sign could be seen on the CT scan."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "cystic lesion",
+            "expanded_chunk": "cystic lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "dural sac",
+            "expanded_chunk": "dural sac",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "ligamentum flavum",
+            "expanded_chunk": "ligamentum flavum",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L4–L5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and the ligamentum flavum at the L4–L5 level, compressing the cauda equina."
+        },
+        {
+            "original_core": "cystic lesion",
+            "expanded_chunk": "cystic lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "dural sac",
+            "expanded_chunk": "dural sac",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "ligamentum flavum",
+            "expanded_chunk": "ligamentum flavum",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L4–L5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "T1 hypointense",
+            "expanded_chunk": "T1 hypointense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "rim",
+            "expanded_chunk": "significant rim",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "administration",
+            "expanded_chunk": "administration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "gadolinium",
+            "expanded_chunk": "gadolinium",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "Gd",
+            "expanded_chunk": "Gd",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "dynamic",
+            "expanded_chunk": "Preoperative dynamic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "lumbosacral radiographs",
+            "expanded_chunk": "Preoperative dynamic lumbosacral radiographs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "instability",
+            "expanded_chunk": "obvious instability",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "segment",
+            "expanded_chunk": "L4–L5 segment",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a cystic lesion between the dural sac and ligamentum flavum at the L4–L5 level was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) . Preoperative dynamic lumbosacral radiographs showing obvious instability in the L4–L5 segment."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "CT scan",
+            "expanded_chunk": "Preoperative CT scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "mass",
+            "expanded_chunk": "mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "ventral side",
+            "expanded_chunk": "ventral side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "ligamentum flavum",
+            "expanded_chunk": "ligamentum flavum",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "L4–L5",
+            "expanded_chunk": "L4–L5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "L4–L5 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative CT scan revealing a mass on the ventral side of the ligamentum flavum at the L4–L5 level."
+        },
+        {
+            "original_core": "enlarged L4–L5 facet joint space",
+            "expanded_chunk": "enlarged L4–L5 facet joint space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the enlarged L4–L5 facet joint space and the vacuum sign were observed."
+        },
+        {
+            "original_core": "vacuum sign",
+            "expanded_chunk": "vacuum sign",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the enlarged L4–L5 facet joint space and the vacuum sign were observed."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "Preoperative MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "cyst",
+            "expanded_chunk": "cyst",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "lesion",
+            "expanded_chunk": "cyst lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "hyperintensity",
+            "expanded_chunk": "T2 hyperintensity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "rim",
+            "expanded_chunk": "significant rim",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "administration",
+            "expanded_chunk": "administration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "gadolinium",
+            "expanded_chunk": "gadolinium",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        },
+        {
+            "original_core": "Gd",
+            "expanded_chunk": "Gd",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI of the cyst lesion showing T2 hyperintensity with significant rim enhancement after administration of gadolinium (Gd)."
+        }
+    ]
+}

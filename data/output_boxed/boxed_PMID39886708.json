@@ -1,0 +1,805 @@
+{
+    "document_id": "resolved_PMID39886708",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "fall",
+            "expanded_chunk": "fall",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "workplace event",
+            "expanded_chunk": "workplace event",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 55-year-old man with a history of hypertension presented to our center following a fall in September 2023 during a workplace event."
+        },
+        {
+            "original_core": "fall",
+            "expanded_chunk": "fall",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "workplace event",
+            "expanded_chunk": "workplace event",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "back pain",
+            "expanded_chunk": "back pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "walk",
+            "expanded_chunk": "walk",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a fall in September 2023 during a workplace event, A 55-year-old man with a history of hypertension experienced back pain but was still able to walk."
+        },
+        {
+            "original_core": "examination",
+            "expanded_chunk": "initial examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon initial examination, muscle strength was graded 5 across all myotomes, and tenderness was noted in the lower lumbar region."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon initial examination, muscle strength was graded 5 across all myotomes, and tenderness was noted in the lower lumbar region."
+        },
+        {
+            "original_core": "myotomes",
+            "expanded_chunk": "myotomes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon initial examination, muscle strength was graded 5 across all myotomes, and tenderness was noted in the lower lumbar region."
+        },
+        {
+            "original_core": "tenderness",
+            "expanded_chunk": "tenderness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon initial examination, muscle strength was graded 5 across all myotomes, and tenderness was noted in the lower lumbar region."
+        },
+        {
+            "original_core": "lower lumbar region",
+            "expanded_chunk": "lower lumbar region",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon initial examination, muscle strength was graded 5 across all myotomes, and tenderness was noted in the lower lumbar region."
+        },
+        {
+            "original_core": "CT scan",
+            "expanded_chunk": "CT scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "lumbar spine",
+            "expanded_chunk": "lumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "L1 burst fracture",
+            "expanded_chunk": "L1 burst fracture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "type A3",
+            "expanded_chunk": "type A3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "Arbeitsgemeinschaft",
+            "expanded_chunk": "Arbeitsgemeinschaft",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "Osteosynthesefragen's",
+            "expanded_chunk": "für Osteosynthesefragen's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "AO",
+            "expanded_chunk": "AO",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "classification system",
+            "expanded_chunk": "comprehensive classification system",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "spinal injuries",
+            "expanded_chunk": "spinal injuries",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "canal stenosis",
+            "expanded_chunk": "canal stenosis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "retropulsion fragments",
+            "expanded_chunk": "retropulsion fragments",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A CT scan of the lumbar spine revealed an L1 burst fracture, classified as type A3 according to the Arbeitsgemeinschaft für Osteosynthesefragen's (AO) comprehensive classification system for spinal injuries without canal stenosis and retropulsion fragments."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "computed tomography",
+            "expanded_chunk": "computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "pain management",
+            "expanded_chunk": "initial pain management",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "discharged",
+            "expanded_chunk": "discharged",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "body cast",
+            "expanded_chunk": "body cast",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "prescribed",
+            "expanded_chunk": "prescribed",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "analgesics",
+            "expanded_chunk": "analgesics",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "CT: computed tomography After initial pain management, A 55-year-old man with a history of hypertension was discharged with a body cast and prescribed analgesics."
+        },
+        {
+            "original_core": "weeks",
+            "expanded_chunk": "Two weeks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "progressive",
+            "expanded_chunk": "progressive",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "progressive bilateral",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "lower limb weakness",
+            "expanded_chunk": "progressive bilateral lower limb weakness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "urinary incontinence",
+            "expanded_chunk": "urinary incontinence",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Two weeks later, A 55-year-old man with a history of hypertension developed progressive bilateral lower limb weakness accompanied by urinary incontinence."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "One month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "One month post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "trauma",
+            "expanded_chunk": "trauma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "neurological examination",
+            "expanded_chunk": "neurological examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "diminished",
+            "expanded_chunk": "diminished",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "sensation",
+            "expanded_chunk": "sensation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "L2 level",
+            "expanded_chunk": "L2 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "One month post-trauma, neurological examination revealed muscle strength graded 0 across all lower limb myotomes, with diminished sensation from the L2 level onward."
+        },
+        {
+            "original_core": "Reflexes",
+            "expanded_chunk": "Reflexes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "lower limbs",
+            "expanded_chunk": "lower limbs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "Reflexes",
+            "expanded_chunk": "Reflexes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "upper limb",
+            "expanded_chunk": "bilateral upper limb",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Reflexes were decreased in both lower limbs; however, Reflexes were normal over the bilateral upper limb."
+        },
+        {
+            "original_core": "rectal examination",
+            "expanded_chunk": "rectal examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A rectal examination revealed a lax anal tone and the absence of voluntary anal contraction."
+        },
+        {
+            "original_core": "anal tone",
+            "expanded_chunk": "lax anal tone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A rectal examination revealed a lax anal tone and the absence of voluntary anal contraction."
+        },
+        {
+            "original_core": "absence",
+            "expanded_chunk": "absence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A rectal examination revealed a lax anal tone and the absence of voluntary anal contraction."
+        },
+        {
+            "original_core": "voluntary",
+            "expanded_chunk": "voluntary",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A rectal examination revealed a lax anal tone and the absence of voluntary anal contraction."
+        },
+        {
+            "original_core": "anal contraction",
+            "expanded_chunk": "voluntary anal contraction",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A rectal examination revealed a lax anal tone and the absence of voluntary anal contraction."
+        },
+        {
+            "original_core": "Follow",
+            "expanded_chunk": "Follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "spine",
+            "expanded_chunk": "entire spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "Figures",
+            "expanded_chunk": "Figures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "no cord edema",
+            "expanded_chunk": "no cord edema",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "fracture",
+            "expanded_chunk": "fracture",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "morphology",
+            "expanded_chunk": "fracture morphology",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "changes",
+            "expanded_chunk": "fracture morphology changes",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Follow-up MRI of the entire spine (Figures 2-3) revealed no cord edema or fracture morphology changes."
+        },
+        {
+            "original_core": "Electromyography",
+            "expanded_chunk": "Electromyography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Electromyography and nerve conduction studies revealed no abnormalities, and repeated blood tests, including tumor markers, were unremarkable."
+        },
+        {
+            "original_core": "nerve conduction studies",
+            "expanded_chunk": "nerve conduction studies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Electromyography and nerve conduction studies revealed no abnormalities, and repeated blood tests, including tumor markers, were unremarkable."
+        },
+        {
+            "original_core": "repeated blood tests",
+            "expanded_chunk": "repeated blood tests",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Electromyography and nerve conduction studies revealed no abnormalities, and repeated blood tests, including tumor markers, were unremarkable."
+        },
+        {
+            "original_core": "tumor markers",
+            "expanded_chunk": "tumor markers",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Electromyography and nerve conduction studies revealed no abnormalities, and repeated blood tests, including tumor markers, were unremarkable."
+        },
+        {
+            "original_core": "contrast",
+            "expanded_chunk": "contrast",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A contrast-enhanced CT scan of the brain also showed no abnormalities."
+        },
+        {
+            "original_core": "enhanced",
+            "expanded_chunk": "enhanced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A contrast-enhanced CT scan of the brain also showed no abnormalities."
+        },
+        {
+            "original_core": "CT scan",
+            "expanded_chunk": "CT scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A contrast-enhanced CT scan of the brain also showed no abnormalities."
+        },
+        {
+            "original_core": "brain",
+            "expanded_chunk": "brain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A contrast-enhanced CT scan of the brain also showed no abnormalities."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "outpatient clinic",
+            "expanded_chunk": "outpatient clinic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "history of",
+            "expanded_chunk": "history of",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "gradual recovery",
+            "expanded_chunk": "gradual recovery",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "muscle strength",
+            "expanded_chunk": "muscle strength",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "L2",
+            "expanded_chunk": "L2",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "L3 myotomes",
+            "expanded_chunk": "L3 myotomes",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "L4 downward",
+            "expanded_chunk": "L4 downward",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On follow-up in the outpatient clinic, A 55-year-old man with a history of hypertension showed gradual recovery, with muscle strength graded 2 at the L2 and L3 myotomes but remaining 0 from L4 downward."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI:."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "magnetic resonance imaging"
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "MRI:."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "magnetic resonance imaging"
+        }
+    ]
+}

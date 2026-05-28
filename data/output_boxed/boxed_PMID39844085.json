@@ -1,0 +1,231 @@
+{
+    "document_id": "resolved_PMID39844085",
+    "extracted_entities": [
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "subacute somnolence",
+            "expanded_chunk": "subacute somnolence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "severe",
+            "expanded_chunk": "severe",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "headache",
+            "expanded_chunk": "severe headache",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "nausea",
+            "expanded_chunk": "nausea",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "fever",
+            "expanded_chunk": "fever",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient exhibited subacute somnolence, severe headache, nausea and fever."
+        },
+        {
+            "original_core": "antibiotic therapy",
+            "expanded_chunk": "Initial antibiotic therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial antibiotic therapy was initiated without successful lumbar puncture."
+        },
+        {
+            "original_core": "lumbar puncture",
+            "expanded_chunk": "successful lumbar puncture",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial antibiotic therapy was initiated without successful lumbar puncture."
+        },
+        {
+            "original_core": "arrival",
+            "expanded_chunk": "arrival",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "hospital",
+            "expanded_chunk": "hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "septic shock",
+            "expanded_chunk": "septic shock",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "meningism",
+            "expanded_chunk": "meningism",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "respiratory symptoms",
+            "expanded_chunk": "respiratory symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Upon arrival at our hospital, The patient presented with septic shock, meningism, and respiratory symptoms."
+        },
+        {
+            "original_core": "Lumbar puncture",
+            "expanded_chunk": "Lumbar puncture",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "cloudy",
+            "expanded_chunk": "cloudy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "cerebrospinal fluid",
+            "expanded_chunk": "cloudy cerebrospinal fluid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "elevated",
+            "expanded_chunk": "elevated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "protein",
+            "expanded_chunk": "protein",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "low glucose",
+            "expanded_chunk": "low glucose",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose."
+        },
+        {
+            "original_core": "blood",
+            "expanded_chunk": "blood",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "CSF",
+            "expanded_chunk": "CSF",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "cultures",
+            "expanded_chunk": "CSF cultures",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "negative",
+            "expanded_chunk": "negative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "multiplex PCR",
+            "expanded_chunk": "multiplex PCR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "Streptococcus pneumoniae",
+            "expanded_chunk": "Streptococcus pneumoniae",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "positive",
+            "expanded_chunk": "positive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "antibiotic therapy",
+            "expanded_chunk": "Initial antibiotic therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of Initial antibiotic therapy."
+        },
+        {
+            "original_core": "echocardiogram",
+            "expanded_chunk": "Subsequent echocardiogram",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Subsequent echocardiogram revealed mitral valve endocarditis and The patient underwent valve replacement."
+        },
+        {
+            "original_core": "mitral valve endocarditis",
+            "expanded_chunk": "mitral valve endocarditis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Subsequent echocardiogram revealed mitral valve endocarditis and The patient underwent valve replacement."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Subsequent echocardiogram revealed mitral valve endocarditis and The patient underwent valve replacement."
+        },
+        {
+            "original_core": "valve replacement",
+            "expanded_chunk": "valve replacement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Subsequent echocardiogram revealed mitral valve endocarditis and The patient underwent valve replacement."
+        }
+    ]
+}

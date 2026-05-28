@@ -1,0 +1,40 @@
+{
+    "document_id": "resolved_PMC6122280",
+    "extracted_entities": [
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's blood pressure was high, and The patient was admitted."
+        },
+        {
+            "original_core": "blood pressure",
+            "expanded_chunk": "blood pressure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's blood pressure was high, and The patient was admitted."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's blood pressure was high, and The patient was admitted."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's blood pressure was high, and The patient was admitted."
+        },
+        {
+            "original_core": "admitted",
+            "expanded_chunk": "admitted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's blood pressure was high, and The patient was admitted."
+        }
+    ]
+}

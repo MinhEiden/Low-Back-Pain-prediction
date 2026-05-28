@@ -1,0 +1,1713 @@
+{
+    "document_id": "resolved_PMID39981476",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "medical history",
+            "expanded_chunk": "past medical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "cervical",
+            "expanded_chunk": "cervical",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "lumbar spine stenosis",
+            "expanded_chunk": "lumbar spine stenosis",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "status",
+            "expanded_chunk": "lumbar spine stenosis status",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "lumbar spine stenosis status post",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "C3",
+            "expanded_chunk": "C3",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "C5 anterior",
+            "expanded_chunk": "C5 anterior",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "cervical discectomy",
+            "expanded_chunk": "C5 anterior cervical discectomy",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "fusion",
+            "expanded_chunk": "fusion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "ACDF",
+            "expanded_chunk": "ACDF",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "years",
+            "expanded_chunk": "30 years",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "posterior",
+            "expanded_chunk": "posterior",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "spinal fusion",
+            "expanded_chunk": "posterior spinal fusion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "S1",
+            "expanded_chunk": "S1",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "medical history",
+            "expanded_chunk": "past medical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "cervical",
+            "expanded_chunk": "cervical",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "lumbar spine stenosis",
+            "expanded_chunk": "lumbar spine stenosis",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "orthopedic office",
+            "expanded_chunk": "orthopedic office",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "worsening pain",
+            "expanded_chunk": "worsening pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "shoulders",
+            "expanded_chunk": "shoulders",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "lower extremities",
+            "expanded_chunk": "lower extremities",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "Preoperative MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "moderate",
+            "expanded_chunk": "moderate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "C2",
+            "expanded_chunk": "moderate C2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "C3",
+            "expanded_chunk": "C3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "severe",
+            "expanded_chunk": "severe",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "C5",
+            "expanded_chunk": "severe C5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "C6",
+            "expanded_chunk": "C6",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "mild",
+            "expanded_chunk": "mild",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "C6",
+            "expanded_chunk": "moderate C6",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "central spinal stenosis",
+            "expanded_chunk": "T2 central spinal stenosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "adjacent",
+            "expanded_chunk": "adjacent",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease."
+        },
+        {
+            "original_core": "decision",
+            "expanded_chunk": "decision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "cervical spinal decompression C5",
+            "expanded_chunk": "cervical spinal decompression C5",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "C7 laminectomies",
+            "expanded_chunk": "C7 laminectomies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "posterior",
+            "expanded_chunk": "posterior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "spinal fusion",
+            "expanded_chunk": "posterior instrumented spinal fusion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "C2",
+            "expanded_chunk": "C2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "medical history",
+            "expanded_chunk": "past medical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "cervical",
+            "expanded_chunk": "cervical",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "lumbar spine stenosis's surgery",
+            "expanded_chunk": "lumbar spine stenosis's surgery",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "immediate",
+            "expanded_chunk": "immediate",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "immediate post",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "surgical",
+            "expanded_chunk": "surgical",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "complications",
+            "expanded_chunk": "surgical complications",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2. a 63-year-old man with a past medical history of cervical and lumbar spine stenosis's surgery was technically successful without immediate post-surgical complications."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "man",
+            "expanded_chunk": "old man",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "medical history",
+            "expanded_chunk": "past medical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "cervical",
+            "expanded_chunk": "cervical",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "lumbar spine stenosis",
+            "expanded_chunk": "lumbar spine stenosis",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "hospital course",
+            "expanded_chunk": "uncomplicated hospital course",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "discharged",
+            "expanded_chunk": "discharged",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "third postoperative",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "day",
+            "expanded_chunk": "third postoperative day",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "motor",
+            "expanded_chunk": "motor",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "sensory deficits",
+            "expanded_chunk": "sensory deficits",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "oral analgesics",
+            "expanded_chunk": "oral analgesics",
+            "context_modifiers": [
+                "HISTORICAL",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "a 63-year-old man with a past medical history of cervical and lumbar spine stenosis had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "cervical spine",
+            "expanded_chunk": "cervical spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "day",
+            "expanded_chunk": "first day",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "helical",
+            "expanded_chunk": "helical",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "helical axial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "slices",
+            "expanded_chunk": "helical axial slices",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "coronal",
+            "expanded_chunk": "coronal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "sagittal reconstruction",
+            "expanded_chunk": "sagittal reconstruction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "iterative",
+            "expanded_chunk": "iterative",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "MAR",
+            "expanded_chunk": "iterative MAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "iterative MAR post",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "processing",
+            "expanded_chunk": "processing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "Siemens Healthineers",
+            "expanded_chunk": "Siemens Healthineers",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "Forchheim",
+            "expanded_chunk": "Forchheim",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "Germany",
+            "expanded_chunk": "Germany",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany)."
+        },
+        {
+            "original_core": "pre",
+            "expanded_chunk": "pre",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "processed",
+            "expanded_chunk": "processed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "streak artifacts",
+            "expanded_chunk": "significant streak artifacts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "ACDF",
+            "expanded_chunk": "ACDF",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "anterior fixation hardware",
+            "expanded_chunk": "ACDF anterior fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "dental hardware",
+            "expanded_chunk": "dental hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "processing",
+            "expanded_chunk": "processing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "reduction",
+            "expanded_chunk": "marked reduction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "significant",
+            "expanded_chunk": "significant",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "streak",
+            "expanded_chunk": "significant streak",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "ACDF",
+            "expanded_chunk": "ACDF",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "anterior fixation hardware",
+            "expanded_chunk": "ACDF anterior fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "dental hardware",
+            "expanded_chunk": "dental hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "dental hardware",
+            "expanded_chunk": "dental hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "field of view",
+            "expanded_chunk": "field of view",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After post-processing, there was a marked reduction in significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware, including those from dental hardware not included in the field of view."
+        },
+        {
+            "original_core": "preservation",
+            "expanded_chunk": "preservation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "morphology",
+            "expanded_chunk": "morphology",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "details",
+            "expanded_chunk": "details",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "ACDF",
+            "expanded_chunk": "ACDF",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "anterior fixation hardware",
+            "expanded_chunk": "ACDF anterior fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "dental hardware",
+            "expanded_chunk": "dental hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "crevices",
+            "expanded_chunk": "crevices",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "spinal rod",
+            "expanded_chunk": "spinal rod",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "screw",
+            "expanded_chunk": "pedicle screw",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Furthermore, there was preservation of morphology and details of previously placed ACDF anterior fixation hardware and dental hardware, including the crevices of the spinal rod and pedicle screw interface."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "surgical",
+            "expanded_chunk": "surgical",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "changes",
+            "expanded_chunk": "surgical changes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "pre",
+            "expanded_chunk": "pre",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "processed",
+            "expanded_chunk": "processed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "hypodense lucencies",
+            "expanded_chunk": "hypodense lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "lateral mass screws",
+            "expanded_chunk": "lateral mass screws",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "cervical spine levels",
+            "expanded_chunk": "multiple cervical spine levels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "hypodense lucencies",
+            "expanded_chunk": "hypodense lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "lateral mass screws",
+            "expanded_chunk": "lateral mass screws",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "cervical spine levels",
+            "expanded_chunk": "multiple cervical spine levels",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "multiple cervical spine levels measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "lateral mass screws",
+            "expanded_chunk": "lateral mass screws",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "density measurements",
+            "expanded_chunk": "density measurements",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "Hounsfield units",
+            "expanded_chunk": "120 Hounsfield units",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition to expected post-surgical changes, the pre-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels . hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels measured approximately up to 3-4 mm orthogonal to the lateral mass screws, and density measurements of approximately 60-120 Hounsfield units."
+        },
+        {
+            "original_core": "lucencies",
+            "expanded_chunk": "Additional lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional lucencies were seen surrounding previously placed ACDF anterior fixation hardware ."
+        },
+        {
+            "original_core": "ACDF",
+            "expanded_chunk": "ACDF",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional lucencies were seen surrounding previously placed ACDF anterior fixation hardware ."
+        },
+        {
+            "original_core": "anterior fixation hardware",
+            "expanded_chunk": "ACDF anterior fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional lucencies were seen surrounding previously placed ACDF anterior fixation hardware ."
+        },
+        {
+            "original_core": "differential diagnosis",
+            "expanded_chunk": "differential diagnosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "periprosthetic",
+            "expanded_chunk": "periprosthetic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "lucencies",
+            "expanded_chunk": "periprosthetic lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "artifact",
+            "expanded_chunk": "artifact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "hardware",
+            "expanded_chunk": "hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "loosening",
+            "expanded_chunk": "hardware loosening",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "immediate postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "nature",
+            "expanded_chunk": "immediate postoperative nature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "differential diagnoses",
+            "expanded_chunk": "additional differential diagnoses",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "acute infection",
+            "expanded_chunk": "acute infection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "severe",
+            "expanded_chunk": "severe",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "osteoporotic bone",
+            "expanded_chunk": "severe osteoporotic bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Given the immediate postoperative nature, additional differential diagnoses of acute infection or severe osteoporotic bone were also considered."
+        },
+        {
+            "original_core": "periprosthetic",
+            "expanded_chunk": "periprosthetic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "lucencies",
+            "expanded_chunk": "periprosthetic lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "pre",
+            "expanded_chunk": "pre",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "processed",
+            "expanded_chunk": "processed",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "images",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "iMAR post",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "processing",
+            "expanded_chunk": "processing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "Figures 1B",
+            "expanded_chunk": "Figures 1B",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "2B",
+            "expanded_chunk": "2B",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, the periprosthetic lucencies were not visualized on the pre-processed images without iMAR post-processing (Figures 1B-2B)."
+        },
+        {
+            "original_core": "periprosthetic",
+            "expanded_chunk": "periprosthetic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Therefore, the periprosthetic lucencies were thought to represent iMAR-generated artifacts."
+        },
+        {
+            "original_core": "lucencies",
+            "expanded_chunk": "periprosthetic lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Therefore, the periprosthetic lucencies were thought to represent iMAR-generated artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Therefore, the periprosthetic lucencies were thought to represent iMAR-generated artifacts."
+        },
+        {
+            "original_core": "generated",
+            "expanded_chunk": "generated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Therefore, the periprosthetic lucencies were thought to represent iMAR-generated artifacts."
+        },
+        {
+            "original_core": "artifacts",
+            "expanded_chunk": "artifacts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Therefore, the periprosthetic lucencies were thought to represent iMAR-generated artifacts."
+        },
+        {
+            "original_core": "Figure 1A",
+            "expanded_chunk": "Figure 1A",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "lateral mass screws",
+            "expanded_chunk": "lateral mass screws",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "C6 level",
+            "expanded_chunk": "C6 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "red arrows",
+            "expanded_chunk": "red arrows",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "mimicking findings",
+            "expanded_chunk": "mimicking findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "associated with",
+            "expanded_chunk": "findings associated with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "hardware",
+            "expanded_chunk": "hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "loosening",
+            "expanded_chunk": "hardware loosening",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Figure 1A shows lucencies surrounding the lateral mass screws at the C6 level (red arrows), mimicking findings associated with hardware loosening."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "associated with",
+            "expanded_chunk": "findings associated with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "hardware",
+            "expanded_chunk": "hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "loosening",
+            "expanded_chunk": "hardware loosening",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "axial",
+            "expanded_chunk": "axial",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "axial CT",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "axial CT images",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "iMAR post",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "processing",
+            "expanded_chunk": "processing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "yellow",
+            "expanded_chunk": "yellow",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "Figure 1B",
+            "expanded_chunk": "Figure 1B",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "lateral mass screws",
+            "expanded_chunk": "lateral mass screws",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "osseous structures",
+            "expanded_chunk": "osseous structures",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "findings associated with hardware loosening do not persist on axial CT images without iMAR post-processing (yellow arrows in Figure 1B) and the normal interface between the lateral mass screws and osseous structures is shown."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings are consistent with iMAR-related artifacts."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings are consistent with iMAR-related artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings are consistent with iMAR-related artifacts."
+        },
+        {
+            "original_core": "related",
+            "expanded_chunk": "related",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings are consistent with iMAR-related artifacts."
+        },
+        {
+            "original_core": "artifacts",
+            "expanded_chunk": "related artifacts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings are consistent with iMAR-related artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "metal",
+            "expanded_chunk": "iterative metal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "2A",
+            "expanded_chunk": "2A",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "iMAR post",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "processed",
+            "expanded_chunk": "processed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "image",
+            "expanded_chunk": "image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "lucencies",
+            "expanded_chunk": "lucencies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "anterior cervical spine fixation hardware",
+            "expanded_chunk": "anterior cervical spine fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "red arrow)",
+            "expanded_chunk": "red arrow)",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "anterior cervical spine fixation hardware",
+            "expanded_chunk": "anterior cervical spine fixation hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "red arrow",
+            "expanded_chunk": "red arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "sagittal",
+            "expanded_chunk": "sagittal",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "sagittal CT",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "sagittal CT images",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "post",
+            "expanded_chunk": "iMAR post",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "processing",
+            "expanded_chunk": "processing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "yellow arrow",
+            "expanded_chunk": "yellow arrow",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "trabecular bone",
+            "expanded_chunk": "normal trabecular bone",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "streak artifact",
+            "expanded_chunk": "minimal overlying streak artifact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "absence",
+            "expanded_chunk": "absence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "hardware",
+            "expanded_chunk": "hardware",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "loosening",
+            "expanded_chunk": "hardware loosening",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "generated",
+            "expanded_chunk": "generated",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "artifacts",
+            "expanded_chunk": "artifacts",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction Figure 2A shows an iMAR post-processed image with lucencies surrounding the anterior cervical spine fixation hardware (red arrow). lucencies surrounding the anterior cervical spine fixation hardware (red arrow) do not persist on sagittal CT images without iMAR post-processing (yellow arrow, Figure 1B) but rather demonstrate normal trabecular bone with fairly minimal overlying streak artifact. These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+        },
+        {
+            "original_core": "iMAR",
+            "expanded_chunk": "iMAR",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction"
+        },
+        {
+            "original_core": "metal",
+            "expanded_chunk": "iterative metal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "iMAR: iterative metal artifact reduction"
+        }
+    ]
+}

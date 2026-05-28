@@ -1,0 +1,1309 @@
+{
+    "document_id": "resolved_PMID39924227",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "male patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "history",
+            "expanded_chunk": "month history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "lower",
+            "expanded_chunk": "lower",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "extremity",
+            "expanded_chunk": "extremity",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "extremity numbness",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "bilateral thighs",
+            "expanded_chunk": "bilateral thighs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "deteriorated",
+            "expanded_chunk": "deteriorated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "two months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "walking",
+            "expanded_chunk": "walking",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "trigger pain",
+            "expanded_chunk": "trigger pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "lower extremities",
+            "expanded_chunk": "lower extremities",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "lower extremities",
+            "expanded_chunk": "lower extremities",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "bilateral",
+            "expanded_chunk": "bilateral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "thighs",
+            "expanded_chunk": "bilateral thighs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "calves",
+            "expanded_chunk": "calves",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "forcing",
+            "expanded_chunk": "forcing",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "male patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "stop walking",
+            "expanded_chunk": "stop walking",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "feet",
+            "expanded_chunk": "328 feet",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "lower extremities",
+            "expanded_chunk": "lower extremities",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "rest",
+            "expanded_chunk": "rest",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "pain in the lower extremities radiated from the bilateral thighs to the calves, thus forcing A 74-year-old, male patient to stop walking after only 100 m (328 feet), but pain in the lower extremities subsided after a few minutes of rest."
+        },
+        {
+            "original_core": "lower",
+            "expanded_chunk": "lower",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "extremity",
+            "expanded_chunk": "extremity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "extremity numbness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "walking",
+            "expanded_chunk": "walking",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "standing",
+            "expanded_chunk": "standing",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "sitting",
+            "expanded_chunk": "sitting",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "improved",
+            "expanded_chunk": "improved",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "male patient",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "leaned",
+            "expanded_chunk": "male patient leaned",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "shopping cart",
+            "expanded_chunk": "shopping cart",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "lower-extremity numbness and pain occurred while walking but not while standing or sitting, and significantly improved when A 74-year-old, male patient leaned forward, as when pushing a shopping cart."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "male patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "medical history",
+            "expanded_chunk": "medical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "hypertension",
+            "expanded_chunk": "hypertension",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "dyslipidemia",
+            "expanded_chunk": "dyslipidemia",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "Stanford type B aortic dissection",
+            "expanded_chunk": "Stanford type B aortic dissection",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "treated",
+            "expanded_chunk": "treated",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "conservatively",
+            "expanded_chunk": "conservatively",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 74-year-old, male patient's medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "male patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "routine",
+            "expanded_chunk": "routine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "health check",
+            "expanded_chunk": "routine health check",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "10 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "prior",
+            "expanded_chunk": "10 months prior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "male patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "presentation",
+            "expanded_chunk": "current presentation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "male patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "hemoglobin level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "dL.",
+            "expanded_chunk": "dL.",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "presentation",
+            "expanded_chunk": "presentation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "male patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "temperature",
+            "expanded_chunk": "temperature",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "heart rate",
+            "expanded_chunk": "heart rate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "beats",
+            "expanded_chunk": "60 beats",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "blood pressure",
+            "expanded_chunk": "blood pressure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "mmHg",
+            "expanded_chunk": "67 mmHg",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At A 74-year-old, male patient's routine health check-up approximately 10 months prior to A 74-year-old, male patient's current presentation, A 74-year-old, male patient's hemoglobin level was 14.3 g/dL. On presentation, A 74-year-old, male patient had a temperature of 36.0°C (96.8°F), heart rate of 60 beats per minute, and blood pressure of 153/67 mmHg."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a conjunctival pallor and cyanosis."
+        },
+        {
+            "original_core": "conjunctival pallor",
+            "expanded_chunk": "conjunctival pallor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a conjunctival pallor and cyanosis."
+        },
+        {
+            "original_core": "cyanosis",
+            "expanded_chunk": "cyanosis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed a conjunctival pallor and cyanosis."
+        },
+        {
+            "original_core": "pulse",
+            "expanded_chunk": "pulse",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pulse of the dorsalis pedis was palpable and normal."
+        },
+        {
+            "original_core": "dorsalis",
+            "expanded_chunk": "dorsalis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pulse of the dorsalis pedis was palpable and normal."
+        },
+        {
+            "original_core": "pedis",
+            "expanded_chunk": "dorsalis pedis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pulse of the dorsalis pedis was palpable and normal."
+        },
+        {
+            "original_core": "normal",
+            "expanded_chunk": "normal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The pulse of the dorsalis pedis was palpable and normal."
+        },
+        {
+            "original_core": "Laboratory tests",
+            "expanded_chunk": "Laboratory tests",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Laboratory tests."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "g",
+            "expanded_chunk": "hemoglobin 5.1 g",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "dL",
+            "expanded_chunk": "dL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "hematocrit",
+            "expanded_chunk": "hematocrit",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "mean cell volume",
+            "expanded_chunk": "mean cell volume",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "fL",
+            "expanded_chunk": "cell volume 65.1 fL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "serum iron ＜10 μg",
+            "expanded_chunk": "serum iron ＜10 μg",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "dL",
+            "expanded_chunk": "dL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "ferritin",
+            "expanded_chunk": "ferritin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "mL",
+            "expanded_chunk": "mL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron ＜10 μg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0)."
+        },
+        {
+            "original_core": "Transferrin",
+            "expanded_chunk": "Transferrin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "saturation",
+            "expanded_chunk": "Transferrin saturation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "calculated",
+            "expanded_chunk": "calculated",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "serum iron level",
+            "expanded_chunk": "serum iron level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "measurement",
+            "expanded_chunk": "measurement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "iron deficiency anemia",
+            "expanded_chunk": "iron deficiency anemia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "IDA",
+            "expanded_chunk": "IDA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+        },
+        {
+            "original_core": "patient's ankle",
+            "expanded_chunk": "patient's ankle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's ankle-brachial index was normal (0.95/1.22)."
+        },
+        {
+            "original_core": "brachial index",
+            "expanded_chunk": "brachial index",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's ankle-brachial index was normal (0.95/1.22)."
+        },
+        {
+            "original_core": "Contrast",
+            "expanded_chunk": "Contrast",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "enhanced",
+            "expanded_chunk": "enhanced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "computed tomography",
+            "expanded_chunk": "computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "arterial occlusion",
+            "expanded_chunk": "arterial occlusion",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "aorta",
+            "expanded_chunk": "aorta",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "toes",
+            "expanded_chunk": "toes",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "chronic aortic dissection",
+            "expanded_chunk": "chronic aortic dissection",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "blood flow",
+            "expanded_chunk": "blood flow",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "spinal arteries",
+            "expanded_chunk": "spinal arteries",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "lower limb arteries",
+            "expanded_chunk": "lower limb arteries",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries."
+        },
+        {
+            "original_core": "Lumbar magnetic resonance imaging",
+            "expanded_chunk": "Lumbar magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar magnetic resonance imaging (MRI) ruled out lumbar spinal stenosis (LSS)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar magnetic resonance imaging (MRI) ruled out lumbar spinal stenosis (LSS)."
+        },
+        {
+            "original_core": "lumbar spinal stenosis",
+            "expanded_chunk": "lumbar spinal stenosis",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar magnetic resonance imaging (MRI) ruled out lumbar spinal stenosis (LSS)."
+        },
+        {
+            "original_core": "LSS",
+            "expanded_chunk": "LSS",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Lumbar magnetic resonance imaging (MRI) ruled out lumbar spinal stenosis (LSS)."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was admitted for red blood cell transfusion and iron supplementation."
+        },
+        {
+            "original_core": "admitted",
+            "expanded_chunk": "admitted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was admitted for red blood cell transfusion and iron supplementation."
+        },
+        {
+            "original_core": "red blood cell",
+            "expanded_chunk": "red blood cell",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was admitted for red blood cell transfusion and iron supplementation."
+        },
+        {
+            "original_core": "transfusion",
+            "expanded_chunk": "red blood cell transfusion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was admitted for red blood cell transfusion and iron supplementation."
+        },
+        {
+            "original_core": "iron supplementation",
+            "expanded_chunk": "iron supplementation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient was admitted for red blood cell transfusion and iron supplementation."
+        },
+        {
+            "original_core": "hospital",
+            "expanded_chunk": "hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "day",
+            "expanded_chunk": "hospital day",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "hemoglobin level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "improved",
+            "expanded_chunk": "improved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "dL",
+            "expanded_chunk": "dL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "resolution",
+            "expanded_chunk": "complete resolution",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "intermittent claudication",
+            "expanded_chunk": "intermittent claudication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "Figure",
+            "expanded_chunk": "Figure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By hospital day 3, The patient's hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of The patient's intermittent claudication (Figure)."
+        },
+        {
+            "original_core": "investigation",
+            "expanded_chunk": "Further investigation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "presumptive",
+            "expanded_chunk": "presumptive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "cause",
+            "expanded_chunk": "presumptive cause",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "iron deficiency anemia",
+            "expanded_chunk": "iron deficiency anemia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "IDA",
+            "expanded_chunk": "IDA",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "early stage",
+            "expanded_chunk": "early stage",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "treated with",
+            "expanded_chunk": "treated with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "endoscopic mucosal resection",
+            "expanded_chunk": "endoscopic mucosal resection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Further investigation revealed that the presumptive cause of iron deficiency anemia (IDA) was early stage colon cancer, which was treated with endoscopic mucosal resection."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's anemia was well managed thereafter, and intermittent claudication did not recur."
+        },
+        {
+            "original_core": "anemia",
+            "expanded_chunk": "anemia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's anemia was well managed thereafter, and intermittent claudication did not recur."
+        },
+        {
+            "original_core": "intermittent claudication",
+            "expanded_chunk": "intermittent claudication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's anemia was well managed thereafter, and intermittent claudication did not recur."
+        },
+        {
+            "original_core": "Clinical course",
+            "expanded_chunk": "Clinical course",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Clinical course of The patient."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Clinical course of The patient."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "clinical course",
+            "expanded_chunk": "clinical course",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "concentration",
+            "expanded_chunk": "hemoglobin concentration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "dL",
+            "expanded_chunk": "dL",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "routine",
+            "expanded_chunk": "routine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "health check",
+            "expanded_chunk": "routine health check",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "10 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "patient's visit",
+            "expanded_chunk": "patient's visit",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "intermittent claudication",
+            "expanded_chunk": "intermittent claudication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "anemia",
+            "expanded_chunk": "anemia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The patient's clinical course is shown, thus indicating that although The patient's hemoglobin concentration was 14.3 g/dL during a routine health check-up approximately 10 months before The patient's visit, intermittent claudication developed with the onset of anemia."
+        },
+        {
+            "original_core": "symptom",
+            "expanded_chunk": "symptom",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This symptom resolved after correcting anemia."
+        },
+        {
+            "original_core": "anemia",
+            "expanded_chunk": "anemia",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This symptom resolved after correcting anemia."
+        },
+        {
+            "original_core": "RBCs",
+            "expanded_chunk": "RBCs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "RBCs: red blood cells, Us: units, Hb: hemoglobin"
+        },
+        {
+            "original_core": "red blood cells",
+            "expanded_chunk": "red blood cells",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "RBCs: red blood cells, Us: units, Hb: hemoglobin"
+        },
+        {
+            "original_core": "units",
+            "expanded_chunk": "units",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "RBCs: red blood cells, Us: units, Hb: hemoglobin"
+        },
+        {
+            "original_core": "Hb",
+            "expanded_chunk": "Hb",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "RBCs: red blood cells, Us: units, Hb: hemoglobin"
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "RBCs: red blood cells, Us: units, Hb: hemoglobin"
+        }
+    ]
+}

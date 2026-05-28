@@ -1,0 +1,909 @@
+{
+    "document_id": "resolved_PMID39958286",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "female",
+            "expanded_chunk": "old female",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "old female patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "parturient",
+            "expanded_chunk": "parturient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "Gravida 2 Parity",
+            "expanded_chunk": "Gravida 2 Parity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "body mass index",
+            "expanded_chunk": "body mass index",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "BMI",
+            "expanded_chunk": "BMI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "m2",
+            "expanded_chunk": "m2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "medical illness",
+            "expanded_chunk": "medical illness",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "cesarean section",
+            "expanded_chunk": "uneventful previous cesarean section",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "spinal anesthesia",
+            "expanded_chunk": "spinal anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "emergency",
+            "expanded_chunk": "emergency",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "cesarean section",
+            "expanded_chunk": "emergency cesarean section",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "failure",
+            "expanded_chunk": "failure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "progress",
+            "expanded_chunk": "progress",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 31-year-old female patient, parturient, Gravida 2 Parity 1, with a body mass index (BMI) of 25 kg/m2, not known to have any medical illness apart from uneventful previous cesarean section under spinal anesthesia underwent an emergency cesarean section due to failure to progress."
+        },
+        {
+            "original_core": "Spinal anesthesia",
+            "expanded_chunk": "Spinal anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "gauge",
+            "expanded_chunk": "gauge",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "Quincke spinal needle",
+            "expanded_chunk": "Quincke spinal needle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "paramedian approach",
+            "expanded_chunk": "paramedian approach",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "L3–L4",
+            "expanded_chunk": "L3–L4",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "Spinal anesthesia",
+            "expanded_chunk": "Spinal anesthesia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "attempts",
+            "expanded_chunk": "four attempts",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "spinal blockade",
+            "expanded_chunk": "successful spinal blockade",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "emergency",
+            "expanded_chunk": "emergency",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "cesarean section",
+            "expanded_chunk": "emergency cesarean section",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "hour",
+            "expanded_chunk": "hour",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinal anesthesia was performed by an anesthesiologist using 23-gauge Quincke spinal needle with a paramedian approach at the level of L3–L4, Spinal anesthesia required four attempts to achieve successful spinal blockade, and an emergency cesarean section lasted for an hour and was uneventful."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "first postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "day",
+            "expanded_chunk": "first postoperative day",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "complain",
+            "expanded_chunk": "complain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "pressure headache",
+            "expanded_chunk": "pressure headache",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "associated with",
+            "expanded_chunk": "associated with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "abdominal pain",
+            "expanded_chunk": "abdominal pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "subsiding",
+            "expanded_chunk": "subsiding",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "painkillers",
+            "expanded_chunk": "painkillers",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On the first postoperative day, the patient started to complain of pressure headache that was associated with abdominal pain radiating to the lower back, not subsiding with painkillers."
+        },
+        {
+            "original_core": "intensity",
+            "expanded_chunk": "intensity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "headache",
+            "expanded_chunk": "headache",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "increase",
+            "expanded_chunk": "increase",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "dizziness",
+            "expanded_chunk": "dizziness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "blurry vision",
+            "expanded_chunk": "blurry vision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "neurological symptoms",
+            "expanded_chunk": "other neurological symptoms",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The intensity of headache started to increase, dizziness and blurry vision began to develop, and no other neurological symptoms."
+        },
+        {
+            "original_core": "dural puncture headache",
+            "expanded_chunk": "Post dural puncture headache",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "PDPH",
+            "expanded_chunk": "PDPH",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "suspected",
+            "expanded_chunk": "suspected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "epidural blood patch",
+            "expanded_chunk": "epidural blood patch",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "epidural wet tab",
+            "expanded_chunk": "epidural wet tab",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "suspected",
+            "expanded_chunk": "suspected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Post dural puncture headache (PDPH) was suspected; upon that, the patient was offered an epidural blood patch to relieve the symptoms as an epidural wet tab was suspected."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Unfortunately, the patient refused this intervention."
+        },
+        {
+            "original_core": "intervention",
+            "expanded_chunk": "intervention",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Unfortunately, the patient refused this intervention."
+        },
+        {
+            "original_core": "radiological studies",
+            "expanded_chunk": "multiple radiological studies",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of multiple radiological studies were conducted for further investigation and management."
+        },
+        {
+            "original_core": "investigation",
+            "expanded_chunk": "further investigation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of multiple radiological studies were conducted for further investigation and management."
+        },
+        {
+            "original_core": "management",
+            "expanded_chunk": "management",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A series of multiple radiological studies were conducted for further investigation and management."
+        },
+        {
+            "original_core": "computed tomography",
+            "expanded_chunk": "computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A computed tomography (CT) brain scan was performed."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A computed tomography (CT) brain scan was performed."
+        },
+        {
+            "original_core": "brain scan",
+            "expanded_chunk": "brain scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A computed tomography (CT) brain scan was performed."
+        },
+        {
+            "original_core": "computed tomography",
+            "expanded_chunk": "computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "brain scan",
+            "expanded_chunk": "brain scan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "mass effect",
+            "expanded_chunk": "mass effect",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "infarction",
+            "expanded_chunk": "infarction",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "intracranial bleeding",
+            "expanded_chunk": "intracranial bleeding",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "However, A computed tomography (CT) brain scan showed no evidence of mass effect, infarction, or intracranial bleeding."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "lumbar spine",
+            "expanded_chunk": "lumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "right peri",
+            "expanded_chunk": "right peri",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "nephric",
+            "expanded_chunk": "nephric",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "hematoma",
+            "expanded_chunk": "retroperitoneal subacute hematoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "cerebrospinal fluid",
+            "expanded_chunk": "cerebrospinal fluid",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "CSF",
+            "expanded_chunk": "CSF",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "leak",
+            "expanded_chunk": "leak",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "collection",
+            "expanded_chunk": "collection",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine was performed, which revealed right peri-nephric and retroperitoneal subacute hematoma and no evidence of cerebrospinal fluid (CSF) leak or collection."
+        },
+        {
+            "original_core": "CT angiography",
+            "expanded_chunk": "CT angiography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "abdominal aorta",
+            "expanded_chunk": "abdominal aorta",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "large retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "large retroperitoneal high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "density",
+            "expanded_chunk": "density",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "hematoma",
+            "expanded_chunk": "hematoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT angiography of abdominal aorta was conducted and demonstrated a presence of large retroperitoneal high-density collection suggesting hematoma."
+        },
+        {
+            "original_core": "Angiography",
+            "expanded_chunk": "Angiography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Angiography failed to demonstrate active bleeding."
+        },
+        {
+            "original_core": "active bleeding",
+            "expanded_chunk": "active bleeding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Angiography failed to demonstrate active bleeding."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "lumbar spine",
+            "expanded_chunk": "lumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "right peri",
+            "expanded_chunk": "right peri",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "nephric",
+            "expanded_chunk": "nephric",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "retroperitoneal",
+            "expanded_chunk": "retroperitoneal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "hematoma",
+            "expanded_chunk": "retroperitoneal subacute hematoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "Laboratory",
+            "expanded_chunk": "retroperitoneal subacute hematoma Laboratory",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "result",
+            "expanded_chunk": "result",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "drop",
+            "expanded_chunk": "significant drop",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "hemoglobin level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "comparison",
+            "expanded_chunk": "comparison",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "admission",
+            "expanded_chunk": "admission",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "hemoglobin",
+            "expanded_chunk": "admission hemoglobin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "admission hemoglobin level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "coagulation",
+            "expanded_chunk": "normal coagulation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) lumbar spine showing right peri-nephric and retroperitoneal subacute hematoma Laboratory were repeated, and the result showed out significant drop in the patient's hemoglobin level to 7 g/dl in comparison with the patient's admission hemoglobin level of 8.6 g/dl with normal coagulation profile."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient was transfused with two packed red blood cells."
+        },
+        {
+            "original_core": "transfused",
+            "expanded_chunk": "transfused",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient was transfused with two packed red blood cells."
+        },
+        {
+            "original_core": "packed red blood cells",
+            "expanded_chunk": "two packed red blood cells",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient was transfused with two packed red blood cells."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "gradually",
+            "expanded_chunk": "gradually",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "discharged home",
+            "expanded_chunk": "discharged home",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "8 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "admission",
+            "expanded_chunk": "admission",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "observation",
+            "expanded_chunk": "observation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "the patient's symptoms started to improve gradually, and the patient was discharged home after a total of 8 days of admission for observation."
+        },
+        {
+            "original_core": "surgical intervention",
+            "expanded_chunk": "surgical intervention",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "condition",
+            "expanded_chunk": "condition",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "improve",
+            "expanded_chunk": "improve",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "patient's",
+            "expanded_chunk": "patient's",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "No surgical intervention was attempted as the patient's condition started to improve; the patient was discharged afterward as the patient's symptoms subsided."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A follow-up abdominal CT was conducted after a month and demonstrated interval resolution of the previously noted right retroperitoneal hematoma."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A follow-up abdominal CT was conducted after a month and demonstrated interval resolution of the previously noted right retroperitoneal hematoma."
+        },
+        {
+            "original_core": "abdominal CT",
+            "expanded_chunk": "abdominal CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A follow-up abdominal CT was conducted after a month and demonstrated interval resolution of the previously noted right retroperitoneal hematoma."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A follow-up abdominal CT was conducted after a month and demonstrated interval resolution of the previously noted right retroperitoneal hematoma."
+        },
+        {
+            "original_core": "interval resolution",
+            "expanded_chunk": "interval resolution",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A follow-up abdominal CT was conducted after a month and demonstrated interval resolution of the previously noted right retroperitoneal hematoma."
+        }
+    ]
+}

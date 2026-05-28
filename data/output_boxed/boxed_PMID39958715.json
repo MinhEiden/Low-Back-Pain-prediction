@@ -1,0 +1,1062 @@
+{
+    "document_id": "resolved_PMID39958715",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman was referred to our team because of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman was referred to our team because of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman was referred to our team because of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "painful",
+            "expanded_chunk": "painful",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman was referred to our team because of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "abdominal surgical scar",
+            "expanded_chunk": "painful abdominal surgical scar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman was referred to our team because of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "woman's",
+            "expanded_chunk": "old woman's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "surgical history",
+            "expanded_chunk": "surgical history",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "anterior lumbar interbody fusion",
+            "expanded_chunk": "anterior lumbar interbody fusion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "degree",
+            "expanded_chunk": "degree",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "fusion",
+            "expanded_chunk": "degree fusion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "L4",
+            "expanded_chunk": "L4",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "L5",
+            "expanded_chunk": "L5",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "L5",
+            "expanded_chunk": "L5",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "S1",
+            "expanded_chunk": "S1",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "A 49-year-old woman's surgical history was notable for an anterior lumbar interbody fusion in April 2020, with a 360-degree fusion of L4-L5 and L5-S1."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "Four months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "numbness",
+            "expanded_chunk": "numbness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "sharp radiating",
+            "expanded_chunk": "sharp radiating",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "abdomen",
+            "expanded_chunk": "abdomen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "localized",
+            "expanded_chunk": "localized",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "umbilicus",
+            "expanded_chunk": "umbilicus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "entirety",
+            "expanded_chunk": "entirety",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "painful",
+            "expanded_chunk": "painful",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "abdominal surgical scar",
+            "expanded_chunk": "painful abdominal surgical scar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Four months later, A 49-year-old woman experienced symptoms of numbness and sharp radiating pain across the abdomen, localized near the umbilicus, down the entirety of a painful abdominal surgical scar."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "removal",
+            "expanded_chunk": "removal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "infected",
+            "expanded_chunk": "infected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "hardware",
+            "expanded_chunk": "infected hardware",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "infected hardware 11 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "index procedure",
+            "expanded_chunk": "index procedure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "7 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "presentation",
+            "expanded_chunk": "presentation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, A 49-year-old woman underwent removal of the infected hardware 11 months after the index procedure and 7 months before presentation."
+        },
+        {
+            "original_core": "Computed tomography",
+            "expanded_chunk": "Computed tomography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "abdomen",
+            "expanded_chunk": "abdomen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "pelvis",
+            "expanded_chunk": "pelvis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "Figure 1",
+            "expanded_chunk": "Figure 1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "normal postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "changes",
+            "expanded_chunk": "normal postoperative changes",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "lumbar spine",
+            "expanded_chunk": "lumbar spine",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "normal scarring",
+            "expanded_chunk": "normal scarring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "abdominal wall",
+            "expanded_chunk": "abdominal wall",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "etiology",
+            "expanded_chunk": "etiology",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "abdominal wall pain",
+            "expanded_chunk": "abdominal wall pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography of the abdomen and pelvis, represented in Figure 1, showed normal postoperative changes of the lumbar spine with normal scarring of the abdominal wall and no etiology of abdominal wall pain."
+        },
+        {
+            "original_core": "consultation",
+            "expanded_chunk": "consultation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "surgical incision",
+            "expanded_chunk": "surgical incision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "widened",
+            "expanded_chunk": "widened",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "hypertrophic",
+            "expanded_chunk": "hypertrophic",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "evidence",
+            "expanded_chunk": "evidence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "sinus tract",
+            "expanded_chunk": "sinus tract",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "At the consultation, the surgical incision was slightly widened and hypertrophic, without evidence of a sinus tract ."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "4 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "worsening",
+            "expanded_chunk": "worsening",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "pain symptoms",
+            "expanded_chunk": "pain symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "prompting",
+            "expanded_chunk": "prompting",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "surgical intervention",
+            "expanded_chunk": "surgical intervention",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Over the course of 4 months, A 49-year-old woman developed worsening pain symptoms, prompting surgical intervention."
+        },
+        {
+            "original_core": "Computed tomography imaging",
+            "expanded_chunk": "Computed tomography imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography imaging findings of abdominal wall."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "Computed tomography imaging findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography imaging findings of abdominal wall."
+        },
+        {
+            "original_core": "abdominal wall",
+            "expanded_chunk": "abdominal wall",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Computed tomography imaging findings of abdominal wall."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's scar during preoperative consultation."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's scar during preoperative consultation."
+        },
+        {
+            "original_core": "woman's scar",
+            "expanded_chunk": "old woman's scar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's scar during preoperative consultation."
+        },
+        {
+            "original_core": "preoperative",
+            "expanded_chunk": "preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's scar during preoperative consultation."
+        },
+        {
+            "original_core": "consultation",
+            "expanded_chunk": "preoperative consultation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 49-year-old woman's scar during preoperative consultation."
+        },
+        {
+            "original_core": "elliptical skin",
+            "expanded_chunk": "elliptical skin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An elliptical skin incision was made over the midline."
+        },
+        {
+            "original_core": "midline",
+            "expanded_chunk": "midline",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An elliptical skin incision was made over the midline."
+        },
+        {
+            "original_core": "scar area",
+            "expanded_chunk": "scar area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The scar area was excised, and a tense mass was palpated in The scar area ."
+        },
+        {
+            "original_core": "tense mass",
+            "expanded_chunk": "tense mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The scar area was excised, and a tense mass was palpated in The scar area ."
+        },
+        {
+            "original_core": "scar area",
+            "expanded_chunk": "scar area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The scar area was excised, and a tense mass was palpated in The scar area ."
+        },
+        {
+            "original_core": "cavity",
+            "expanded_chunk": "cavity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was carefully opened and noted as an organized cavity."
+        },
+        {
+            "original_core": "opened",
+            "expanded_chunk": "opened",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was carefully opened and noted as an organized cavity."
+        },
+        {
+            "original_core": "organized cavity",
+            "expanded_chunk": "organized cavity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was carefully opened and noted as an organized cavity."
+        },
+        {
+            "original_core": "cavity",
+            "expanded_chunk": "cavity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was thoroughly inspected and was not found to track toward the abdominal muscles, nor was a sinus tract found."
+        },
+        {
+            "original_core": "inspected",
+            "expanded_chunk": "inspected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was thoroughly inspected and was not found to track toward the abdominal muscles, nor was a sinus tract found."
+        },
+        {
+            "original_core": "abdominal muscles",
+            "expanded_chunk": "abdominal muscles",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was thoroughly inspected and was not found to track toward the abdominal muscles, nor was a sinus tract found."
+        },
+        {
+            "original_core": "sinus tract",
+            "expanded_chunk": "sinus tract",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The cavity was thoroughly inspected and was not found to track toward the abdominal muscles, nor was a sinus tract found."
+        },
+        {
+            "original_core": "tense mass",
+            "expanded_chunk": "tense mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a tense mass was completely excised from the adipose tissue and overlying muscles ."
+        },
+        {
+            "original_core": "adipose tissue",
+            "expanded_chunk": "adipose tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a tense mass was completely excised from the adipose tissue and overlying muscles ."
+        },
+        {
+            "original_core": "overlying muscles",
+            "expanded_chunk": "overlying muscles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "a tense mass was completely excised from the adipose tissue and overlying muscles ."
+        },
+        {
+            "original_core": "Skin flaps",
+            "expanded_chunk": "Skin flaps",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "eversion",
+            "expanded_chunk": "eversion",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "skin edges",
+            "expanded_chunk": "skin edges",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "tension",
+            "expanded_chunk": "tension",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "free",
+            "expanded_chunk": "free",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "closure",
+            "expanded_chunk": "free closure",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "cosmetic result.3",
+            "expanded_chunk": "cosmetic result.3",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "Gross pathology",
+            "expanded_chunk": "cosmetic result.3 Gross pathology",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "irregular",
+            "expanded_chunk": "2 irregular",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "fragments",
+            "expanded_chunk": "2 irregular fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "fatty soft tissue",
+            "expanded_chunk": "fatty soft tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Skin flaps were created for the eversion of skin edges and tension-free closure for an improved cosmetic result.3 Gross pathology revealed 2 irregular fragments of fatty soft tissue."
+        },
+        {
+            "original_core": "measured",
+            "expanded_chunk": "first measured",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The first measured 3.5 × 3.0 cm with a concave surface."
+        },
+        {
+            "original_core": "concave surface",
+            "expanded_chunk": "concave surface",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The first measured 3.5 × 3.0 cm with a concave surface."
+        },
+        {
+            "original_core": "tissue",
+            "expanded_chunk": "second tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "ellipse",
+            "expanded_chunk": "8.0 × 0.3 cm ellipse",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "skin",
+            "expanded_chunk": "skin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "subcutaneous fat",
+            "expanded_chunk": "subcutaneous fat",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "measuring",
+            "expanded_chunk": "subcutaneous fat measuring",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "depth",
+            "expanded_chunk": "depth",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The second tissue consisted of an 8.0 × 0.3 cm ellipse of skin with subcutaneous fat measuring up to 3.5 cm in depth."
+        },
+        {
+            "original_core": "fibrous tissue",
+            "expanded_chunk": "fibrous tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A band of fibrous tissue extending from the skin to the full depth of The second tissue was observed ."
+        },
+        {
+            "original_core": "skin",
+            "expanded_chunk": "skin",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A band of fibrous tissue extending from the skin to the full depth of The second tissue was observed ."
+        },
+        {
+            "original_core": "tissue",
+            "expanded_chunk": "second tissue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A band of fibrous tissue extending from the skin to the full depth of The second tissue was observed ."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "benign osteoma",
+            "expanded_chunk": "benign osteoma",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "heterotopic ossification",
+            "expanded_chunk": "heterotopic ossification",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "HO",
+            "expanded_chunk": "HO",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "lumbar fusion",
+            "expanded_chunk": "previous lumbar fusion",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "fibrous capsule",
+            "expanded_chunk": "fibrous capsule",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Interestingly, A 49-year-old woman was found to have a benign osteoma due to heterotopic ossification (HO) from the previous lumbar fusion within the fibrous capsule."
+        },
+        {
+            "original_core": "Intraoperative image",
+            "expanded_chunk": "Intraoperative image",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative image showing the fibrous capsule in situ."
+        },
+        {
+            "original_core": "fibrous capsule",
+            "expanded_chunk": "fibrous capsule",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative image showing the fibrous capsule in situ."
+        },
+        {
+            "original_core": "in situ",
+            "expanded_chunk": "fibrous capsule in situ",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative image showing the fibrous capsule in situ."
+        },
+        {
+            "original_core": "Hypertrophic scar",
+            "expanded_chunk": "Hypertrophic scar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Hypertrophic scar with HO and surrounding fibrous capsule."
+        },
+        {
+            "original_core": "HO",
+            "expanded_chunk": "HO",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Hypertrophic scar with HO and surrounding fibrous capsule."
+        },
+        {
+            "original_core": "fibrous capsule",
+            "expanded_chunk": "fibrous capsule",
+            "context_modifiers": [
+                "HISTORICAL"
+            ],
+            "destination_box": "Past_History_Box",
+            "source_sentence": "Hypertrophic scar with HO and surrounding fibrous capsule."
+        },
+        {
+            "original_core": "week",
+            "expanded_chunk": "week",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "2",
+            "expanded_chunk": "2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "month follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "appointments",
+            "expanded_chunk": "appointments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "increased",
+            "expanded_chunk": "increased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "physical activity",
+            "expanded_chunk": "physical activity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "During both 2-week and 2-month follow-up appointments after surgery, A 49-year-old woman reported reduced pain and increased physical activity."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "symptom",
+            "expanded_chunk": "symptom",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "free",
+            "expanded_chunk": "free",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "surgical scar",
+            "expanded_chunk": "surgical scar",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        },
+        {
+            "original_core": "revision",
+            "expanded_chunk": "surgical scar revision",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Currently, A 49-year-old woman remains symptom-free after surgical scar revision."
+        }
+    ]
+}

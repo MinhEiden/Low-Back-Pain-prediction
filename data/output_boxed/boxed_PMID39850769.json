@@ -1,0 +1,1636 @@
+{
+    "document_id": "resolved_PMID39850769",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "doctor",
+            "expanded_chunk": "doctor",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "acute lower back pain",
+            "expanded_chunk": "acute lower back pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "right leg pain",
+            "expanded_chunk": "right leg pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "muscle weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman presented to a doctor for acute lower back pain and right leg pain and muscle weakness."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "low",
+            "expanded_chunk": "large low",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "intensity",
+            "expanded_chunk": "intensity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "mass",
+            "expanded_chunk": "intensity mass",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "weighted imaging",
+            "expanded_chunk": "weighted imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "spinal canal",
+            "expanded_chunk": "spinal canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "L1",
+            "expanded_chunk": "L1",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "level",
+            "expanded_chunk": "2 level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "hospital",
+            "expanded_chunk": "hospital",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "surgery 14 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "onset of",
+            "expanded_chunk": "onset of",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) showed a large low-intensity mass on T2-weighted imaging in the spinal canal at the L1/2 level (Fig. 1a-b); subsequently, A 67-year-old woman was referred to our hospital for surgery 14 days after the onset of symptoms."
+        },
+        {
+            "original_core": "Physical examination",
+            "expanded_chunk": "Physical examination",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed muscle weakness in the right iliopsoas and further distal muscles, causing walking difficulty."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "muscle weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed muscle weakness in the right iliopsoas and further distal muscles, causing walking difficulty."
+        },
+        {
+            "original_core": "right iliopsoas",
+            "expanded_chunk": "right iliopsoas",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed muscle weakness in the right iliopsoas and further distal muscles, causing walking difficulty."
+        },
+        {
+            "original_core": "distal muscles",
+            "expanded_chunk": "further distal muscles",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed muscle weakness in the right iliopsoas and further distal muscles, causing walking difficulty."
+        },
+        {
+            "original_core": "walking difficulty",
+            "expanded_chunk": "walking difficulty",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Physical examination revealed muscle weakness in the right iliopsoas and further distal muscles, causing walking difficulty."
+        },
+        {
+            "original_core": "Bowel",
+            "expanded_chunk": "Bowel",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Bowel and bladder functions were preserved."
+        },
+        {
+            "original_core": "bladder functions",
+            "expanded_chunk": "bladder functions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Bowel and bladder functions were preserved."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "lumbar disc herniation",
+            "expanded_chunk": "lumbar disc herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "days",
+            "expanded_chunk": "surgery 17 days",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "onset",
+            "expanded_chunk": "onset",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 67-year-old woman was initially diagnosed with lumbar disc herniation and underwent surgery 17 days after onset."
+        },
+        {
+            "original_core": "Spinous process",
+            "expanded_chunk": "Spinous process",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "splitting",
+            "expanded_chunk": "splitting",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "partial",
+            "expanded_chunk": "partial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "herniotomy",
+            "expanded_chunk": "herniotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "herniated disc",
+            "expanded_chunk": "herniated disc",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "fragments",
+            "expanded_chunk": "herniated disc fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "epidural space",
+            "expanded_chunk": "epidural space",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "ILDH",
+            "expanded_chunk": "ILDH",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Spinous process-splitting partial laminectomy and herniotomy were performed; however, herniated disc fragments were not found in the epidural space, and ILDH was suspected."
+        },
+        {
+            "original_core": "Dorsal durotomy",
+            "expanded_chunk": "Dorsal durotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "disc fragments",
+            "expanded_chunk": "several larger disc fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "dozen",
+            "expanded_chunk": "dozen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "disc",
+            "expanded_chunk": "dozen smaller disc",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "fragments",
+            "expanded_chunk": "dozen smaller disc fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "swollen",
+            "expanded_chunk": "swollen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Dorsal durotomy revealed that several larger disc fragments and more than a dozen smaller disc fragments firmly adhered to each swollen cauda equina."
+        },
+        {
+            "original_core": "disc fragments",
+            "expanded_chunk": "several larger disc fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "several larger disc fragments and more than a dozen smaller disc fragments were resected as much as possible without damaging the cauda equina."
+        },
+        {
+            "original_core": "dozen",
+            "expanded_chunk": "dozen",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "several larger disc fragments and more than a dozen smaller disc fragments were resected as much as possible without damaging the cauda equina."
+        },
+        {
+            "original_core": "disc fragments",
+            "expanded_chunk": "dozen smaller disc fragments",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "several larger disc fragments and more than a dozen smaller disc fragments were resected as much as possible without damaging the cauda equina."
+        },
+        {
+            "original_core": "resected",
+            "expanded_chunk": "resected",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "several larger disc fragments and more than a dozen smaller disc fragments were resected as much as possible without damaging the cauda equina."
+        },
+        {
+            "original_core": "cauda equina",
+            "expanded_chunk": "cauda equina",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE",
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "several larger disc fragments and more than a dozen smaller disc fragments were resected as much as possible without damaging the cauda equina."
+        },
+        {
+            "original_core": "ventral dura",
+            "expanded_chunk": "ventral dura",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "hernia",
+            "expanded_chunk": "hernia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "gate",
+            "expanded_chunk": "hernia gate",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "ventral dura",
+            "expanded_chunk": "ventral dura",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "hernia",
+            "expanded_chunk": "hernia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "gate's",
+            "expanded_chunk": "hernia gate's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "adhesion",
+            "expanded_chunk": "severe adhesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "excessive",
+            "expanded_chunk": "excessive",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "bleeding",
+            "expanded_chunk": "excessive bleeding",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "neovascular",
+            "expanded_chunk": "neovascular",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "disruption",
+            "expanded_chunk": "neovascular disruption",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "attempted resection",
+            "expanded_chunk": "attempted resection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "dorsal dura",
+            "expanded_chunk": "dorsal dura",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "closed",
+            "expanded_chunk": "closed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "sealed",
+            "expanded_chunk": "sealed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "fibrin glue",
+            "expanded_chunk": "fibrin glue",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The ventral dura, which corresponds to the hernia gate, was not sutured because of The ventral dura, which corresponds to the hernia gate's severe adhesion and excessive bleeding due to neovascular disruption during attempted resection, and the dorsal dura was closed and sealed with fibrin glue."
+        },
+        {
+            "original_core": "Postoperatively",
+            "expanded_chunk": "Postoperatively",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "right leg muscle",
+            "expanded_chunk": "right leg muscle",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "complications",
+            "expanded_chunk": "complications",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "CSF",
+            "expanded_chunk": "CSF",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "leakage",
+            "expanded_chunk": "CSF leakage",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "walk",
+            "expanded_chunk": "walk",
+            "context_modifiers": [
+                "NEGATED_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, right leg muscle weakness and pain improved without complications, such as CSF leakage, and A 67-year-old woman could walk independently."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "Three months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "severe",
+            "expanded_chunk": "severe",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "severe muscle weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "legs",
+            "expanded_chunk": "legs",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "urinary retention",
+            "expanded_chunk": "urinary retention",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "gradually",
+            "expanded_chunk": "gradually",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Three months after surgery, severe muscle weakness in both legs and urinary retention progressed gradually."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "high",
+            "expanded_chunk": "high",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "intensity",
+            "expanded_chunk": "intensity",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "lesion",
+            "expanded_chunk": "intensity lesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "conus",
+            "expanded_chunk": "conus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "epiconus",
+            "expanded_chunk": "epiconus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "preoperative",
+            "expanded_chunk": "preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "images",
+            "expanded_chunk": "preoperative images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "woman",
+            "expanded_chunk": "old woman",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "diagnosed",
+            "expanded_chunk": "diagnosed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "syringomyelia",
+            "expanded_chunk": "syringomyelia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "adhesive arachnoiditis",
+            "expanded_chunk": "adhesive arachnoiditis",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "T2-weighted MRI showed a high-intensity lesion from the conus to the epiconus, which was not present on the preoperative images, and A 67-year-old woman was diagnosed with syringomyelia with adhesive arachnoiditis (Fig. 1c-d)."
+        },
+        {
+            "original_core": "CT myelography",
+            "expanded_chunk": "CT myelography",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "syrinx",
+            "expanded_chunk": "syrinx",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "conus",
+            "expanded_chunk": "conus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "epiconus",
+            "expanded_chunk": "epiconus",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "administration",
+            "expanded_chunk": "administration",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "nonionic contrast agents",
+            "expanded_chunk": "nonionic contrast agents",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "On CT myelography, the central canal and syrinx of the conus and the epiconus and the subarachnoid space were delineated immediately after the administration of nonionic contrast agents (Fig. 2a-d)."
+        },
+        {
+            "original_core": "communication",
+            "expanded_chunk": "communication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, the communication between the central canal and the subarachnoid space could be confirmed ."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, the communication between the central canal and the subarachnoid space could be confirmed ."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Thus, the communication between the central canal and the subarachnoid space could be confirmed ."
+        },
+        {
+            "original_core": "laminectomy",
+            "expanded_chunk": "Additional laminectomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "dissection",
+            "expanded_chunk": "dissection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "arachnoid adhesion",
+            "expanded_chunk": "arachnoid adhesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "syringo",
+            "expanded_chunk": "syringo",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "subarachnoid",
+            "expanded_chunk": "subarachnoid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "duroplasty",
+            "expanded_chunk": "duroplasty",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Additional laminectomy, dissection of the arachnoid adhesion, syringo-subarachnoid shunt, and duroplasty were performed ."
+        },
+        {
+            "original_core": "intense",
+            "expanded_chunk": "intense",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "adhesions",
+            "expanded_chunk": "intense adhesions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "exposed by",
+            "expanded_chunk": "exposed by",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "dissection",
+            "expanded_chunk": "dissection",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "intact",
+            "expanded_chunk": "intact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "area",
+            "expanded_chunk": "intact area",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Due to the intense adhesions, the subarachnoid space was exposed by dissection from the intact area."
+        },
+        {
+            "original_core": "Intraoperative",
+            "expanded_chunk": "Intraoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative ultrasound confirmed that it was definitely the syrinx and myelotomy was performed."
+        },
+        {
+            "original_core": "ultrasound",
+            "expanded_chunk": "Intraoperative ultrasound",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative ultrasound confirmed that it was definitely the syrinx and myelotomy was performed."
+        },
+        {
+            "original_core": "syrinx",
+            "expanded_chunk": "syrinx",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative ultrasound confirmed that it was definitely the syrinx and myelotomy was performed."
+        },
+        {
+            "original_core": "myelotomy",
+            "expanded_chunk": "myelotomy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative ultrasound confirmed that it was definitely the syrinx and myelotomy was performed."
+        },
+        {
+            "original_core": "shunt tube",
+            "expanded_chunk": "shunt tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "diameter",
+            "expanded_chunk": "diameter",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "long",
+            "expanded_chunk": "40 mm long",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "syrinx",
+            "expanded_chunk": "syrinx",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "side",
+            "expanded_chunk": "one side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "caudal",
+            "expanded_chunk": "caudal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "ventral subarachnoid space",
+            "expanded_chunk": "caudal ventral subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "side",
+            "expanded_chunk": "other side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A shunt tube 1.4 mm in diameter and 40 mm long was placed in the syrinx on one side and in the caudal ventral subarachnoid space on the other side."
+        },
+        {
+            "original_core": "drainage tube",
+            "expanded_chunk": "drainage tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "cephalocaudal side",
+            "expanded_chunk": "cephalocaudal side",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "intact",
+            "expanded_chunk": "intact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "intact subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "adhesion",
+            "expanded_chunk": "adhesion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "duroplasty",
+            "expanded_chunk": "duroplasty",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "artificial dura",
+            "expanded_chunk": "artificial dura",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "In addition, a drainage tube was placed to connect the cephalocaudal side of the intact subarachnoid space across the adhesion site, and duroplasty with an artificial dura mater was performed ."
+        },
+        {
+            "original_core": "Postoperatively",
+            "expanded_chunk": "Postoperatively",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "woman's",
+            "expanded_chunk": "old woman's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "lower limb",
+            "expanded_chunk": "lower limb",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "urinary retention",
+            "expanded_chunk": "urinary retention",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "improved",
+            "expanded_chunk": "improved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Postoperatively, A 67-year-old woman's lower limb muscle weakness, and urinary retention also gradually improved."
+        },
+        {
+            "original_core": "years",
+            "expanded_chunk": "Two years",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "last surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "woman's",
+            "expanded_chunk": "old woman's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "muscle weakness",
+            "expanded_chunk": "muscle weakness",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "urinary retention",
+            "expanded_chunk": "urinary retention",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "resolved",
+            "expanded_chunk": "resolved",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "partial",
+            "expanded_chunk": "partial",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "Fig",
+            "expanded_chunk": "Fig",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Two years after the last surgery, A 67-year-old woman's muscle weakness and urinary retention completely resolved, but the MRI showed partial residual syrinx (Fig. 4a-c)."
+        },
+        {
+            "original_core": "Preoperative",
+            "expanded_chunk": "Preoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "3 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "3 months postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "3 months postoperative T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "Sagittal",
+            "expanded_chunk": "Sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "axial images",
+            "expanded_chunk": "axial images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "Sagittal",
+            "expanded_chunk": "Sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "axial images",
+            "expanded_chunk": "axial images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "axial images 3 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "surgery",
+            "expanded_chunk": "surgery",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Preoperative and 3 months postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b) axial images before surgery. (c) Sagittal and (d) axial images 3 months after surgery."
+        },
+        {
+            "original_core": "white arrow",
+            "expanded_chunk": "white arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates syringomyelia."
+        },
+        {
+            "original_core": "syringomyelia",
+            "expanded_chunk": "syringomyelia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates syringomyelia."
+        },
+        {
+            "original_core": "white arrowhead",
+            "expanded_chunk": "white arrowhead",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "enlargement",
+            "expanded_chunk": "enlargement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "CT",
+            "expanded_chunk": "CT",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT myelogram 3 months postoperatively. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "CT myelogram 3 months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT myelogram 3 months postoperatively. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "postoperatively",
+            "expanded_chunk": "CT myelogram 3 months postoperatively",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT myelogram 3 months postoperatively. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "Sagittal",
+            "expanded_chunk": "Sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT myelogram 3 months postoperatively. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "axial images",
+            "expanded_chunk": "axial images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "CT myelogram 3 months postoperatively. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "white arrow",
+            "expanded_chunk": "white arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates syringomyelia."
+        },
+        {
+            "original_core": "syringomyelia",
+            "expanded_chunk": "syringomyelia",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates syringomyelia."
+        },
+        {
+            "original_core": "white arrowhead",
+            "expanded_chunk": "white arrowhead",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal. (d) Reconstructed CT image focused on the central canal."
+        },
+        {
+            "original_core": "enlargement",
+            "expanded_chunk": "enlargement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal. (d) Reconstructed CT image focused on the central canal."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal. (d) Reconstructed CT image focused on the central canal."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal. (d) Reconstructed CT image focused on the central canal."
+        },
+        {
+            "original_core": "white arrowhead",
+            "expanded_chunk": "white arrowhead",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "enlargement",
+            "expanded_chunk": "enlargement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrowhead indicates the enlargement of the central canal."
+        },
+        {
+            "original_core": "white arrow",
+            "expanded_chunk": "white arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the communication between the central canal and the intact subarachnoid space."
+        },
+        {
+            "original_core": "communication",
+            "expanded_chunk": "communication",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the communication between the central canal and the intact subarachnoid space."
+        },
+        {
+            "original_core": "central canal",
+            "expanded_chunk": "central canal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the communication between the central canal and the intact subarachnoid space."
+        },
+        {
+            "original_core": "intact",
+            "expanded_chunk": "intact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the communication between the central canal and the intact subarachnoid space."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "intact subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the communication between the central canal and the intact subarachnoid space."
+        },
+        {
+            "original_core": "Intraoperative photograph",
+            "expanded_chunk": "Intraoperative photograph",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Intraoperative photograph."
+        },
+        {
+            "original_core": "shorter green tube",
+            "expanded_chunk": "shorter green tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "implanted",
+            "expanded_chunk": "shorter green tube implanted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "syrinx",
+            "expanded_chunk": "syrinx",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "syringo",
+            "expanded_chunk": "syringo",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "subarachnoid",
+            "expanded_chunk": "subarachnoid",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "shunt tube",
+            "expanded_chunk": "subarachnoid shunt tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "drainage tube",
+            "expanded_chunk": "drainage tube",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "intact",
+            "expanded_chunk": "intact",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "subarachnoid space",
+            "expanded_chunk": "intact subarachnoid space",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The shorter green tube implanted into the syrinx is syringo-subarachnoid shunt tube, and the longer one is the drainage tube connecting the intact subarachnoid space."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "postoperative",
+            "expanded_chunk": "month postoperative",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "T2",
+            "expanded_chunk": "month postoperative T2",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "weighted",
+            "expanded_chunk": "weighted",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "magnetic resonance imaging",
+            "expanded_chunk": "magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "Sagittal",
+            "expanded_chunk": "Sagittal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "axial images",
+            "expanded_chunk": "axial images",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "The 18-month postoperative T2-weighted magnetic resonance imaging. (a) Sagittal and (b-c) axial images."
+        },
+        {
+            "original_core": "white arrow",
+            "expanded_chunk": "white arrow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the residual syrinx."
+        },
+        {
+            "original_core": "residual",
+            "expanded_chunk": "residual",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the residual syrinx."
+        },
+        {
+            "original_core": "syrinx",
+            "expanded_chunk": "residual syrinx",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A white arrow indicates the residual syrinx."
+        }
+    ]
+}

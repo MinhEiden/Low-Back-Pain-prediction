@@ -1,0 +1,801 @@
+{
+    "document_id": "resolved_PMID39991391",
+    "extracted_entities": [
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "student",
+            "expanded_chunk": "old male college student",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "lower back pain",
+            "expanded_chunk": "significant lower back pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "radiating",
+            "expanded_chunk": "radiating",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A 21-year-old male college student presented with significant lower back pain and radiating symptoms."
+        },
+        {
+            "original_core": "Magnetic resonance imaging",
+            "expanded_chunk": "Magnetic resonance imaging",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "MRI",
+            "expanded_chunk": "MRI",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "disc herniations",
+            "expanded_chunk": "two disc herniations",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "lateral herniation",
+            "expanded_chunk": "lateral herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "left L4 nerve root",
+            "expanded_chunk": "left L4 nerve root",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "central",
+            "expanded_chunk": "central",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "right paracentral herniation",
+            "expanded_chunk": "right paracentral herniation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "right S1 nerve root (",
+            "expanded_chunk": "right S1 nerve root (",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Magnetic resonance imaging (MRI) revealed two disc herniations: a lateral herniation compressing the left L4 nerve root and a central-to-right paracentral herniation impacting the right S1 nerve root (Figures 1-2)."
+        },
+        {
+            "original_core": "ACL injury",
+            "expanded_chunk": "previous ACL injury",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "prior",
+            "expanded_chunk": "previous ACL injury two years prior",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "biomechanics",
+            "expanded_chunk": "biomechanics",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "increasing",
+            "expanded_chunk": "increasing",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "lumbar spine stress",
+            "expanded_chunk": "lumbar spine stress",
+            "context_modifiers": [
+                "POSSIBLE_EXISTENCE"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A previous ACL injury two years prior, when our patient was 19 years old, likely altered A 21-year-old male college student's biomechanics, increasing lumbar spine stress."
+        },
+        {
+            "original_core": "Prolonged",
+            "expanded_chunk": "Prolonged",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Prolonged sitting for study and work may have exacerbated spinal strain."
+        },
+        {
+            "original_core": "sitting",
+            "expanded_chunk": "Prolonged sitting",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Prolonged sitting for study and work may have exacerbated spinal strain."
+        },
+        {
+            "original_core": "study",
+            "expanded_chunk": "study",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Prolonged sitting for study and work may have exacerbated spinal strain."
+        },
+        {
+            "original_core": "work",
+            "expanded_chunk": "work",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Prolonged sitting for study and work may have exacerbated spinal strain."
+        },
+        {
+            "original_core": "spinal strain",
+            "expanded_chunk": "spinal strain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Prolonged sitting for study and work may have exacerbated spinal strain."
+        },
+        {
+            "original_core": "evaluation",
+            "expanded_chunk": "Initial evaluation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "physical therapy",
+            "expanded_chunk": "physical therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "elevated",
+            "expanded_chunk": "elevated",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "pain level",
+            "expanded_chunk": "elevated pain level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "reduced",
+            "expanded_chunk": "reduced",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "hip flexion",
+            "expanded_chunk": "hip flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "degrees",
+            "expanded_chunk": "120 degrees",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "knee flexed",
+            "expanded_chunk": "knee flexed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "degrees",
+            "expanded_chunk": "90 degrees",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "knee",
+            "expanded_chunk": "knee",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Initial evaluation by physical therapy showed an elevated pain level rated at 9/10 with reduced hip flexion to 85/120 degrees with the knee flexed, and 65/90 degrees with the knee extended."
+        },
+        {
+            "original_core": "findings",
+            "expanded_chunk": "findings",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were consistent with acute pain and functional limitation."
+        },
+        {
+            "original_core": "consistent with",
+            "expanded_chunk": "consistent with",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were consistent with acute pain and functional limitation."
+        },
+        {
+            "original_core": "acute pain",
+            "expanded_chunk": "acute pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were consistent with acute pain and functional limitation."
+        },
+        {
+            "original_core": "functional",
+            "expanded_chunk": "functional",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were consistent with acute pain and functional limitation."
+        },
+        {
+            "original_core": "limitation",
+            "expanded_chunk": "functional limitation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "These findings were consistent with acute pain and functional limitation."
+        },
+        {
+            "original_core": "multimodal approach",
+            "expanded_chunk": "multimodal approach",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "manual therapy",
+            "expanded_chunk": "manual therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "stretching",
+            "expanded_chunk": "stretching",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "mobility exercises",
+            "expanded_chunk": "mobility exercises",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "ROM",
+            "expanded_chunk": "ROM",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "pain management",
+            "expanded_chunk": "pain management",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "A multimodal approach, including manual therapy, stretching, and mobility exercises, was employed to address both ROM and pain management."
+        },
+        {
+            "original_core": "ergonomics",
+            "expanded_chunk": "ergonomics",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "frequent",
+            "expanded_chunk": "frequent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "movement breaks",
+            "expanded_chunk": "frequent movement breaks",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "integral",
+            "expanded_chunk": "integral",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "student's",
+            "expanded_chunk": "old male college student's",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "management plan",
+            "expanded_chunk": "management plan",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "conjunction",
+            "expanded_chunk": "conjunction",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "physical therapy",
+            "expanded_chunk": "physical therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "sessions",
+            "expanded_chunk": "physical therapy sessions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "prevent",
+            "expanded_chunk": "prevent",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "recurrence",
+            "expanded_chunk": "recurrence",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "worsening",
+            "expanded_chunk": "worsening",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "symptoms",
+            "expanded_chunk": "symptoms",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "An emphasis on ergonomics as well as frequent movement breaks was integral to A 21-year-old male college student's management plan, in conjunction with physical therapy sessions, in order to prevent the recurrence or worsening of symptoms."
+        },
+        {
+            "original_core": "month",
+            "expanded_chunk": "month",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "therapy",
+            "expanded_chunk": "therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "sessions",
+            "expanded_chunk": "therapy sessions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "follow",
+            "expanded_chunk": "follow",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "up",
+            "expanded_chunk": "up",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "evaluation",
+            "expanded_chunk": "evaluation",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "mobility",
+            "expanded_chunk": "substantial mobility",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "improvement",
+            "expanded_chunk": "substantial mobility improvement",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "hip flexion",
+            "expanded_chunk": "hip flexion",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "knee flexed",
+            "expanded_chunk": "knee flexed",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "degrees",
+            "expanded_chunk": "120 degrees",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "pain level",
+            "expanded_chunk": "pain level",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "decreased",
+            "expanded_chunk": "pain level decreased",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "After a month of therapy sessions, follow-up evaluation showed substantial mobility improvement with hip flexion with the knee flexed reaching 100/120 degrees, and pain level decreased to 6/10."
+        },
+        {
+            "original_core": "sessions",
+            "expanded_chunk": "subsequent sessions",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "With subsequent sessions, consistent progress was observed, with stable values in hip hyperextension at 25/30 degrees."
+        },
+        {
+            "original_core": "progress",
+            "expanded_chunk": "consistent progress",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "With subsequent sessions, consistent progress was observed, with stable values in hip hyperextension at 25/30 degrees."
+        },
+        {
+            "original_core": "stable values",
+            "expanded_chunk": "stable values",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "With subsequent sessions, consistent progress was observed, with stable values in hip hyperextension at 25/30 degrees."
+        },
+        {
+            "original_core": "hip hyperextension",
+            "expanded_chunk": "hip hyperextension",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "With subsequent sessions, consistent progress was observed, with stable values in hip hyperextension at 25/30 degrees."
+        },
+        {
+            "original_core": "degrees",
+            "expanded_chunk": "30 degrees",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "With subsequent sessions, consistent progress was observed, with stable values in hip hyperextension at 25/30 degrees."
+        },
+        {
+            "original_core": "session",
+            "expanded_chunk": "final session",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "student",
+            "expanded_chunk": "old male college student",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "minimal",
+            "expanded_chunk": "minimal",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "pain",
+            "expanded_chunk": "minimal pain",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "ROM",
+            "expanded_chunk": "full normal active ROM",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "By the final session, A 21-year-old male college student reported minimal pain and had achieved a full normal active ROM."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "student",
+            "expanded_chunk": "old male college student",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "discontinue physical therapy",
+            "expanded_chunk": "discontinue physical therapy",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "return to A 21",
+            "expanded_chunk": "return to A 21",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "year",
+            "expanded_chunk": "year",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "old",
+            "expanded_chunk": "old",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "male",
+            "expanded_chunk": "old male",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "student's",
+            "expanded_chunk": "old male college student's",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "daily activities",
+            "expanded_chunk": "daily activities",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "sports",
+            "expanded_chunk": "sports",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "participation",
+            "expanded_chunk": "sports participation",
+            "context_modifiers": [
+                "HYPOTHETICAL"
+            ],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "This allowed A 21-year-old male college student to discontinue physical therapy and return to A 21-year-old male college student's daily activities and sports participation."
+        },
+        {
+            "original_core": "months",
+            "expanded_chunk": "three months",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Within three months, our patient had achieved complete pain remission with ROM also returning to baseline."
+        },
+        {
+            "original_core": "patient",
+            "expanded_chunk": "patient",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Within three months, our patient had achieved complete pain remission with ROM also returning to baseline."
+        },
+        {
+            "original_core": "pain remission",
+            "expanded_chunk": "complete pain remission",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Within three months, our patient had achieved complete pain remission with ROM also returning to baseline."
+        },
+        {
+            "original_core": "ROM",
+            "expanded_chunk": "ROM",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Within three months, our patient had achieved complete pain remission with ROM also returning to baseline."
+        },
+        {
+            "original_core": "baseline",
+            "expanded_chunk": "baseline",
+            "context_modifiers": [],
+            "destination_box": "Current_Symptoms_Box",
+            "source_sentence": "Within three months, our patient had achieved complete pain remission with ROM also returning to baseline."
+        }
+    ]
+}
