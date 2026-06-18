@@ -1,0 +1,29 @@
+{
+  "document_id": "PMID39892290",
+  "Informational_Data": [
+    "A 2-year-old female"
+  ],
+  "Clinical_Symptom": [
+    "A 2-year-old female visited the outpatient clinic with a skin fold on the back that has been present since birth, without any abnormalities in the spinal cord or any injuries.",
+    "The patient had no impairments and was in good condition, displaying satisfactory feeding and playing behavior.",
+    "During 1-week post-operation of the follow-up, the patient experienced neurogenic bladder dysfunction.",
+    "After undergoing rehabilitation and the 1-month follow-up, there were no further complaints."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [],
+  "Medication_and_Allergy_History": [
+    "Following the surgical procedure, the patient received antibiotic treatment and underwent rehabilitation."
+  ],
+  "Examination_and_Treatment": [
+    "An intradural extramedullary lesion indicating the presence of several epidermoid cysts at the L3-L4 level of the cauda equina was identified in the lumbosacral MRI.",
+    "We suspected this was spina bifida initially because the location of the lesion was in the lumbar spine, and the patient presented with minimal symptoms that resembled spina bifida and decided to do an MRI.",
+    "The MRI with contrast showed dark areas on T1 hypointense and T2 hyperintense in the L3-L4 region of the spinal cord, and the bundle of nerves called the cauda equina.",
+    "The patient underwent a surgical procedure called laminectomy and durotomy to remove a tumor.",
+    "Under microscopic guidance, the cyst and capsule were meticulously evaluated and completely removed, preserving the adjacent nerve roots.",
+    "After post-surgery, we consulted a urologist and were advised to do bladder training with a catheter removal method for 2 weeks, then trained with the 4-4 method for 2 weeks, 4 h closed, 4 h drained, and at night drained."
+  ],
+  "Final_Diagnosis": [
+    "The histological examination confirmed the diagnosis of an epidermoid cyst.",
+    "Histological analysis revealed a squamous epithelium; the lumen contains keratin masses and amorphous material within a fibrous stroma.",
+    "The findings were consistent with an epidermoid cyst [8]."
+  ]
+}

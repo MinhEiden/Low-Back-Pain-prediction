@@ -1,0 +1,30 @@
+{
+  "document_id": "PMID39924227",
+  "Informational_Data": [
+    "A 74-year-old male"
+  ],
+  "Clinical_Symptom": [
+    "A 74-year-old, male patient presented with a six-month history of lower-extremity numbness and pain.",
+    "Initially, numbness developed in the bilateral thighs, and then gradually deteriorated over the following two months until walking was sufficient to trigger pain in the lower extremities.",
+    "The pain radiated from the thighs to the calves, thus forcing him to stop walking after only 100 m (328 feet), but the pain subsided after a few minutes of rest.",
+    "The symptoms occurred while walking but not while standing or sitting, and significantly improved when the patient leaned forward, as when pushing a shopping cart.",
+    "Physical examination revealed a conjunctival pallor and cyanosis.",
+    "By hospital day 3, his hemoglobin level had improved to 7.7 g/dL, thus leading to the complete resolution of his intermittent claudication (Figure)."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "His medical history included hypertension, dyslipidemia, and Stanford type B aortic dissection, which had been treated conservatively.",
+    "Further investigation revealed that the presumptive cause of IDA was early stage colon cancer, which was treated with endoscopic mucosal resection."
+  ],
+  "Medication_and_Allergy_History": [],
+  "Examination_and_Treatment": [
+    "Laboratory tests demonstrated hemoglobin 5.1 g/dL (normal: 11.6-14.6), hematocrit 19.6% (normal: 35.1-44.4), mean cell volume 65.1 fL (normal: 83.6-98.2), serum iron <10 microg/dL (normal: 50-200), and ferritin 1.9 ng/mL (normal: 3.6-114.0).",
+    "His ankle-brachial index was normal (0.95/1.22).",
+    "Contrast-enhanced computed tomography (CT) revealed no arterial occlusion from the aorta to the toes and confirmed that chronic aortic dissection did not affect blood flow to the spinal arteries or the lower limb arteries.",
+    "Lumbar magnetic resonance imaging (MRI) ruled out lumbar spinal stenosis (LSS).",
+    "The patient was admitted for red blood cell transfusion and iron supplementation.",
+    "Further investigation revealed that the presumptive cause of IDA was early stage colon cancer, which was treated with endoscopic mucosal resection."
+  ],
+  "Final_Diagnosis": [
+    "Transferrin saturation could not be calculated because the serum iron level was below the lower limit of measurement, thus indicating iron deficiency anemia (IDA)."
+  ]
+}

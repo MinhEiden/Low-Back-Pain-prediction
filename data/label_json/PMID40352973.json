@@ -1,0 +1,45 @@
+{
+  "document_id": "PMID40352973",
+  "Informational_Data": [],
+  "Clinical_Symptom": [
+    "(Case 1) A patient in his 60s presented with progressive gait disturbance, and an MRI revealed a spinal vascular lesion.",
+    "The patient was successfully managed with direct surgical disconnection of the SDAVF, and his symptoms improved.",
+    "(Case 2) A patient in his 60s presented with progressive bilateral lower-limb numbness, and a thoracic SDAVF was diagnosed using MRI.",
+    "Endovascular shunt occlusion was successfully performed via the right 10th intercostal artery, resulting in significant symptom improvement.",
+    "A patient in his 60s presented to our hospital with a 2-year history of bilateral lower-limb numbness, gait disturbance for the past 3 months, and recent onset of bladder and rectal dysfunction.",
+    "Although urinary dysfunction persisted, the symptoms gradually improved.",
+    "A patient in his 60s presented to another hospital with progressive bilateral lower-limb numbness.",
+    "Numbness in the lower limbs significantly improved postoperatively, and no complications related to embolization were observed."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "Patients who underwent CTA at our facility were administered 0.3 mg of NTG sublingually approximately 5 min prior to the examination.",
+    "The details of the CTA imaging acquisition performed at the previous institution for Case 2 are as follows: Eighty-kV CTA was performed on a 192-section dual-source CT scanner (Aquilion One GS; Canon Medical Systems, Tochigi, Japan).",
+    "A patient in his 60s presented to our hospital with a 2-year history of bilateral lower-limb numbness, gait disturbance for the past 3 months, and recent onset of bladder and rectal dysfunction.",
+    "The patient had a history of aortic dissection surgery, and preoperative CTA revealed chronic descending aortic dissection.",
+    "The patient underwent resection of the lower half of the spinous process of Th6, laminectomy of Th7 and Th8, and microsurgical disconnection of the SDAVF.",
+    "Subsequently, the patient underwent endovascular shunt occlusion via the right 10th intercostal artery."
+  ],
+  "Medication_and_Allergy_History": [
+    "No patients exhibited hypotension before drug administration."
+  ],
+  "Examination_and_Treatment": [
+    "(Case 1) A patient in his 60s presented with progressive gait disturbance, and an MRI revealed a spinal vascular lesion.",
+    "CTA with sublingual NTG administration revealed an SDAVF supplied by the right seventh intercostal artery and an AKA branching from the left ninth intercostal artery.",
+    "A chronic descending aortic dissection was identified on CTA, but spinal angiography was not performed.",
+    "The patient was successfully managed with direct surgical disconnection of the SDAVF, and his symptoms improved.",
+    "(Case 2) A patient in his 60s presented with progressive bilateral lower-limb numbness, and a thoracic SDAVF was diagnosed using MRI.",
+    "CTA without NTG administration failed to identify the AKA, but after the administration of NTG, a clear depiction of the AKA branching from the left 10th intercostal artery was obtained.",
+    "Endovascular shunt occlusion was successfully performed via the right 10th intercostal artery, resulting in significant symptom improvement.",
+    "Patients who underwent CTA at our facility were administered 0.3 mg of NTG sublingually approximately 5 min prior to the examination.",
+    "Eighty-kV CTA was performed using a 192-section dual-source CT scanner (Somatom Force; Siemens, Erlangen, Germany).",
+    "The dual-power scan mode was applied with the following parameters: 192 x 0.6 mm detector configuration, 0.5 s per rotation, 0.6 pitch, quality reference 350 mAs (Care Dose 4D; Siemens), and reference 120 kV (CARE kV; Siemens).",
+    "The scanning was extended from the level of the first thoracic vertebra to that of the fifth sacral vertebra.",
+    "The imaging method for contrast-enhanced CT is as follows: 135 mL of high-osmolarity iodinated contrast medium (Iomeprol 350; Bracco Japan, Tokyo, Japan) was injected at a rate of 4.5 mL/s, followed by a 50 mL saline chaser via a 20-gauge intravenous catheter placed in an antecubital vein using a double-head power injector."
+  ],
+  "Final_Diagnosis": [
+    "(Case 1) A patient in his 60s presented with progressive gait disturbance, and an MRI revealed a spinal vascular lesion.",
+    "CTA with sublingual NTG administration revealed an SDAVF supplied by the right seventh intercostal artery and an AKA branching from the left ninth intercostal artery.",
+    "A chronic descending aortic dissection was identified on CTA, but spinal angiography was not performed.",
+    "(Case 2) A patient in his 60s presented with progressive bilateral lower-limb numbness, and a thoracic SDAVF was diagnosed using MRI."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "document_id": "PMID40291196",
+  "Informational_Data": [
+    "A 47-year-old woman"
+  ],
+  "Clinical_Symptom": [
+    "A 47-year-old woman visited a hospital complaining of a three-week progressive headache and epistaxis that she had experienced a week earlier.",
+    "To date, no remarkable family history has been reported.",
+    "The patient presented with diplopia due to right oculomotor and abducens nerve palsy.",
+    "Three weeks later, she developed right facial numbness and left oculomotor nerve palsy.",
+    "An MRI performed 10 days after the initiation of chemotherapy revealed tumor shrinkage, accompanied by improvement in symptoms.",
+    "The patient remained progression-free for some time; however, 191 days after the initial chemotherapy, she developed dysarthria and pain in the right lower limb.",
+    "Radiotherapy was also administered to the rapidly enlarging lesion in the right lower lobe of the lung but was discontinued at 33 Gy/11 fractions due to worsening pleural effusion."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "To date, no remarkable family history has been reported.",
+    "On the 23rd day after her first visit, the patient underwent partial tumor resection using the transsphenoidal approach.",
+    "Upon admission, she was diagnosed with diabetes insipidus."
+  ],
+  "Medication_and_Allergy_History": [
+    "The patient was referred to our institution on postoperative day 8 for adjuvant therapy.",
+    "A: Gadolinium-enhanced MRI just before chemotherapy revealing regrowth of the residual tumor.",
+    "B: Gadolinium-enhanced MRI 37 days after the induction of chemotherapy demonstrating rapid progression of the tumor.",
+    "C: Gadolinium-enhanced MRI after radiation therapy showing a significant reduction in tumor size.",
+    "MRI: magnetic resonance imaging Chemotherapy with ifosfamide (1,900 mg/m2), carboplatin (400 mg/m2), and etoposide (130 mg/m2) (ICE regimen) was administered at this time.",
+    "An MRI performed 10 days after the initiation of chemotherapy revealed tumor shrinkage, accompanied by improvement in symptoms."
+  ],
+  "Examination_and_Treatment": [
+    "Magnetic resonance imaging (MRI) revealed a 20 x 15 x 13 mm tumor extending from the sphenoid sinus to the suprasellar region (Figure 1).",
+    "Laboratory data indicated an elevated prolactin level of 169 ng/mL and a low thyroid-stimulating hormone level of 0.036 microIU/mL (Table 1), whereas the levels of other pituitary hormones remained normal.",
+    "The visual function also remained intact.",
+    "On the 23rd day after her first visit, the patient underwent partial tumor resection using the transsphenoidal approach.",
+    "Histopathological examination revealed rhabdoid cells with an eosinophilic cytoplasm and inclusion-like structures.",
+    "Moreover, immunohistochemical staining demonstrated the absence of SMARCB1/INI1 expression (Figure 2), confirming the diagnosis of AT/RT.",
+    "Additional MRI revealed no evidence of spinal lesions, and cerebrospinal fluid cytology was negative.",
+    "A and B: T1-weighted (A) and T2-weighted (B) sagittal MRI scans showing a mass lesion extending from the sphenoid sinus to the suprasellar region (arrows).",
+    "C and D: Gadolinium-enhanced sagittal (C) and coronal (D) MRI scans showing increased mass enhancement with cavernous sinus invasion (arrows).",
+    "MRI: magnetic resonance imaging LDH: lactate dehydrogenase, GH: growth hormone, TSH: thyroid-stimulating hormone, ACTH: adrenocorticotropic hormone, LH: luteinizing hormone, FSH: follicle-stimulating hormone, ADH: antidiuretic hormone A and B: Hematoxylin and eosin staining showing scattered rhabdoid cells with acidophilic cytoplasm and inclusion body-like structures.",
+    "A: Gadolinium-enhanced MRI just before chemotherapy revealing regrowth of the residual tumor.",
+    "B: Gadolinium-enhanced MRI 37 days after the induction of chemotherapy demonstrating rapid progression of the tumor."
+  ],
+  "Final_Diagnosis": [
+    "Magnetic resonance imaging (MRI) revealed a 20 x 15 x 13 mm tumor extending from the sphenoid sinus to the suprasellar region (Figure 1).",
+    "Moreover, immunohistochemical staining demonstrated the absence of SMARCB1/INI1 expression (Figure 2), confirming the diagnosis of AT/RT.",
+    "Upon admission, she was diagnosed with diabetes insipidus."
+  ]
+}

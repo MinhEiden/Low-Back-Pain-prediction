@@ -1,0 +1,44 @@
+{
+  "document_id": "PMID40255922",
+  "Informational_Data": [
+    "A 60-year-old woman"
+  ],
+  "Clinical_Symptom": [
+    "A 60-year-old woman presented with severe chronic pain in the left lumbar, lower buttock, iliac, and groin areas.",
+    "These pain areas were not connected but were separate.",
+    "A schematic diagram of pain locations recorded in actual clinical practice is shown in Fig. 1.",
+    "The numerical rating scale (NRS) scores for pain in the lumbar, lower buttock, iliac, and groin areas were 10, 6, 5, and 4, respectively.",
+    "The pain worsened after about 5 mins of sitting and after about 2 hours of standing upright.",
+    "She would have liked to work long hours, but the pain had forced her to cut back on her hours.",
+    "In her 20s, she had her first acute lumbosacral sprain, with a second sprain in her 40s, and she then had lower back pain ever since.",
+    "In her 60s, the lower back pain worsened without any apparent trigger, and numbness also developed in the posterior region of the right lower extremity (Fig. 1).",
+    "She visited several hospitals and clinics, but standard imaging examinations such as X-ray, computed tomography, and magnetic resonance imaging showed no obvious lesions that could be causing the pain (Fig. 2A and B).",
+    "Pharmacological treatment with non-steroidal anti-inflammatories, pregabalin, tramadol, and antidepressants did not provide sufficient pain relief."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "One month later, 2 new percutaneous 16-contact leads (Infinion CX lead; Boston Scientific) and an implantable pulse generator (WaveWriter Alpha 32; Boston Scientific) were implanted simultaneously under general anesthesia referring to the previous X-ray of trial lead placement (Fig. 3C and D)."
+  ],
+  "Medication_and_Allergy_History": [
+    "Pharmacological treatment with non-steroidal anti-inflammatories, pregabalin, tramadol, and antidepressants did not provide sufficient pain relief.",
+    "Therefore, the anesthesiologist was asked to perform a fluoroscopically guided SIJ block, which provided a significant analgesic effect and led to the diagnosis of SIJ dysfunction.",
+    "During the SCS trial, 3 stimulation patterns were applied over a 9-day period: tonic, differential target multiplexed (DTM), and fast-acting subperception therapy (FAST).16) The results of the SCS trial showed that the visual analog scale (VAS) scores before and after each stimulation were as follows: tonic 81 to 26; DTM 85 to 26; and FAST 83 to 21."
+  ],
+  "Examination_and_Treatment": [
+    "These pain areas were not connected but were separate.",
+    "A schematic diagram of pain locations recorded in actual clinical practice is shown in Fig. 1.",
+    "The numerical rating scale (NRS) scores for pain in the lumbar, lower buttock, iliac, and groin areas were 10, 6, 5, and 4, respectively.",
+    "She visited several hospitals and clinics, but standard imaging examinations such as X-ray, computed tomography, and magnetic resonance imaging showed no obvious lesions that could be causing the pain (Fig. 2A and B).",
+    "Pelvic computed tomography also showed no obvious abnormalities in the SIJs (Fig. 2C and D).",
+    "Blood tests showed no signs of inflammation or other abnormalities.",
+    "Before surgical intervention, she was referred to a spinal surgery specialist for examination.",
+    "On examination by the specialist, the location of pain was characteristic, and imaging and blood tests showed no abnormalities, so SIJ dysfunction was suggested as a possible diagnosis.",
+    "Therefore, the anesthesiologist was asked to perform a fluoroscopically guided SIJ block, which provided a significant analgesic effect and led to the diagnosis of SIJ dysfunction.",
+    "The schematic diagram recorded in actual clinical practice shows the pain locations.",
+    "The numerical rating scale scores for pain in the lumbar, lower buttock, iliac, and groin are 10, 6, 5, and 4, respectively.",
+    "A, B: Magnetic resonance T2-weighted images of the spinal cord show no obvious lesions causing the pain."
+  ],
+  "Final_Diagnosis": [
+    "On examination by the specialist, the location of pain was characteristic, and imaging and blood tests showed no abnormalities, so SIJ dysfunction was suggested as a possible diagnosis.",
+    "Therefore, the anesthesiologist was asked to perform a fluoroscopically guided SIJ block, which provided a significant analgesic effect and led to the diagnosis of SIJ dysfunction."
+  ]
+}

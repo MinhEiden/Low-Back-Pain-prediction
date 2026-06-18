@@ -1,0 +1,20 @@
+{
+  "document_id": "PMID39844085",
+  "Informational_Data": [],
+  "Clinical_Symptom": [
+    "The patient exhibited subacute somnolence, severe headache, nausea and fever.",
+    "Upon arrival at our hospital, she presented with septic shock, meningism, and respiratory symptoms."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [],
+  "Medication_and_Allergy_History": [
+    "Initial antibiotic therapy was initiated without successful lumbar puncture."
+  ],
+  "Examination_and_Treatment": [
+    "Lumbar puncture revealed cloudy cerebrospinal fluid with elevated cell count, protein, and low glucose.",
+    "While blood and CSF cultures remained negative, multiplex PCR for Streptococcus pneumoniae was positive even 10 h after beginning of effective antibiotic therapy.",
+    "and the patient underwent valve replacement."
+  ],
+  "Final_Diagnosis": [
+    "Subsequent echocardiogram revealed mitral valve endocarditis"
+  ]
+}

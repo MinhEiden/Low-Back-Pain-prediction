@@ -1,0 +1,29 @@
+{
+  "document_id": "PMID39996152",
+  "Informational_Data": [
+    "A 54-year-old woman"
+  ],
+  "Clinical_Symptom": [
+    "A 54-year-old woman presented with a 1-month history of low back pain accompanied by right leg radicular pain and numbness in the posterior lateral calf.",
+    "The patient reported a pain score of 9 on the visual analog scale (VAS, 0 = no pain; 10 = extremely painful), and her Oswestry disability index (ODI) was 57.6%.",
+    "Physical examination revealed numbness in the skin of the posterolateral calf and weakness in both right ankle dorsiflexion and great toe extension (Grade 4).",
+    "The Lasegue sign was negative on both limbs.",
+    "Bilateral knee and Achilles tendon reflexes were decreased.",
+    "However, her symptoms did not improve."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [],
+  "Medication_and_Allergy_History": [
+    "Before hospitalization, the patient received various conservative treatments, including non-steroidal anti-inflammatory drugs and acupuncture."
+  ],
+  "Examination_and_Treatment": [
+    "Laboratory tests showed that the white cell count (WCC), erythrocyte sedimentation rate (ESR), and C-reactive protein (CRP) of the patient were within normal limits.",
+    "The dynamic lumbosacral radiographs showed obvious instability in the L4-L5 segment (Figure 1).",
+    "The CT scan revealed a mass on the ventral side of the ligamentum flavum at the L4-L5 level (Figure 2).",
+    "In addition, the enlarged L4-L5 facet joint space and the vacuum sign could be seen on the CT scan.",
+    "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and ligamentum flavum at the L4-L5 level, compressing the cauda equina.",
+    "The lesion was T1 hypointense and T2 hyperintense with significant rim enhancement after administration of gadolinium (Gd) (Figure 3)."
+  ],
+  "Final_Diagnosis": [
+    "Magnetic resonance imaging (MRI) scan showed a cystic lesion between the dural sac and ligamentum flavum at the L4-L5 level, compressing the cauda equina."
+  ]
+}

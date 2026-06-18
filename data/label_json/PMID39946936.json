@@ -1,0 +1,35 @@
+{
+  "document_id": "PMID39946936",
+  "Informational_Data": [
+    "A 32-year-old male"
+  ],
+  "Clinical_Symptom": [
+    "A 32-year-old male from the Somalia region of Ethiopia presented with a history of chronic lower back pain that had worsened over the preceding month, with lower back swelling, unquantified weight loss, and a slight limp.",
+    "He also reported intermittent, mild lower quadrant abdominal pain.",
+    "The lower back swelling had progressively increased, becoming visibly noticeable.",
+    "The patient denied any cough, fever, or generalized weakness.",
+    "On physical examination, the patient appeared chronically ill and emaciated.",
+    "A 7 x 5 cm soft tissue swelling was noted in the lower back region, localized around the lumbar area and slightly to the right side.",
+    "Tenderness was elicited upon palpation of the lower back region."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "He also denied any known chronic medical conditions and reported no history of back trauma."
+  ],
+  "Medication_and_Allergy_History": [
+    "The patient was initiated on antituberculosis therapy with a regimen of 2 months of rifampicin, isoniazid, pyrazinamide, and ethambutol (2RHZE), followed by 10 months of rifampicin and isoniazid (10RH), in accordance with national and World Health Organization (WHO) guidelines."
+  ],
+  "Examination_and_Treatment": [
+    "The patient underwent laboratory investigations, including a Complete Blood Count (CBC), which revealed mild anemia with a hemoglobin level of 11 g/dl and a low mean corpuscular volume (MCV) of 60 fL.",
+    "The Erythrocyte Sedimentation Rate (ESR) was elevated at 40 mm/h.",
+    "The patient tested negative for HIV.",
+    "A chest X-ray was reported as normal (Fig. 1).",
+    "A thoracolumbar X-ray is presented as Fig. 2, showed sclerosis, anterior wedging and hight loss of T11 and L1 vertebral bodies with a 3 cm measuring soft tissue attenuating perivertebral mass suggesting TB spondylodiscitis with prevertebral collection.",
+    "An abdomino-pelvic ultrasound is presented as Fig. 3 showed 18cmx6cmx5cm measuring echo complex left retroperitoneal collection on the left psoas muscle.",
+    "An open surgical incision and drainage procedure was performed on the lower back collection, yielding approximately 1 l of serosanguinous fluid, which was sent for GeneXpert testing.",
+    "Mycobacterium tuberculosis (MTB) was detected, with no rifampicin resistance identified while negative for gram stain and AFB."
+  ],
+  "Final_Diagnosis": [
+    "Mycobacterium tuberculosis was detected by GeneXpert confirming a diagnosis of spinal tuberculosis, and an abdominal ultrasound showed a psoas abscess.",
+    "Based on the clinical findings and investigations, a diagnosis of extrapulmonary tuberculosis (Pott's disease with bilateral psoas abscesses) was made."
+  ]
+}

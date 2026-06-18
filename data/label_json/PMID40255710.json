@@ -1,0 +1,40 @@
+{
+  "document_id": "PMID40255710",
+  "Informational_Data": [
+    "A 57-year-old male"
+  ],
+  "Clinical_Symptom": [
+    "A 57-year-old male, a taxi driver with a 60-pack-year smoking history and no known comorbidities or regular medication, presented to the emergency department with a three-week history of fever, dry cough, fatigue, weakness, anorexia, and excessive sweating.",
+    "A chest, abdominal, and pelvic CT scan was performed to investigate the persistent fever, revealing consolidations in the lower and upper lobes of the left lung with air bronchograms and ground-glass opacities, findings suggestive of pneumonia.",
+    "Given his worsening neurological and respiratory status, the patient was intubated, started invasive mechanical ventilation, and transferred to the intensive care unit (ICU)."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "A 57-year-old male, a taxi driver with a 60-pack-year smoking history and no known comorbidities or regular medication, presented to the emergency department with a three-week history of fever, dry cough, fatigue, weakness, anorexia, and excessive sweating."
+  ],
+  "Medication_and_Allergy_History": [
+    "A 57-year-old male, a taxi driver with a 60-pack-year smoking history and no known comorbidities or regular medication, presented to the emergency department with a three-week history of fever, dry cough, fatigue, weakness, anorexia, and excessive sweating.",
+    "Empirical antibiotic therapy with amoxicillin-clavulanic acid and clarithromycin was initiated.",
+    "Empirical antibiotic therapy was subsequently changed to ampicillin, ceftriaxone, and vancomycin.",
+    "Based on these results, ampicillin and vancomycin were discontinued, and dexamethasone was introduced to manage CNS inflammation.",
+    "Despite 14 days of appropriate antibiotic therapy, the patient showed no signs of clinical improvement."
+  ],
+  "Examination_and_Treatment": [
+    "On admission, his physical examination was unremarkable except for a tympanic temperature of 38.9\u00baC (Table 1).",
+    "Initial laboratory findings revealed leukocytosis (20,000/microL) with neutrophilia (91%), an elevated C-reactive protein (CRP) level of 111 mg/L, and thrombocytopenia (93,000/microL).",
+    "Arterial blood gas analysis (on room air) showed a pH of 7.52, partial pressure of carbon dioxide (CO\u2082) of 29.1 mmHg, partial pressure of oxygen (pO\u2082) of 82.4 mmHg, bicarbonate (HCO\u2083) of 25.9 mEq/L, potassium of 3.2 mEq/L, sodium of 135 mEq/L, chloride of 101 mEq/L, lactate of 1.0 mmol/L, and glucose of 156 mg/dL (Table 2).",
+    "COVID-19 and influenza tests were negative.",
+    "On the first day of hospitalization in the internal medicine ward, the patient remained febrile without an apparent infectious focus.",
+    "A chest, abdominal, and pelvic CT scan was performed to investigate the persistent fever, revealing consolidations in the lower and upper lobes of the left lung with air bronchograms and ground-glass opacities, findings suggestive of pneumonia.",
+    "On the second day, there was a sudden deterioration in mental status and respiratory distress, leading to the activation of the hospital\u2019s emergency response team.",
+    "Arterial blood gas analysis (on room air) showed a pH of 7.43, pCO\u2082 of 37 mmHg, pO\u2082 of 87 mmHg, HCO\u2083 of 25 mEq/L, oxygen saturation of 96.8%, and lactate of 1.9 mmol/L (Table 2).",
+    "Given his worsening neurological and respiratory status, the patient was intubated, started invasive mechanical ventilation, and transferred to the intensive care unit (ICU).",
+    "A lumbar puncture was performed, revealing cerebrospinal fluid (CSF) findings consistent with bacterial meningitis: 7,960 cells/microL, predominantly polymorphonuclear leukocytes, glucose <2 mg/dL, and protein >600 mg/dL.",
+    "On the third ICU day, CSF culture confirmed Streptococcus pneumoniae as the causative pathogen.",
+    "Peripheral blood cultures also grew Streptococcus pneumoniae, while sputum cultures were negative."
+  ],
+  "Final_Diagnosis": [
+    "A lumbar puncture was performed, revealing cerebrospinal fluid (CSF) findings consistent with bacterial meningitis: 7,960 cells/microL, predominantly polymorphonuclear leukocytes, glucose <2 mg/dL, and protein >600 mg/dL.",
+    "The imaging findings were consistent with a fulminant course of pneumococcal meningitis complicated with vasculitis.",
+    "A-D: diffusion-weighted images (DWI) on the axial plane showing multiple bright areas scattered throughout the fronto-temporal lobes and on the pons bilaterally that are compatible with acute infarcts, as well as pus inside the ventricles (green arrows); E-G: post-contrast T2-FLAIR images on the axial plane, besides the parenchymal lesions, there\u2019s also leptomeningeal (orange arrows) and ependymal (white arrows) enhancement in keeping with meningitis and ventriculitis, respectively; H: 3D time-of-flight (TOF) angiography with areas of vasoconstriction on both carotid tips and middle cerebral arteries, suggestive of vasculitis (blue arrows)."
+  ]
+}

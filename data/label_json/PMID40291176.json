@@ -1,0 +1,52 @@
+{
+  "document_id": "PMID40291176",
+  "Informational_Data": [],
+  "Clinical_Symptom": [
+    "An eight-year-old boy was initially noted by his mother to have slurred speech, drooling from the mouth, and right-hand weakness.",
+    "On examination, there were mild dysarthria, right upper extremity weakness (4/5 strength), and slightly decreased coordination on finger-to-nose testing.",
+    "Cranial nerve evaluation revealed no deficits in extraocular movements or facial symmetry.",
+    "Deep tendon reflexes in the upper extremities were normal, and no sensory loss was reported.",
+    "Gross tumor volume (GTV) is the brown contour; planning target volume (PTV) is the dark blue contour; green contour is the 95% isodose line; yellow contour is the 80% isodose line; magenta contour is the 50% isodose line Eighteen months after the completion of radiation treatment, he began experiencing increasing lower extremity pain and difficulty ambulating.",
+    "He had been discharged from a prior emergency department visit after transient symptom improvement.",
+    "Over the following weeks, his symptoms progressed, including severe bilateral lower extremity pain, inability to ambulate, refusal to move his left lower extremity, abdominal pain, urinary incontinence, and constipation for over a week.",
+    "On the day of presentation, he developed worsening neurological decline, including lower extremity weakness, urinary incontinence, and respiratory failure, requiring resuscitation and subsequent admission to the pediatric intensive care unit (PICU).",
+    "He withdrew his upper extremities to noxious stimuli but exhibited no motor response in the lower extremities.",
+    "However, he developed significant left upper extremity paralysis and partial right upper extremity weakness."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "T1 images appear bright (hyperintense) when imaging fatty tissue, and an abnormally low signal on T1 images frequently indicates a pathological process such as trauma, infection, or cancer.) These T1 and T2 findings on MRI were consistent with an underlying pediatric diffuse midline glioma or DIPG (Figure 1).",
+    "He underwent a course of definitive radiotherapy to the brainstem lesion.",
+    "He had been discharged from a prior emergency department visit after transient symptom improvement.",
+    "A non-contrast head CT revealed no acute changes compared to prior imaging.",
+    "He underwent a course of salvage radiation therapy to the craniospinal axis following disease progression.",
+    "The 4000 cGy isodose line is green; the 5000 cGy isodose line is yellow; the 6000 cGy isodose line is dark blue The brain, with the dose limited to the brainstem, was also treated secondary to concerns of metastatic disease seeding the brain."
+  ],
+  "Medication_and_Allergy_History": [
+    "He underwent a course of definitive radiotherapy to the brainstem lesion.",
+    "He received a total dose of 5040 cGy in 28 fractions to the brainstem lesion plus a 1 cm margin using intensity-modulated radiation therapy (IMRT) (Figure 2).",
+    "He underwent a course of salvage radiation therapy to the craniospinal axis following disease progression.",
+    "Due to concerns of impending spinal cord compression, he initially received 800 cGy in four fractions targeting the lower cervical, thoracic, and lumbar spine to allow for immediate treatment initiation while the volumetric modulated arc therapy (VMAT) plan was being finalized (which required 2-4 days).",
+    "VMAT is a radiation therapy technique using multiple arcs to treat the patient, which has been shown to have significant dosimetric advantages compared to conformal radiation therapy [6].",
+    "To compensate for the initial exclusion of the upper cervical spine, this region was treated with a slightly higher dose of 220 cGy per fraction to ensure adequate coverage."
+  ],
+  "Examination_and_Treatment": [
+    "On examination, there were mild dysarthria, right upper extremity weakness (4/5 strength), and slightly decreased coordination on finger-to-nose testing.",
+    "Cranial nerve evaluation revealed no deficits in extraocular movements or facial symmetry.",
+    "A brain CT scan revealed a lesion involving the brainstem.",
+    "A subsequent brain MRI revealed an expansile 4.3 x 2.2 x 4.6 cm heterogeneous T2 hyperintense T1 hypointense intra-axial mass lesion with an epicenter in the pons.",
+    "(T2 MRI sequences highlight variations in water content and other tissue characteristics.",
+    "T1 images appear bright (hyperintense) when imaging fatty tissue, and an abnormally low signal on T1 images frequently indicates a pathological process such as trauma, infection, or cancer.) These T1 and T2 findings on MRI were consistent with an underlying pediatric diffuse midline glioma or DIPG (Figure 1).",
+    "He received a total dose of 5040 cGy in 28 fractions to the brainstem lesion plus a 1 cm margin using intensity-modulated radiation therapy (IMRT) (Figure 2).",
+    "On the day of presentation, he developed worsening neurological decline, including lower extremity weakness, urinary incontinence, and respiratory failure, requiring resuscitation and subsequent admission to the pediatric intensive care unit (PICU).",
+    "Neurological examination at that time revealed equal, round, and reactive pupils with a symmetric facial appearance.",
+    "A non-contrast head CT revealed no acute changes compared to prior imaging.",
+    "The pontine mass at the craniocervical junction remained stable, per an MRI of the brain.",
+    "However, an MRI of the cervical, thoracic, and lumbar spine revealed extensive lobulated intradural lesions extending from the upper thoracic spine to the sacrum, causing significant mass effect and cord displacement, most notably at T1-T2 and T10-T11."
+  ],
+  "Final_Diagnosis": [
+    "A brain CT scan revealed a lesion involving the brainstem.",
+    "A subsequent brain MRI revealed an expansile 4.3 x 2.2 x 4.6 cm heterogeneous T2 hyperintense T1 hypointense intra-axial mass lesion with an epicenter in the pons.",
+    "T1 images appear bright (hyperintense) when imaging fatty tissue, and an abnormally low signal on T1 images frequently indicates a pathological process such as trauma, infection, or cancer.) These T1 and T2 findings on MRI were consistent with an underlying pediatric diffuse midline glioma or DIPG (Figure 1).",
+    "An MRI obtained near the completion of radiation therapy revealed a marked reduction in the size of the spinal lesions, with decreased mass effect on the cervical and thoracic spinal cord."
+  ]
+}

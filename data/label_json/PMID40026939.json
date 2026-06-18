@@ -1,0 +1,38 @@
+{
+  "document_id": "PMID40026939",
+  "Informational_Data": [
+    "A 74-year-old woman"
+  ],
+  "Clinical_Symptom": [
+    "A 74-year-old woman presented with a refractory ulcer following multiple spinal surgeries."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "Three years earlier, she had been diagnosed with a fifth lumbar vertebra (L5) chordoma and underwent maximal tumor resection with spinal pelvic fixation.",
+    "Two months prior to presentation, spinal fixation was performed using pedicle screws in the region between the first and third lumbar vertebrae (L1 and L3), along with iliac screws (Figure 1A).",
+    "(A) Preoperative view prior to ICG staining.",
+    "(A) Post-flap-elevation view prior to ICG staining."
+  ],
+  "Medication_and_Allergy_History": [
+    "Proton beam therapy (35.2 GyE in 32 fractions) was administered to the region between the fourth and fifth lumbar vertebrae (L4 and L5); however, radiation dermatitis occurred as a side effect.",
+    "Despite debridement and negative pressure wound therapy, wound healing was not achieved, and the patient was referred to our department for further management."
+  ],
+  "Examination_and_Treatment": [
+    "A 74-year-old woman presented with a refractory ulcer following multiple spinal surgeries.",
+    "Three years earlier, she had been diagnosed with a fifth lumbar vertebra (L5) chordoma and underwent maximal tumor resection with spinal pelvic fixation.",
+    "Subsequent interventions included two interbody fusion procedures between the second and fourth lumbar vertebra (L2 and L4) and posterior fixation between the first and second sacral vertebra (S1 and S2) using the S2-alar-iliac technique.",
+    "Proton beam therapy (35.2 GyE in 32 fractions) was administered to the region between the fourth and fifth lumbar vertebrae (L4 and L5); however, radiation dermatitis occurred as a side effect.",
+    "Two months prior to presentation, spinal fixation was performed using pedicle screws in the region between the first and third lumbar vertebrae (L1 and L3), along with iliac screws (Figure 1A).",
+    "This procedure resulted in a 6 cm x 12 cm defect with exposure of the lumbar fixation hardware and infection in the L4-L5 region (Figure 1B).",
+    "(A) Spinal fixation with pedicle screws in the L1-3 region and iliac screws shown on radiographs.",
+    "(B) Preoperative view of the refractory ulcer with exposed lumbar fixation hardware in the L4-5 region, showing a 6 cm x 12 cm defect.",
+    "The refractory ulcer likely arose from a combination of radiation dermatitis and chronic hardware exposure, which complicated the wound healing process.",
+    "Surgical findings The initial plan involved a free latissimus dorsi flap anastomosed to the superior gluteal vessels.",
+    "Preoperative indocyanine green (ICG) fluorescence angiography revealed faint and delayed staining in the intercostal artery perforator region of the latissimus dorsi.",
+    "In contrast, the lumbar artery perforator region and surrounding wound area demonstrated early and intense staining within 30 seconds, indicating adequate blood flow in the lumbar artery perforator region (Figures 2A, 2B)."
+  ],
+  "Final_Diagnosis": [
+    "Three years earlier, she had been diagnosed with a fifth lumbar vertebra (L5) chordoma and underwent maximal tumor resection with spinal pelvic fixation.",
+    "The position of the left superior gluteal artery, the intended recipient artery, was identified preoperatively using ultrasound, and an incision line was designed directly above its location.",
+    "In the preoperative ICG fluorescence angiography, three lumbar artery perforators were identified and defined as ROIs."
+  ]
+}

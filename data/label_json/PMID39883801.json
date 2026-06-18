@@ -1,0 +1,23 @@
+{
+  "document_id": "PMID39883801",
+  "Informational_Data": [],
+  "Clinical_Symptom": [
+    "presented with a 6-hour history of pain in the lower back and right hip accompanied by numbness and weakness in both lower limbs.",
+    "Six hours before admission, the patient had fallen from a height, resulting in the aforementioned symptoms but no headache, dizziness, vomiting, hematemesis, abdominal pain, or abdominal distention.",
+    "On admission, vital signs were as follows: temperature, 36.8\u00b0C; pulse rate, 96 beats/minute; respiratory rate, 18 breaths/minute; blood pressure, 110/74 mmHg; and weight, 60 kg.",
+    "Physical examination showed a normal physiological spinal curvature without obvious deformities, tenderness from L4 to S1 with marked percussion pain, and muscle strength of grade 0 in both lower limbs.",
+    "Sensation in the lower legs and soles was significantly reduced, and the patient had incontinence."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "The patient had no history of hypertension, diabetes, or cardiovascular disease."
+  ],
+  "Medication_and_Allergy_History": [],
+  "Examination_and_Treatment": [
+    "Laboratory tests revealed a white blood cell count of 7.76 \u00d7 109/L, red blood cell count of 4.12 \u00d7 1012/L, hemoglobin concentration of 128 g/L, platelet count of 102 \u00d7 109/L, and C-reactive protein concentration of 113.45 mg/L.",
+    "Imaging revealed multiple transverse lumbar process fractures, fractures of the upper and lower ramus of the right pubic bone, comminuted fractures of the bilateral root bones, and bilateral distal fractures of the second metatarsal."
+  ],
+  "Final_Diagnosis": [
+    "Lumbar spine computed tomography confirmed an L5 vertebral burst fracture, spinal stenosis, and multiple transverse lumbar process fractures",
+    "while lumbar spine magnetic resonance imaging identified an L5 burst fracture with posterior compression causing spinal stenosis, cauda equina nerve compression, backward displacement, and right intervertebral foramen compression"
+  ]
+}

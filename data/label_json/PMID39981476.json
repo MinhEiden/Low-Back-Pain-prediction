@@ -1,0 +1,32 @@
+{
+  "document_id": "PMID39981476",
+  "Informational_Data": [
+    "a 63-year-old man"
+  ],
+  "Clinical_Symptom": [
+    "The patient presented to the orthopedic office with worsening pain radiating to both shoulders and lower extremities.",
+    "The patient's surgery was technically successful without immediate post-surgical complications.",
+    "The patient had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+  ],
+  "Past_Medical_History_and_Underlying_Disease": [
+    "We present a 63-year-old man with a past medical history of cervical and lumbar spine stenosis status post-C3-C5 anterior cervical discectomy and fusion (ACDF) 30 years ago and posterior spinal fusion of L4-S1."
+  ],
+  "Medication_and_Allergy_History": [
+    "The patient had an uncomplicated hospital course and was discharged on the third postoperative day without any motor or sensory deficits and with pain well controlled on oral analgesics."
+  ],
+  "Examination_and_Treatment": [
+    "Preoperative MRI and CT demonstrated moderate C2-C3, severe C5-C6, and mild to moderate C6-T2 central spinal stenosis suggestive of adjacent segment disease.",
+    "A decision was made to proceed with cervical spinal decompression C5-C7 laminectomies and posterior instrumented spinal fusion from C2-T2.",
+    "CT of the cervical spine was performed on the first day following surgery using 1.25 mm thick helical axial slices with coronal and sagittal reconstruction without and with iterative MAR post-processing (iMAR; Siemens Healthineers, Forchheim, Germany).",
+    "Initial review of the pre-processed images demonstrated significant streak artifacts extending from previously placed ACDF anterior fixation hardware and dental hardware.",
+    "After post-processing, there was a marked reduction in these streak artifacts, including those from dental hardware not included in the field of view.",
+    "In addition to expected post-surgical changes, the iMAR-processed images demonstrated hypodense lucencies surrounding the lateral mass screws at multiple cervical spine levels (Figure 1A).",
+    "Additional lucencies were seen surrounding the previously placed ACDF hardware (Figure 2A).",
+    "However, these periprosthetic lucencies were not visualized on the images without iMAR post-processing (Figures 1B-2B)."
+  ],
+  "Final_Diagnosis": [
+    "The differential diagnosis for the periprosthetic lucencies included artifact or hardware loosening.",
+    "Therefore, these lucencies were thought to represent iMAR-generated artifacts.",
+    "These findings suggest the absence of hardware loosening and are consistent with iMAR-generated artifacts."
+  ]
+}
